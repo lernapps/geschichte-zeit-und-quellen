@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Jahrhunderte und Jahrtausende
+  en: Centuries and millennia
+description:
+  de: Ein Jahr dem richtigen Jahrhundert und Jahrtausend zuordnen.
+  en: Put a year into the right century and millennium.
+competencies: [jahrhunderte]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Welches Jahrhundert?
+      en: Which century?
+    blocks:
+      - type: text
+        text:
+          de: |
+            Ein **Jahrhundert** hat 100 Jahre. Ein **Jahrtausend** hat 1000 Jahre. Das **1. Jahrhundert** besteht aus den Jahren 1 bis 100, das **2. Jahrhundert** aus den Jahren 101 bis 200. Du siehst: Die Zahl des Jahrhunderts ist immer um 1 größer als die ersten Ziffern des Jahres.
+          en: |
+            A **century** has 100 years. A **millennium** has 1000 years. The **1st century** is made of the years 1 to 100, the **2nd century** of the years 101 to 200. You can see that the number of the century is always 1 more than the first digits of the year.
+      - type: number
+        id: jahrhunderte-1517
+        text:
+          de: "Das Jahr 1517 liegt im wie vielten Jahrhundert?"
+          en: "The year 1517 lies in which century?"
+        answer: 16
+        tolerance: 0
+        unit: { de: ". Jahrhundert", en: "th century" }
+        mistakes:
+          - answer: 15
+            message:
+              {
+                de: "Du hast die ersten zwei Ziffern genommen. Das 15. Jahrhundert endet schon 1500. Zähle 1 dazu.",
+                en: "You took the first two digits. The 15th century already ended in 1500. Add 1.",
+              }
+        explanation:
+          de: "15 + 1 = 16. Die Jahre 1501 bis 1600 gehören zum 16. Jahrhundert."
+          en: "15 + 1 = 16. The years 1501 to 1600 belong to the 16th century."
+  - type: section
+    id: erklaerung
+    title:
+      de: Die Regel
+      en: The rule
+    blocks:
+      - type: text
+        text:
+          de: |
+            **So findest du das Jahrhundert:** Nimm die Zahl ohne die letzten zwei Ziffern und zähle 1 dazu. 1517 → 15 + 1 = **16. Jahrhundert**. Ein Jahr, das auf **00** endet, gehört noch zum alten Jahrhundert: 1600 ist das letzte Jahr des 16. Jahrhunderts.
+
+            **Vor Christus** zählt man die Jahrhunderte auch von Christi Geburt aus. Das 1. Jahrhundert v. Chr. sind die Jahre 100 bis 1 v. Chr. 753 v. Chr. liegt im **8. Jahrhundert v. Chr.** (800 bis 701 v. Chr.).
+          en: |
+            **How to find the century:** Take the number without its last two digits and add 1. 1517 → 15 + 1 = **16th century**. A year that ends in **00** still belongs to the old century: 1600 is the last year of the 16th century.
+
+            **Before Christ** you also count the centuries away from the birth of Christ. The 1st century BC is the years 100 to 1 BC. 753 BC lies in the **8th century BC** (800 to 701 BC).
+      - type: table
+        caption:
+          de: Jahrhunderte und ihre Jahre
+          en: Centuries and their years
+        header:
+          - { de: Jahrhundert, en: Century }
+          - { de: Jahre, en: Years }
+        rows:
+          - [{ de: 1. Jahrhundert v. Chr., en: 1st century BC }, { de: 100 bis 1 v. Chr., en: 100 BC to 1 BC }]
+          - [{ de: 1. Jahrhundert, en: 1st century }, { de: 1 bis 100, en: AD 1 to 100 }]
+          - [{ de: 5. Jahrhundert, en: 5th century }, { de: 401 bis 500, en: AD 401 to 500 }]
+          - [{ de: 16. Jahrhundert, en: 16th century }, { de: 1501 bis 1600, en: AD 1501 to 1600 }]
+          - [{ de: 21. Jahrhundert, en: 21st century }, { de: 2001 bis 2100, en: AD 2001 to 2100 }]
+      - type: definition
+        term: { de: Jahrhundert, en: Century }
+        explanation:
+          de: 100 Jahre. Das 16. Jahrhundert sind die Jahre 1501 bis 1600.
+          en: 100 years. The 16th century is the years 1501 to 1600.
+      - type: definition
+        term: { de: Jahrtausend, en: Millennium }
+        explanation:
+          de: 1000 Jahre. Das 2. Jahrtausend sind die Jahre 1001 bis 2000.
+          en: 1000 years. The 2nd millennium is the years 1001 to 2000.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: number
+        id: jahrhunderte-476
+        text:
+          de: "Im Jahr 476 endete das Weströmische Reich. In welchem Jahrhundert liegt das Jahr 476?"
+          en: "The Western Roman Empire ended in 476. In which century does the year 476 lie?"
+        answer: 5
+        tolerance: 0
+        unit: { de: ". Jahrhundert", en: "th century" }
+        mistakes:
+          - answer: 4
+            message:
+              {
+                de: "Du hast die ersten Ziffern genommen und die 1 vergessen. Zähle 1 dazu.",
+                en: "You took the first digit and forgot the 1. Add 1.",
+              }
+        explanation:
+          de: "4 + 1 = 5. Die Jahre 401 bis 500 gehören zum 5. Jahrhundert."
+          en: "4 + 1 = 5. The years 401 to 500 belong to the 5th century."
+      - type: matching
+        id: jahrhunderte-zuordnen
+        text:
+          de: "Ordne jedem Jahr sein Jahrhundert zu."
+          en: "Match each year to its century."
+        pairs:
+          - { left: { de: "Das Jahr 800", en: "The year 800" }, right: { de: 8. Jahrhundert, en: 8th century } }
+          - { left: { de: "Das Jahr 1789", en: "The year 1789" }, right: { de: 18. Jahrhundert, en: 18th century } }
+          - { left: { de: "Das Jahr 1914", en: "The year 1914" }, right: { de: 20. Jahrhundert, en: 20th century } }
+          - { left: { de: "Das Jahr 1000", en: "The year 1000" }, right: { de: 10. Jahrhundert, en: 10th century } }
+        distractors:
+          - { de: 9. Jahrhundert, en: 9th century }
+          - { de: 19. Jahrhundert, en: 19th century }
+        explanation:
+          de: "800 und 1000 enden auf 00: Sie sind noch das letzte Jahr des 8. und des 10. Jahrhunderts. 1789 → 17 + 1 = 18. 1914 → 19 + 1 = 20."
+          en: "800 and 1000 end in 00: they are still the last year of the 8th and the 10th century. 1789 → 17 + 1 = 18. 1914 → 19 + 1 = 20."
+      - type: single-choice
+        id: jahrhunderte-jahrtausend
+        text:
+          de: "Zu welchem Jahrtausend gehört das Jahr 1789?"
+          en: "Which millennium does the year 1789 belong to?"
+        options:
+          - text: { de: Zum 1. Jahrtausend, en: The 1st millennium }
+            correct: false
+            info:
+              { de: "Das 1. Jahrtausend sind die Jahre 1 bis 1000.", en: "The 1st millennium is the years 1 to 1000." }
+          - text: { de: Zum 2. Jahrtausend, en: The 2nd millennium }
+            correct: true
+            info:
+              {
+                de: "Das 2. Jahrtausend sind die Jahre 1001 bis 2000. 1789 liegt dazwischen.",
+                en: "The 2nd millennium is the years 1001 to 2000. 1789 lies in between.",
+              }
+          - text: { de: Zum 3. Jahrtausend, en: The 3rd millennium }
+            correct: false
+            info:
+              {
+                de: "Das 3. Jahrtausend beginnt erst mit dem Jahr 2001.",
+                en: "The 3rd millennium only begins with the year 2001.",
+              }
+        explanation:
+          de: "Bei Jahrtausenden gilt dieselbe Regel wie bei Jahrhunderten: erste Ziffern plus 1. 1 + 1 = 2."
+          en: "For millennia the same rule holds as for centuries: the first digits plus 1. 1 + 1 = 2."

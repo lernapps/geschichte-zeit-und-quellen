@@ -1,0 +1,134 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Die Zeitleiste
+  en: The timeline
+description:
+  de: Ereignisse auf einer Zeitleiste ordnen und Abstände erkennen.
+  en: Put events in order on a timeline and see the gaps between them.
+competencies: [zeitleiste]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Fünf Ereignisse auf einem Strahl
+      en: Five events on one line
+    blocks:
+      - type: text
+        text:
+          de: |
+            Auf dem großen Strahl stehen vier Ereignisse aus ganz verschiedenen Zeiten. Die Rauten ◆ zeigen, wo sie liegen. Welches war zuerst, welches zuletzt?
+          en: |
+            On the big line stand four events from very different times. The diamonds ◆ show where they lie. Which came first, which came last?
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: gross
+          abschnitt: { von: -3000, bis: 2026, name: { de: Beispiele, en: Examples } }
+          ereignisse:
+            - {
+                name:
+                  { de: Bau der Cheops-Pyramide (um 2500 v. Chr.), en: Building of the Great Pyramid (about 2500 BC) },
+                jahr: -2500,
+              }
+            - { name: { de: Karl der Große wird Kaiser, en: Charlemagne becomes emperor }, jahr: 800 }
+            - { name: { de: Gutenbergs Buchdruck (um 1450), en: Gutenberg's printing press (about 1450) }, jahr: 1450 }
+            - { name: { de: Fall der Berliner Mauer, en: Fall of the Berlin Wall }, jahr: 1989 }
+          texte:
+            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
+            kaestchen: { de: "", en: "" }
+            satz:
+              de: "Zeitstrahl mit vier Ereignissen: Pyramidenbau um 2500 v. Chr., Kaiserkrönung Karls des Großen 800, Gutenbergs Buchdruck um 1450, Fall der Berliner Mauer 1989."
+              en: "Timeline with four events: building of the Great Pyramid about 2500 BC, the crowning of Charlemagne in 800, Gutenberg's printing press about 1450, fall of the Berlin Wall in 1989."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neuzeit. Eingetragen sind: um 2500 v. Chr. Bau der Cheops-Pyramide, 800 Karl der Große wird Kaiser, um 1450 Gutenbergs Buchdruck, 1989 Fall der Berliner Mauer."
+          en: "Timeline with the periods Prehistory, Ancient times, Middle Ages and Modern times. Marked: about 2500 BC building of the Great Pyramid, 800 Charlemagne becomes emperor, about 1450 Gutenberg's printing press, 1989 fall of the Berlin Wall."
+      - type: ordering
+        id: zeitleiste-reihenfolge
+        text:
+          de: "Bringe die Ereignisse in die richtige Reihenfolge, das Früheste zuerst."
+          en: "Put the events in the right order, the earliest first."
+        items:
+          - { de: Der Bau der Cheops-Pyramide, en: The building of the Great Pyramid }
+          - { de: Karl der Große wird Kaiser, en: Charlemagne becomes emperor }
+          - { de: Gutenbergs Buchdruck, en: Gutenberg's printing press }
+          - { de: Der Fall der Berliner Mauer, en: The fall of the Berlin Wall }
+        explanation:
+          de: "Die Pyramide entstand um 2500 v. Chr., Karl der Große wurde im Jahr 800 Kaiser, Gutenberg druckte um 1450 und die Mauer fiel 1989."
+          en: "The pyramid was built about 2500 BC, Charlemagne became emperor in 800, Gutenberg printed about 1450 and the Wall fell in 1989."
+  - type: section
+    id: erklaerung
+    title:
+      de: Reihenfolge und Abstand
+      en: Order and gaps
+    blocks:
+      - type: text
+        text:
+          de: |
+            Eine **Zeitleiste** zeigt zwei Dinge: die **Reihenfolge** (was war früher, was später) und den **Abstand** (wie viele Jahre dazwischen liegen). Den Abstand rechnest du aus den Jahreszahlen: spätere Zahl minus frühere Zahl. Von 800 bis 1450 sind es 1450 − 800 = 650 Jahre.
+
+            Auf einer genauen Zeitleiste bedeutet gleicher Abstand gleich viel Zeit. Der große Strahl oben ist dagegen **gestaucht**: Die Urgeschichte war in Wirklichkeit viel länger, als der Strahl zeigt. Darum markiert der Bruch ≈ eine Lücke.
+          en: |
+            A **timeline** shows two things: the **order** (what was earlier, what was later) and the **gap** (how many years lie between). You work out the gap from the years: later year minus earlier year. From 800 to 1450 it is 1450 − 800 = 650 years.
+
+            On an exact timeline the same gap means the same time. The big line above is **squashed** instead: prehistory was really much longer than the line shows. That is why the break ≈ marks a gap.
+      - type: definition
+        term: { de: Zeitleiste, en: Timeline }
+        explanation:
+          de: Eine Darstellung, die Ereignisse in der Reihenfolge ihrer Zeit zeigt, mit ihren Abständen.
+          en: A picture that shows events in the order of their time, with the gaps between them.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: number
+        id: zeitleiste-abstand
+        text:
+          de: "Karl der Große wurde im Jahr 800 Kaiser. Gutenberg druckte um 1450. Wie viele Jahre liegen dazwischen?"
+          en: "Charlemagne became emperor in 800. Gutenberg printed about 1450. How many years lie between?"
+        answer: 650
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 2250
+            message:
+              {
+                de: "Du hast 800 und 1450 zusammengezählt. Den Abstand rechnest du mit Minus: spätere minus frühere Zahl.",
+                en: "You added 800 and 1450. You work out the gap with minus: later year minus earlier year.",
+              }
+        explanation:
+          de: "Beide Jahre sind n. Chr.: 1450 − 800 = 650."
+          en: "Both years are AD: 1450 − 800 = 650."
+      - type: single-choice
+        id: zeitleiste-lesen
+        text:
+          de: "Auf einer genauen Zeitleiste liegt ein Ereignis 3 cm links von einem anderen. Was sagt das?"
+          en: "On an exact timeline one event lies 3 cm to the left of another. What does that tell you?"
+        options:
+          - text: { de: Es war früher als das andere., en: It was earlier than the other one. }
+            correct: true
+            info: { de: "Links ist früher, rechts ist später.", en: "Left is earlier, right is later." }
+          - text: { de: Es war später als das andere., en: It was later than the other one. }
+            correct: false
+            info: { de: "Dann müsste es rechts liegen.", en: "Then it would have to lie to the right." }
+          - text: { de: Es war gleichzeitig., en: It was at the same time. }
+            correct: false
+            info:
+              {
+                de: "Gleichzeitige Ereignisse liegen an derselben Stelle.",
+                en: "Events at the same time lie at the same place.",
+              }
+        explanation:
+          de: "Auf der Zeitleiste steht das Frühere links. Der Abstand zeigt, wie viel Zeit zwischen den Ereignissen liegt."
+          en: "On a timeline the earlier thing stands on the left. The gap shows how much time lies between the events."
