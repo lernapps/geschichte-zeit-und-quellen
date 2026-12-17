@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Spuren und Quellen
+  en: Traces and sources
+summary:
+  de: "Leitfrage: Woher wissen wir etwas über die Vergangenheit?"
+  en: "Key question: How do we know about the past?"
+pages: [spuren, quellenarten, quelle-und-darstellung, ueberrest-und-tradition, archaeologie]

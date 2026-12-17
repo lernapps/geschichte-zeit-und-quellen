@@ -1,0 +1,215 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Arten historischer Quellen
+  en: Types of historical sources
+description:
+  de: Schriftliche, bildliche, gegenständliche und mündliche Quellen unterscheiden.
+  en: Tell written, pictorial, object and spoken sources apart.
+competencies: [quellenarten]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Die Schatzkiste
+      en: The treasure chest
+    blocks:
+      - type: text
+        text:
+          de: |
+            Mias Familie hat eine Kiste mit alten Dingen. Mia und ihre Familie sind erfunden. Aus diesen Dingen kannst du viel über früher erfahren. Alles, woraus wir etwas über die Vergangenheit lernen, heißt **Quelle**.
+          en: |
+            Mia's family has a box of old things. Mia and her family are invented. You can learn a lot about the past from these things. Everything we can learn about the past from is called a **source**.
+      - type: labelled-figure
+        image: images/schatzkiste.svg
+        alt:
+          de: "Fünf Dinge liegen auf einem Tisch: 1 ein Foto, 2 ein Brief, 3 eine Taschenuhr, 4 eine Kassette mit einer Aufnahme und 5 ein Zeitungsausschnitt."
+          en: "Five things lie on a table: 1 a photo, 2 a letter, 3 a pocket watch, 4 a cassette with a recording and 5 a newspaper cutting."
+        caption:
+          de: Dinge aus Mias Schatzkiste (erfundene Familie)
+          en: Things from Mia's treasure chest (invented family)
+        legend: true
+        labels:
+          - {
+              marker: "1",
+              x: 19,
+              y: 28,
+              text:
+                {
+                  de: "Foto: Mias Urgroßeltern vor ihrem Haus",
+                  en: "Photo: Mia's great-grandparents in front of their house",
+                },
+            }
+          - {
+              marker: "2",
+              x: 47,
+              y: 30,
+              text: { de: "Brief: Mias Oma schreibt an eine Freundin", en: "Letter: Mia's gran writes to a friend" },
+            }
+          - {
+              marker: "3",
+              x: 78,
+              y: 30,
+              text:
+                { de: "Taschenuhr: gehörte Mias Urgroßvater", en: "Pocket watch: belonged to Mia's great-grandfather" },
+            }
+          - {
+              marker: "4",
+              x: 26,
+              y: 70,
+              text:
+                {
+                  de: "Kassette: Mias Oma erzählt vom Dorffest",
+                  en: "Cassette: Mia's gran tells about the village fair",
+                },
+            }
+          - {
+              marker: "5",
+              x: 60,
+              y: 71,
+              text:
+                {
+                  de: "Zeitungsausschnitt: Bericht über das Dorffest",
+                  en: "Newspaper cutting: report on the village fair",
+                },
+            }
+        source: { de: eigene Zeichnung, en: own drawing }
+        author: Oliver Jägle
+        licence: CC0-1.0
+  - type: section
+    id: erklaerung
+    title:
+      de: Vier Arten von Quellen
+      en: Four types of sources
+    blocks:
+      - type: text
+        text:
+          de: |
+            Historiker sortieren Quellen nach ihrer Art:
+
+            - **Schriftliche Quellen** (Textquellen): Briefe, Tagebücher, Urkunden, Zeitungen.
+            - **Bildliche Quellen**: Fotos, Gemälde, Zeichnungen, Filme.
+            - **Gegenständliche Quellen** (Sachquellen): Werkzeuge, Kleidung, Gebäude, Münzen.
+            - **Mündliche Quellen**: Erzählungen von Menschen, die etwas erlebt haben, oder Lieder und Geschichten, die weitergegeben wurden.
+          en: |
+            Historians sort sources by their type:
+
+            - **Written sources**: letters, diaries, documents, newspapers.
+            - **Pictorial sources**: photos, paintings, drawings, films.
+            - **Object sources** (material sources): tools, clothes, buildings, coins.
+            - **Spoken sources**: accounts by people who experienced something, or songs and stories that were passed on.
+      - type: definition
+        term: { de: Quelle, en: Source }
+        explanation:
+          de: Alles, woraus wir etwas über die Vergangenheit erfahren können.
+          en: Everything we can learn something about the past from.
+      - type: definition
+        term: { de: Schriftliche Quelle, en: Written source }
+        explanation:
+          de: Eine Quelle in Textform, zum Beispiel ein Brief.
+          en: A source in the form of text, for example a letter.
+      - type: definition
+        term: { de: Bildliche Quelle, en: Pictorial source }
+        explanation:
+          de: Eine Quelle als Bild, zum Beispiel ein Foto.
+          en: A source as a picture, for example a photo.
+      - type: definition
+        term: { de: Gegenständliche Quelle, en: Object source }
+        explanation:
+          de: Ein Gegenstand aus früherer Zeit, zum Beispiel eine Taschenuhr.
+          en: An object from an earlier time, for example a pocket watch.
+      - type: definition
+        term: { de: Mündliche Quelle, en: Spoken source }
+        explanation:
+          de: Etwas, das Menschen erzählen, zum Beispiel die Erinnerung einer Oma.
+          en: Something people tell, for example a gran's memory.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: matching
+        id: quellenarten-sortieren
+        text:
+          de: "Zu welcher Art von Quelle gehört jedes Ding aus Mias Schatzkiste?"
+          en: "Which type of source does each thing from Mia's treasure chest belong to?"
+        pairs:
+          - {
+              left: { de: "Ein Foto der Urgroßeltern", en: "A photo of the great-grandparents" },
+              right: { de: bildliche Quelle, en: pictorial source },
+            }
+          - {
+              left: { de: "Ein Brief von Mias Oma", en: "A letter from Mia's gran" },
+              right: { de: schriftliche Quelle, en: written source },
+            }
+          - {
+              left: { de: "Die Taschenuhr des Urgroßvaters", en: "The great-grandfather's pocket watch" },
+              right: { de: gegenständliche Quelle, en: object source },
+            }
+          - {
+              left: { de: "Omas Erzählung vom Dorffest", en: "Gran's story of the village fair" },
+              right: { de: mündliche Quelle, en: spoken source },
+            }
+        explanation:
+          de: "Entscheidend ist, in welcher Form uns die Quelle etwas sagt: als Bild, als Text, als Gegenstand oder als Erzählung."
+          en: "What matters is in which form the source tells us something: as a picture, as text, as an object or as a story."
+      - type: single-choice
+        id: quellenarten-eine
+        text:
+          de: "Ein Museum zeigt einen Faustkeil aus Stein. Welche Art Quelle ist das?"
+          en: "A museum shows a stone hand axe. What type of source is it?"
+        options:
+          - text: { de: Eine schriftliche Quelle, en: A written source }
+            correct: false
+            info: { de: "Ein Faustkeil enthält keinen Text.", en: "A hand axe contains no text." }
+          - text: { de: Eine gegenständliche Quelle, en: An object source }
+            correct: true
+            info: { de: "Er ist ein Gegenstand aus früherer Zeit.", en: "It is an object from an earlier time." }
+          - text: { de: Eine mündliche Quelle, en: A spoken source }
+            correct: false
+            info:
+              {
+                de: "Niemand hat ihn erzählt. Er liegt als Gegenstand vor.",
+                en: "Nobody told it. It exists as an object.",
+              }
+        explanation:
+          de: "Werkzeuge, Waffen und Schmuck sind gegenständliche Quellen."
+          en: "Tools, weapons and jewellery are object sources."
+      - type: matching
+        id: quellenarten-schule
+        text:
+          de: "Zu welcher Art von Quelle gehört jedes Beispiel aus dem Schulalltag?"
+          en: "Which type of source does each example from school life belong to?"
+        pairs:
+          - {
+              left: { de: "Ein Zeugnis auf Papier", en: "A school report on paper" },
+              right: { de: schriftliche Quelle, en: written source },
+            }
+          - {
+              left: { de: "Ein Klassenfoto", en: "A class photo" },
+              right: { de: bildliche Quelle, en: pictorial source },
+            }
+          - {
+              left: { de: "Eine alte Schulbank", en: "An old school desk" },
+              right: { de: gegenständliche Quelle, en: object source },
+            }
+          - {
+              left:
+                {
+                  de: "Die Erinnerung einer Lehrerin an ihre erste Klasse",
+                  en: "A teacher's memory of her first class",
+                },
+              right: { de: mündliche Quelle, en: spoken source },
+            }
+        explanation:
+          de: "Papier mit Text ist schriftlich, ein Foto ist bildlich, ein Gegenstand ist gegenständlich, eine Erzählung ist mündlich."
+          en: "Paper with text is written, a photo is pictorial, a thing is an object source, a story is spoken."
+      - type: true-false
+        id: quellenarten-mehrere
+        text:
+          de: "Ein Zeitungsausschnitt mit einem Foto kann zwei Arten von Quelle zugleich sein."
+          en: "A newspaper cutting with a photo can be two types of source at once."
+        answer: true
+        explanation:
+          de: "Richtig. Der Text ist eine schriftliche, das Foto eine bildliche Quelle. Ein Gegenstand kann also mehrere Quellen enthalten."
+          en: "Right. The text is a written source, the photo a pictorial source. So one object can hold several sources."
