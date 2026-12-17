@@ -85,3 +85,10 @@ Exercise ids are `<page>-<what>`, e.g. `zeitrechnung-abstand`.
 2. List the chapter in `src/app.yaml`, the pages in `chapter.yaml`, each page names its `competencies`.
 3. Start the chapter with the Leitfrage and, if it needs a timeline, a `ZeitstrahlAnzeige` block.
 4. Write German and English together. Run `npx vp check --fix`, `npx --no -- lernapps check`, commit.
+
+## Rules learned from mistakes
+
+- Build `ordering` options without a year; a year in an option gives the order away (rule of the epic).
+- `explainer-text-load`: after at most four text or definition blocks put an exercise or a figure.
+- `ZeitstrahlAnzeige`: `abschnitt` on the scales `leben` and `familie` is the span of the boxes; the epoch bar is
+  only drawn on `gross`. Epoch names carry soft hyphens (U+00AD) for 360 px. Years before Christ are negative.

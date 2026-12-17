@@ -1,10 +1,13 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
-languages: [de]
-chapters: [thema]
+strand: geschichte/grundlagen
+title:
+  de: "Werkzeugkasten: Zeit und Quellen"
+  en: "Toolbox: time and sources"
+intro:
+  de: |
+    Geschichte ist das, was wir über die Vergangenheit herausfinden. Dafür brauchst du zwei Werkzeuge: den **Zeitstrahl**, mit dem du ordnest, *wann* etwas war, und die **Quellenlupe**, mit der du prüfst, *woher* wir etwas wissen. Du öffnest diesen Werkzeugkasten in allen späteren Geschichte-Explainern wieder.
+  en: |
+    History is what we find out about the past. You need two tools for that: the **timeline**, which helps you to put things in order of *when* they happened, and the **source lens**, which helps you to check *how* we know something. You will open this toolbox again in all later history explainers.
+languages: [de, en]
+chapters: [zeit]

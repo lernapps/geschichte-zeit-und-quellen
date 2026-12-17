@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { app-content-guide: 1 }
 ---
 
 # Plan: geschichte-zeit-und-quellen, first version
