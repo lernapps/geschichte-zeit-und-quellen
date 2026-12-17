@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img">
+  <rect width="400" height="260" fill="#fff" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="0" y="0" width="400" height="22" fill="#6aa66a" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="0" y="22" width="400" height="58" fill="#c9a77c" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="0" y="80" width="400" height="60" fill="#b08a5b" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="0" y="140" width="400" height="60" fill="#94724a" stroke="#1a1a1a" stroke-width="2"/>
+  <rect x="0" y="200" width="400" height="60" fill="#7a5b3a" stroke="#1a1a1a" stroke-width="2"/>
+  <!-- 1 Plastikflasche -->
+  <rect x="108" y="38" width="28" height="22" rx="4" fill="#bfe3f5" stroke="#1a1a1a" stroke-width="3"/>
+  <rect x="116" y="30" width="12" height="9" fill="#bfe3f5" stroke="#1a1a1a" stroke-width="3"/>
+  <!-- 2 Murmel -->
+  <circle cx="262" cy="108" r="12" fill="#f472b6" stroke="#1a1a1a" stroke-width="3"/>
+  <path d="M254 104 Q262 98 270 106" fill="none" stroke="#fff" stroke-width="3"/>
+  <!-- 3 Muenze -->
+  <circle cx="140" cy="170" r="14" fill="#fcd34d" stroke="#1a1a1a" stroke-width="3"/>
+  <circle cx="140" cy="170" r="7" fill="none" stroke="#1a1a1a" stroke-width="2"/>
+  <!-- 4 Tonscherbe -->
+  <path d="M268 222 L312 214 L322 240 L290 252 L270 244 Z" fill="#c2410c" stroke="#1a1a1a" stroke-width="3"/>
+  <path d="M278 228 L308 224" stroke="#fed7aa" stroke-width="3"/>
+</svg>
