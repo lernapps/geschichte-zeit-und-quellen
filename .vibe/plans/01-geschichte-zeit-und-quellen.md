@@ -216,7 +216,7 @@ Komponente `ZeitstrahlAnzeige`: zeigt Strahl mit Epochen (Farbe, Muster, Name), 
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code abgeschlossen; Vorschau-PR geöffnet, nicht veröffentlicht. Bestätigungen kamen vom Orchestrator statt vom Ersteller.
 
 ### Creator turns after the plan
 
@@ -225,3 +225,8 @@ Komponente `ZeitstrahlAnzeige`: zeigt Strahl mit Epochen (Farbe, Muster, Name), 
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+## Prüfung durch Dritte (Funde und Änderungen)
+
+Zwei Prüfer (Lernende, Fach). Übernommen: Pyramide um 2600 v. Chr.; „Startpunkt“ statt „Nullpunkt“; 1229 nur als Warnung vor dem vergessenen Abzug; Römische Überlieferung bei 753/509; Münze datiert nur „nicht älter als“, Radiokarbon bis etwa 50 000 Jahre; Überrest „weniger auf Wirkung angelegt“; Spielzeug im Grab ersetzt; Pest 1350 statt Gutenberg als Mittelalter-Beispiel; Titel „Vier Ereignisse“; Caesar „wahrscheinlich“; Hinweis auf europäische Einteilung und „nach üblicher Zählung“ bei 476; Jahrhundertregel mit Ausnahme auf 00 schon auf der ersten Stelle; Gestaucht erklärt; ordering-Beispiel eindeutig (zehnter Geburtstag).
+Offen gelassen (im PR genannt): Überrest/Tradition: Erklärung steht nach der ersten Frage; englisches „Tradition“ bleibt mit Zusatz; zwei Zuordnungen mit nur zwei Paaren; feste Jahreszahl 2026 in Beispielen; schmale Spalte bei ordering (Runtime-CSS, an Orchestrator melden).

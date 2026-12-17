@@ -51,17 +51,17 @@ blocks:
       - type: text
         text:
           de: |
-            Ein **Überrest** ist eine Quelle, die zufällig erhalten ist: ein Einkaufszettel, eine Scherbe, ein Spielzeug im Grab. Niemand wollte damit etwas für später sagen.
+            Ein **Überrest** ist eine Quelle, die zufällig erhalten ist: ein Einkaufszettel, eine Scherbe, ein Knochen im Abfall. Niemand wollte damit etwas für später sagen.
 
             Eine **Tradition** (auch **Überlieferung**) ist eine Quelle, die jemand **mit Absicht** für spätere Zeiten gemacht hat: eine Chronik, eine Inschrift auf einem Denkmal, ein Lebensbericht.
 
-            Beide sind wertvoll. Ein Überrest ist oft ehrlicher, weil er nichts beweisen will. Eine Tradition sagt dir, was jemand die Nachwelt wissen lassen wollte. Darum fragst du bei ihr besonders: **Warum** wurde das geschrieben?
+            Beide sind wertvoll. Ein Überrest ist oft weniger auf Wirkung angelegt, weil er nichts beweisen will. Eine Tradition sagt dir, was jemand die Nachwelt wissen lassen wollte. Darum fragst du bei ihr besonders: **Warum** wurde das geschrieben?
           en: |
-            An **Überrest** (unintentional source) is a source that survived by chance: a shopping list, a pot shard, a toy in a grave. Nobody wanted to say something to later times with it.
+            An **Überrest** (unintentional source) is a source that survived by chance: a shopping list, a pot shard, a bone in a rubbish heap. Nobody wanted to say something to later times with it.
 
             A **Tradition** (intentional source, also called a handed-down source) is a source that somebody made **on purpose** for later times: a chronicle, an inscription on a monument, an account of a life.
 
-            Both are valuable. An Überrest is often more honest, because it does not want to prove anything. A Tradition tells you what somebody wanted future people to know. That is why you ask especially: **Why** was this written?
+            Both are valuable. An Überrest is often less made for effect, because it does not want to prove anything. A Tradition tells you what somebody wanted future people to know. That is why you ask especially: **Why** was this written?
       - type: definition
         term: { de: Überrest, en: Überrest (unintentional source) }
         explanation:
@@ -153,7 +153,7 @@ blocks:
           en: "Is the source an Überrest or a Tradition? Match."
         pairs:
           - {
-              left: { de: "Ein Spielzeug, das in einem Grab lag", en: "A toy that lay in a grave" },
+              left: { de: "Eine Scherbe aus einem Abfallhaufen", en: "A shard from a rubbish heap" },
               right: { de: Überrest, en: Überrest },
             }
           - {
@@ -165,5 +165,5 @@ blocks:
               right: { de: Tradition, en: Tradition },
             }
         explanation:
-          de: "Das Spielzeug wurde nicht für die Nachwelt ins Grab gelegt, um uns etwas zu erzählen. Die Chronik wurde dafür geschrieben."
-          en: "The toy was not put in the grave to tell us something. The chronicle was written for exactly that."
+          de: "Die Scherbe wurde weggeworfen, nicht um uns etwas zu erzählen. Die Chronik wurde dafür geschrieben."
+          en: "The shard was thrown away, not to tell us something. The chronicle was written for exactly that."

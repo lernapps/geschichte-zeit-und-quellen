@@ -86,7 +86,10 @@ blocks:
             - { de: Erfindung der Schrift, en: invention of writing }
           - - { de: Antike, en: Ancient times }
             - { de: etwa 3000 v. Chr. bis 500, en: about 3000 BC to AD 500 }
-            - { de: Ende des Weströmischen Reichs 476, en: end of the Western Roman Empire in AD 476 }
+            - {
+                de: Ende des Weströmischen Reichs 476 (nach üblicher Zählung),
+                en: end of the Western Roman Empire in AD 476 (by the usual count),
+              }
           - - { de: Mittelalter, en: Middle Ages }
             - { de: etwa 500 bis 1500, en: about AD 500 to 1500 }
             - { de: Zeit um 1500, en: the time around 1500 }
@@ -96,9 +99,9 @@ blocks:
       - type: text
         text:
           de: |
-            Die Grenzen sind **ungefähr**. Es gibt kein Jahr, in dem plötzlich alle Menschen im Mittelalter statt in der Antike lebten. Auch Bücher und Länder setzen die Grenzen manchmal etwas anders. Epochen sind eine Ordnung, die Menschen später erfunden haben.
+            Die Grenzen sind **ungefähr**. Es gibt kein Jahr, in dem plötzlich alle Menschen im Mittelalter statt in der Antike lebten. Auch Bücher und Länder setzen die Grenzen manchmal etwas anders. Die Einteilung stammt aus der europäischen Geschichte. Epochen sind eine Ordnung, die Menschen später erfunden haben.
           en: |
-            The limits are **rough**. There is no year in which all people suddenly lived in the Middle Ages instead of Ancient times. Books and countries also draw the limits a little differently. Periods are an order that people thought up later.
+            The limits are **rough**. There is no year in which all people suddenly lived in the Middle Ages instead of Ancient times. Books and countries also draw the limits a little differently. The division comes from European history. Periods are an order that people thought up later.
       - type: definition
         term: { de: Epoche, en: Period (epoch) }
         explanation:
@@ -150,14 +153,14 @@ blocks:
           en: "Match each event to its period."
         pairs:
           - {
-              left: { de: "Gutenberg druckt um 1450", en: "Gutenberg prints about 1450" },
+              left: { de: "Die Pest erreicht Europa um 1350", en: "The plague reaches Europe about 1350" },
               right: { de: Mittelalter, en: Middle Ages },
             }
           - {
               left:
                 {
-                  de: "Der Bau der Cheops-Pyramide um 2500 v. Chr.",
-                  en: "The building of the Great Pyramid about 2500 BC",
+                  de: "Der Bau der Cheops-Pyramide um 2600 v. Chr.",
+                  en: "The building of the Great Pyramid about 2600 BC",
                 },
               right: { de: Antike, en: Ancient times },
             }
@@ -170,8 +173,8 @@ blocks:
               right: { de: Urgeschichte, en: Prehistory },
             }
         explanation:
-          de: "Gutenberg liegt knapp vor der Grenze um 1500, also im Mittelalter. 1989 ist nach 1500: Neuzeit. 2500 v. Chr. liegt nach 3000 v. Chr.: Antike. Vor 20 000 Jahren gab es noch keine Schrift."
-          en: "Gutenberg lies just before the limit around 1500, so in the Middle Ages. 1989 is after 1500: Modern times. 2500 BC is after 3000 BC: Ancient times. 20 000 years ago there was no writing yet."
+          de: "Die Pest um 1350 liegt vor der Grenze um 1500, also im Mittelalter. 1989 ist nach 1500: Neuzeit. 2600 v. Chr. liegt nach 3000 v. Chr.: Antike. Vor 20 000 Jahren gab es noch keine Schrift."
+          en: "The plague about 1350 lies before the limit around 1500, so in the Middle Ages. 1989 is after 1500: Modern times. 2600 BC is after 3000 BC: Ancient times. 20 000 years ago there was no writing yet."
   - type: section
     id: urteil
     title:
@@ -264,6 +267,6 @@ blocks:
       - type: text
         text:
           de: |
-            Zeitleisten begegnen dir überall: im Kalender, im Verlauf deines Handys, im Stammbaum deiner Familie. Wenn du nächstes Mal ein Datum liest, frag dich: Wo liegt das auf dem Strahl, und was war davor?
+            Zeitleisten begegnen dir überall: im Kalender, im Stundenplan, auf Fotos, die nach Datum sortiert sind. Wenn du nächstes Mal ein Datum liest, frag dich: Wo liegt das auf dem Strahl, und was war davor?
           en: |
-            Timelines are everywhere: in a calendar, in your phone's history, in your family tree. Next time you read a date, ask yourself: Where is that on the line, and what came before?
+            Timelines are everywhere: in a calendar, in a school timetable, in photos sorted by date. Next time you read a date, ask yourself: Where is that on the line, and what came before?

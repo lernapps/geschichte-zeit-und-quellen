@@ -74,11 +74,11 @@ blocks:
       - type: text
         text:
           de: |
-            Viele Länder zählen die Jahre ab **Christi Geburt**. Das ist der Nullpunkt der Zeitrechnung. Alles danach heißt **n. Chr.** (nach Christus). Alles davor heißt **v. Chr.** (vor Christus). Bei **v. Chr.** wird rückwärts gezählt: Je größer die Zahl, desto früher. 300 v. Chr. ist früher als 200 v. Chr.
+            Viele Länder zählen die Jahre ab **Christi Geburt**. Die Zählung beginnt mit dem Jahr 1 n. Chr. Alles danach heißt **n. Chr.** (nach Christus). Alles davor heißt **v. Chr.** (vor Christus). Bei **v. Chr.** wird rückwärts gezählt: Je größer die Zahl, desto früher. 300 v. Chr. ist früher als 200 v. Chr.
 
             Die Reihenfolge ist: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n. Chr. **Ein Jahr 0 gibt es nicht.** Auf 1 v. Chr. folgt gleich 1 n. Chr.
           en: |
-            Many countries count the years from the **birth of Christ**. That is the zero point of our dating. Everything after it is **AD** (anno Domini, "in the year of the Lord"). Everything before it is **BC** (before Christ). BC years are counted backwards: the bigger the number, the earlier. 300 BC is earlier than 200 BC.
+            Many countries count the years from the **birth of Christ**. The counting starts with the year AD 1. Everything after it is **AD** (anno Domini, "in the year of the Lord"). Everything before it is **BC** (before Christ). BC years are counted backwards: the bigger the number, the earlier. 300 BC is earlier than 200 BC.
 
             The order is: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC is followed straight away by AD 1.
       - type: definition
@@ -117,8 +117,8 @@ blocks:
                 en: "200 BC is closer to the birth of Christ, so it is later than 300 BC.",
               }
         explanation:
-          de: "Vor Christi Geburt zählt die Zahl die Jahre bis zum Nullpunkt. Mehr Jahre bis zum Nullpunkt heißt: früher."
-          en: "Before the birth of Christ the number counts the years up to the zero point. More years to the zero point means: earlier."
+          de: "Vor Christi Geburt zählt die Zahl die Jahre bis zum Startpunkt. Mehr Jahre bis zum Startpunkt heißt: früher."
+          en: "Before the birth of Christ the number counts the years up to the starting point. More years to the starting point means: earlier."
       - type: text
         text:
           de: |
@@ -164,8 +164,8 @@ blocks:
       - type: number
         id: zeitrechnung-vor-christus
         text:
-          de: "Wie viele Jahre liegen zwischen 753 v. Chr. und 509 v. Chr.?"
-          en: "How many years lie between 753 BC and 509 BC?"
+          de: "Nach römischer Überlieferung wurde Rom 753 v. Chr. gegründet und die Republik begann 509 v. Chr. Wie viele Jahre liegen dazwischen?"
+          en: "According to Roman tradition Rome was founded in 753 BC and the Republic began in 509 BC. How many years lie between?"
         answer: 244
         tolerance: 0
         unit: { de: Jahre, en: years }
@@ -179,5 +179,5 @@ blocks:
           en: "Between the year 1 BC and the year AD 1 there is a year 0."
         answer: false
         explanation:
-          de: "Falsch. Auf 1 v. Chr. folgt direkt 1 n. Chr. Darum zieht man beim Rechnen über Christi Geburt 1 ab. Manche Bücher rechnen ohne diese 1 und kommen auf 1229 statt 1228 Jahre zwischen 753 v. Chr. und 476."
-          en: "False. 1 BC is followed directly by AD 1. That is why you take away 1 when you count across the birth of Christ. Some books leave out this 1 and get 1229 instead of 1228 years between 753 BC and AD 476."
+          de: "Falsch. Auf 1 v. Chr. folgt direkt 1 n. Chr. Darum zieht man beim Rechnen über Christi Geburt 1 ab. Wer die 1 vergisst, kommt auf 1229 statt 1228 Jahre zwischen 753 v. Chr. und 476."
+          en: "False. 1 BC is followed directly by AD 1. That is why you take away 1 when you count across the birth of Christ. Whoever forgets this 1 gets 1229 instead of 1228 years between 753 BC and AD 476."

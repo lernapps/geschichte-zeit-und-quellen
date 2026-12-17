@@ -142,13 +142,10 @@ blocks:
           - { de: Mia wird geboren, en: Mia is born }
           - { de: Mia lernt laufen, en: Mia learns to walk }
           - { de: Mia kommt in die Schule, en: Mia starts school }
-          - {
-              de: Mia fährt zum ersten Mal allein mit dem Rad zur Schule,
-              en: Mia cycles to school on her own for the first time,
-            }
+          - { de: Mia feiert ihren zehnten Geburtstag, en: Mia celebrates her tenth birthday }
         explanation:
-          de: Auf dem Zeitstrahl steht das Frühere links. Zuerst wird ein Kind geboren (2015), dann lernt es laufen (etwa 2016), dann kommt die Schule (2021). Allein mit dem Rad fährt Mia erst danach.
-          en: On a timeline the earlier things are on the left. First a child is born (2015), then it learns to walk (about 2016), then school starts (2021). Mia cycles on her own only after that.
+          de: Auf dem Zeitstrahl steht das Frühere links. Zuerst wird ein Kind geboren (2015), dann lernt es laufen (etwa 2016), dann kommt die Schule (2021). Ihren zehnten Geburtstag feiert Mia erst danach (2025).
+          en: On a timeline the earlier things are on the left. First a child is born (2015), then it learns to walk (about 2016), then school starts (2021). Mia celebrates her tenth birthday only after that (2025).
       - type: true-false
         id: vergangenheit-geschichte
         text:

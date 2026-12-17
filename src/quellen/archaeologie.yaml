@@ -76,13 +76,13 @@ blocks:
             **Archäologinnen und Archäologen** erforschen die Vergangenheit mit Funden aus der Erde. Sie arbeiten in drei Schritten:
 
             1. **Ausgraben:** Sie tragen die Erde vorsichtig Schicht für Schicht ab. Sie fotografieren, zeichnen und messen, wo jeder **Fund** liegt.
-            2. **Datieren:** Sie bestimmen das Alter. Tiefere Schichten sind älter. Bei Holz oder Knochen misst man, wie viel von einem bestimmten Kohlenstoff noch da ist (**Radiokarbonmethode**). Eine Münze trägt oft eine Jahreszahl.
+            2. **Datieren:** Sie bestimmen das Alter. Tiefere Schichten sind älter. Bei Holz oder Knochen misst man, wie viel von einem bestimmten Kohlenstoff noch da ist (**Radiokarbonmethode**). Eine Münze zeigt, dass der Fund nicht älter sein kann als ihre Prägung. Das Radiokarbon gilt nur bis etwa 50 000 Jahre und gibt eine Spanne an.
             3. **Deuten:** Sie fragen, wozu der Fund diente, wer ihn benutzte und was er über das Leben damals sagt.
           en: |
             **Archaeologists** study the past with finds from the ground. They work in three steps:
 
             1. **Digging:** They remove the soil carefully, layer by layer. They photograph, draw and measure where every **find** lies.
-            2. **Dating:** They work out the age. Deeper layers are older. For wood or bone you measure how much of a certain kind of carbon is left (**radiocarbon dating**). A coin often carries a year.
+            2. **Dating:** They work out the age. Deeper layers are older. For wood or bone you measure how much of a certain kind of carbon is left (**radiocarbon dating**). A coin shows that the find cannot be older than when it was minted. Radiocarbon only works up to about 50 000 years and gives a range.
             3. **Interpreting:** They ask what the find was for, who used it and what it says about life back then.
       - type: definition
         term: { de: Archäologie, en: Archaeology }
@@ -143,10 +143,9 @@ blocks:
                 de: "Aus dem Rest des Kohlenstoffs kann man das Alter berechnen.",
                 en: "You can calculate the age from the carbon that is left.",
               }
-          - text: { de: Man liest die Jahreszahl auf einer Münze., en: You read the year on a coin. }
+          - text: { de: "Man fragt, wann eine Münze geprägt wurde.", en: "You ask when a coin was minted." }
             correct: true
-            info:
-              { de: "Die Zahl sagt, wann die Münze geprägt wurde.", en: "The number says when the coin was minted." }
+            info: { de: "Der Fund kann nicht älter sein als die Münze.", en: "The find cannot be older than the coin." }
           - text: { de: "Man fragt den Fund, wie alt er ist.", en: "You ask the find how old it is." }
             correct: false
             info:

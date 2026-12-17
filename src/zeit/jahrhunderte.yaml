@@ -16,9 +16,9 @@ blocks:
       - type: text
         text:
           de: |
-            Ein **Jahrhundert** hat 100 Jahre. Ein **Jahrtausend** hat 1000 Jahre. Das **1. Jahrhundert** besteht aus den Jahren 1 bis 100, das **2. Jahrhundert** aus den Jahren 101 bis 200. Du siehst: Die Zahl des Jahrhunderts ist immer um 1 größer als die ersten Ziffern des Jahres.
+            Ein **Jahrhundert** hat 100 Jahre. Ein **Jahrtausend** hat 1000 Jahre. Das **1. Jahrhundert** besteht aus den Jahren 1 bis 100, das **2. Jahrhundert** aus den Jahren 101 bis 200. Du siehst: Die Zahl des Jahrhunderts ist meist um 1 größer als die ersten Ziffern des Jahres (Ausnahme: Jahre auf 00, siehe unten).
           en: |
-            A **century** has 100 years. A **millennium** has 1000 years. The **1st century** is made of the years 1 to 100, the **2nd century** of the years 101 to 200. You can see that the number of the century is always 1 more than the first digits of the year.
+            A **century** has 100 years. A **millennium** has 1000 years. The **1st century** is made of the years 1 to 100, the **2nd century** of the years 101 to 200. You can see that the number of the century is usually 1 more than the first digits of the year (exception: years ending in 00, see below).
       - type: number
         id: jahrhunderte-1517
         text:
