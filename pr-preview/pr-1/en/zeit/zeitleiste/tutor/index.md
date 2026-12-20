@@ -83,12 +83,13 @@ On an exact timeline the same gap means the same time. The big line above is **s
 
 ### Exercise zeitleiste-lesen
 
-- Task: On an exact timeline one event lies 3 cm to the left of another. What does that tell you?
+- Task: On an exact timeline the events A and B lie 2 cm apart, B and C 4 cm. What is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It was earlier than the other one. – Left is earlier, right is later.
-  - ✗ It was later than the other one. – Then it would have to lie to the right.
-  - ✗ It was at the same time. – Events at the same time lie at the same place.
-- Solution: It was earlier than the other one.
-- Explanation: On a timeline the earlier thing stands on the left. The gap shows how much time lies between the events.
+  - ✓ Twice as much time passes between B and C as between A and B. – On an exact timeline the gap is a measure of the time.
+  - ✗ Half as much time passes between B and C as between A and B. – The bigger gap means more time, not less.
+  - ✗ The same time passes in both gaps, because it is always two events. – What counts is the length of the gap, not the number of events.
+  - ✗ You cannot say anything, because you do not know the years. – You can see the ratio of the times from the ratio of the gaps.
+- Solution: Twice as much time passes between B and C as between A and B.
+- Explanation: With an even scale it holds: twice the gap means twice the time.
 - Link: [../?via=tutor#zeitleiste-lesen](../?via=tutor#zeitleiste-lesen)

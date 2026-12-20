@@ -106,8 +106,13 @@ Historians sort sources by their type:
 
 ### Exercise quellenarten-mehrere
 
-- Task: A newspaper cutting with a photo can be two types of source at once.
-- Answer format: choose “true” or “false”
-- Solution: The statement is true.
-- Explanation: Right. The text is a written source, the photo a pictorial source. So one object can hold several sources.
+- Task: On a cassette, Mia's gran tells how the village fair used to be. How do you classify that?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ The recording carries a spoken source, the cassette itself is an object. – The story is spoken. The cassette keeps it and is an object as a thing.
+  - ✗ It is a written source, because the recording was saved. – Saved does not mean written. Here somebody speaks.
+  - ✗ It is a pictorial source, because you play the recording. – There is no picture. You only hear the voice.
+  - ✗ It is not a source, because nobody wrote anything down. – Sources do not have to be written. Stories are sources too.
+- Solution: The recording carries a spoken source, the cassette itself is an object.
+- Explanation: What counts is the form in which the source speaks. A story stays spoken, even when it is recorded.
 - Link: [../?via=tutor#quellenarten-mehrere](../?via=tutor#quellenarten-mehrere)

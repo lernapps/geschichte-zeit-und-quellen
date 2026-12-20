@@ -128,8 +128,9 @@ Auch von dir bleiben Quellen: Fotos, Nachrichten, Zeichnungen. Vielleicht erfors
 - Aufgabe: Jemand findet einen Brief von 1920 und sagt: So haben alle Menschen damals gedacht. Wie beurteilst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zu allgemein: Ein Brief zeigt die Sicht eines Menschen. Man braucht mehr Quellen. – Jede Quelle hat einen Verfasser mit eigener Sicht.
-  - ✗ Richtig: Eine Quelle zeigt immer, was alle dachten. – Ein Mensch spricht nicht für alle.
-- Lösung: Zu allgemein: Ein Brief zeigt die Sicht eines Menschen. Man braucht mehr Quellen.
+  - ✓ Zu allgemein: Ein Brief zeigt die Sicht eines Menschen, man braucht mehr Quellen. – Jede Quelle hat einen Verfasser mit eigener Sicht.
+  - ✗ Richtig: Ein Brief aus der Zeit ist eine Quelle und zeigt, wie alle dachten. – Ein Mensch spricht nicht für alle.
+  - ✗ Falsch: Ein Brief ist keine Quelle, weil ihn nur eine Person schrieb. – Auch ein Brief einer Person ist eine Quelle, nur eben mit einer Sicht.
+- Lösung: Zu allgemein: Ein Brief zeigt die Sicht eines Menschen, man braucht mehr Quellen.
 - Erklärung: Gute Urteile stützen sich auf mehrere Quellen verschiedener Art und fragen: Wer? Für wen? Warum?
 - Link: [../?via=tutor#urteil-quellen-art](../?via=tutor#urteil-quellen-art)

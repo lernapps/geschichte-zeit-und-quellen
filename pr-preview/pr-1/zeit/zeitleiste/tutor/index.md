@@ -83,12 +83,13 @@ Auf einer genauen Zeitleiste bedeutet gleicher Abstand gleich viel Zeit. Der gro
 
 ### Aufgabe zeitleiste-lesen
 
-- Aufgabe: Auf einer genauen Zeitleiste liegt ein Ereignis 3 cm links von einem anderen. Was sagt das?
+- Aufgabe: Auf einer genauen Zeitleiste liegen die Ereignisse A und B 2 cm auseinander, B und C 4 cm. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es war früher als das andere. – Links ist früher, rechts ist später.
-  - ✗ Es war später als das andere. – Dann müsste es rechts liegen.
-  - ✗ Es war gleichzeitig. – Gleichzeitige Ereignisse liegen an derselben Stelle.
-- Lösung: Es war früher als das andere.
-- Erklärung: Auf der Zeitleiste steht das Frühere links. Der Abstand zeigt, wie viel Zeit zwischen den Ereignissen liegt.
+  - ✓ Zwischen B und C vergeht doppelt so viel Zeit wie zwischen A und B. – Bei einer genauen Zeitleiste ist der Abstand ein Maß für die Zeit.
+  - ✗ Zwischen B und C vergeht halb so viel Zeit wie zwischen A und B. – Der größere Abstand bedeutet mehr Zeit, nicht weniger.
+  - ✗ Zwischen beiden Abständen vergeht gleich viel Zeit, weil es immer zwei Ereignisse sind. – Es zählt die Länge des Abstands, nicht die Zahl der Ereignisse.
+  - ✗ Man kann nichts sagen, weil man die Jahreszahlen nicht kennt. – Das Verhältnis der Zeiten kannst du schon am Verhältnis der Abstände sehen.
+- Lösung: Zwischen B und C vergeht doppelt so viel Zeit wie zwischen A und B.
+- Erklärung: Bei gleichmäßiger Einteilung gilt: doppelter Abstand heißt doppelt so viel Zeit.
 - Link: [../?via=tutor#zeitleiste-lesen](../?via=tutor#zeitleiste-lesen)

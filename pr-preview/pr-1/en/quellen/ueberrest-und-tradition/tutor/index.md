@@ -20,11 +20,11 @@ Parents and teachers see here what the tutor gets. [To the page](../)
 
 ## Where the child is
 
-- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=ueberrest-zettel`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
+- The child's first message names this page and, for each exercise, the number of the task the child has in front of it, e.g. `?uebung=ueberrest-auswahl`. Look the numbers up below with the exercises. If the child comes with “Help”, `uebung=` names the exercise and `abschnitt=` its section.
 - If the message says “The app says: …”, the app showed that for the child's input. Build on it without repeating it.
 - A line like “…, no. 16: right on try 2.” comes from “Back” in the app: the exercise, the number and how far the child got with it.
 - “I practised on …:” comes from “Back to the tutor”: this page with the numbers, then for each task practised how it went, a wrong one with the input and the app's message. Start with the wrong ones, one after the other.
-- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/quellen/ueberrest-und-tradition/?via=tutor#ueberrest-zettel`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
+- Every task has a link: the address of the page, that is of this tutor page without `tutor/` and without `?…`, with the number and `via=tutor`, e.g. `…/quellen/ueberrest-und-tradition/?via=tutor#ueberrest-auswahl`. Always send it as a full address, with the scheme and host of this tutor page (e.g. `https://`). For a further task take another number of the exercise and say its text. Add: “Solve it in the app, then press ‘Back’. Paste the line here.”
 
 ## Special requirements
 
@@ -44,8 +44,6 @@ Tell whether a source survived by chance or was made for the future.
 ### By chance or on purpose?
 
 Mia's gran found an old shopping list in a book. Mia and her gran are invented. The list was never meant for later. It just survived. In the family there is also a chronicle that the great-grandfather wrote for his grandchildren. What is the difference?
-
-- Exercise `ueberrest-zettel` (below)
 
 ### Überrest and Tradition
 
@@ -74,18 +72,7 @@ Source card for a pot shard (invented example):
 
 - Exercise `ueberrest-tradition-wahr` (below)
 
-- Exercise `ueberrest-zuordnen` (below)
-
-### Exercise ueberrest-zettel
-
-- Task: The shopping list was not written for later times. It only survived by chance. What do we call such a source?
-- Answer format: choose one answer
-- Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Unintentional source (Überrest) – An Überrest survived by chance and was not made for the future.
-  - ✗ Intentional source (Tradition) – A Tradition was made on purpose for later readers. The list was not.
-- Solution: Unintentional source (Überrest)
-- Explanation: What matters is whether somebody made the source for the future. For the list: no.
-- Link: [../?via=tutor#ueberrest-zettel](../?via=tutor#ueberrest-zettel)
+- Exercise `ueberrest-heft` (below)
 
 ### Exercise ueberrest-auswahl
 
@@ -102,16 +89,26 @@ Source card for a pot shard (invented example):
 
 ### Exercise ueberrest-tradition-wahr
 
-- Task: A Tradition is always more reliable than an Überrest, because it was written on purpose.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. Whoever writes for the future often wants to show something or to look good. That is why you check a Tradition especially carefully.
+- Task: An inscription praises a king as the greatest winner of all time. How do you read it as a Tradition?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It shows how the king wanted to be seen. I check it against other sources. – A Tradition is made with a purpose. So you ask what it is meant to achieve.
+  - ✗ It is true, because inscriptions are carved in stone. – Stone lasts long, but says nothing about truth.
+  - ✗ It is worthless, because it exaggerates. – Even exaggeration tells something: it shows what the client wanted.
+  - ✗ It is an Überrest, because it happens to still be there today. – It was made on purpose for later times. That makes it a Tradition.
+- Solution: It shows how the king wanted to be seen. I check it against other sources.
+- Explanation: A Tradition tells what somebody wanted future people to know. It needs a checking eye.
 - Link: [../?via=tutor#ueberrest-tradition-wahr](../?via=tutor#ueberrest-tradition-wahr)
 
-### Exercise ueberrest-zuordnen
+### Exercise ueberrest-heft
 
-- Task: Is the source an Überrest or a Tradition? Match.
-- Answer format: match each item on the left with one on the right
-- Solution: A shard from a rubbish heap – Überrest; A chronicle that a monk wrote for later readers – Tradition
-- Explanation: The shard was thrown away, not to tell us something. The chronicle was written for exactly that.
-- Link: [../?via=tutor#ueberrest-zuordnen](../?via=tutor#ueberrest-zuordnen)
+- Task: Mia finds her gran's homework book. It was never meant to be kept for later. Which statement is right?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ It is an Überrest: never meant for the future, but it tells about the past. – An Überrest survived by chance. That is exactly true of the book.
+  - ✗ It is a Tradition, because it has survived until today. – It survived by chance. A Tradition is made for it.
+  - ✗ It is not a source, because nobody wanted to keep it. – Überreste are important sources precisely because they do not want to prove anything.
+  - ✗ It is a Tradition, because a person wrote it. – Überreste also come from people. What counts is the purpose for later.
+- Solution: It is an Überrest: never meant for the future, but it tells about the past.
+- Explanation: Always ask: Was it made on purpose for later times? Not so with the book.
+- Link: [../?via=tutor#ueberrest-heft](../?via=tutor#ueberrest-heft)

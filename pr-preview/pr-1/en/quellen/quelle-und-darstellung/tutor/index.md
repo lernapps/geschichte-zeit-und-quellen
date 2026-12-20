@@ -43,13 +43,13 @@ Tell a source from an account written later and use the source lens.
 
 ### Two texts about the same man
 
-Here are two texts about Gaius Julius Caesar, a Roman general. The first comes from him himself. The second was written much later.
+Here are two texts about Gaius Julius Caesar, a Roman general. Text A has its origin underneath, Text B in brackets before.
 
 > All Gaul is divided into three parts.
 >
 > – Gaius Julius Caesar, The Gallic War, book 1, chapter 1, about 50 BC
 
-**Account** (textbook text, written in 2026, own text): Gaius Julius Caesar was a Roman general and politician. From about 58 to 50 BC he conquered Gaul. The land is roughly the same as today's France.
+**Text B** (from a textbook, written in 2026, own text): Gaius Julius Caesar was a Roman general and politician. From about 58 to 50 BC he conquered Gaul. The land is roughly the same as today's France.
 
 - Exercise `quelle-welcher` (below)
 
@@ -78,17 +78,17 @@ Source card for Caesar's sentence:
 
 - Exercise `quelle-darstellung-wahr` (below)
 
-- Exercise `quelle-darstellung-zuordnen` (below)
-
 ### Exercise quelle-welcher
 
-- Task: Which of the two texts is a source for the time of Caesar?
+- Task: You want to know how Caesar thought about his war about 50 BC. Which text do you take and why?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Caesar's sentence ("All Gaul …") – It comes from the time itself. Caesar wrote it about 50 BC.
-  - ✗ The textbook text from 2026 – It was written about 2000 years later. It tells about the time. It is an account.
-- Solution: Caesar's sentence ("All Gaul …")
-- Explanation: A source comes from the time we want to know about. An account was written about it later.
+  - ✓ Text A, because it was made in Caesar's time and comes from him. – A source comes from the time itself. That is how you get to Caesar's own point of view.
+  - ✗ Text B, because it is more exact, as it names more years and names. – Text B was written about 2000 years later and does not give Caesar's point of view.
+  - ✗ Both the same, because both speak about Caesar and Gaul. – What counts is when and by whom a text was made, not only its topic.
+  - ✗ Neither, because old texts show only guesses. – Old texts are exactly the sources of history. You check them with the source lens.
+- Solution: Text A, because it was made in Caesar's time and comes from him.
+- Explanation: Text A is a source, because it comes from the time. Text B is an account, because it was written about it later.
 - Link: [../?via=tutor#quelle-welcher](../?via=tutor#quelle-welcher)
 
 ### Exercise quelle-sortieren
@@ -106,16 +106,13 @@ Source card for Caesar's sentence:
 
 ### Exercise quelle-darstellung-wahr
 
-- Task: A source always tells the whole truth because it comes from the time.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. A source also has an author who wants something. That is why you ask with the source lens: Who? For whom? Why?
+- Task: An invented town clerk reports in 1600 that the town council never made a mistake. How do you deal with this source?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ I ask for whom and why he wrote, and look for more sources. – The source lens helps: Who? For whom? Why? Then you compare with other sources.
+  - ✗ I believe it, because he lived then and saw it. – Even somebody who was there sees from their point of view and wants something.
+  - ✗ I do not believe it, because the source is very old. – Age alone says nothing about whether something is true.
+  - ✗ I take it as an account, because it is a report. – He wrote in 1600 about his own time. That makes the text a source for that time.
+- Solution: I ask for whom and why he wrote, and look for more sources.
+- Explanation: Every source has an author with a point of view. That is why you ask Who, For whom and Why and compare.
 - Link: [../?via=tutor#quelle-darstellung-wahr](../?via=tutor#quelle-darstellung-wahr)
-
-### Exercise quelle-darstellung-zuordnen
-
-- Task: Source or account? Match.
-- Answer format: match each item on the left with one on the right
-- Solution: A diary that a girl wrote in 1944 – Source; A film from 2020 about the year 1944 – Account
-- Explanation: The diary was made in 1944 itself. The film was made much later and tells about the time.
-- Link: [../?via=tutor#quelle-darstellung-zuordnen](../?via=tutor#quelle-darstellung-zuordnen)

@@ -90,14 +90,15 @@ Zeitleisten begegnen dir überall: im Kalender, im Stundenplan, auf Fotos, die n
 
 ### Aufgabe epochen-antike
 
-- Aufgabe: Die Antike reicht ungefähr von 3000 v. Chr. bis 500. Zu welcher Epoche gehört das Jahr 100 v. Chr.?
+- Aufgabe: Ein Buch ordnet das Jahr 476 der Antike zu, ein anderes dem Mittelalter. Wie erklärst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Zur Urgeschichte – Die Urgeschichte endet etwa 3000 v. Chr. 100 v. Chr. ist viel später.
-  - ✓ Zur Antike – 100 v. Chr. liegt zwischen 3000 v. Chr. und 500.
-  - ✗ Zum Mittelalter – Das Mittelalter beginnt erst um 500.
-- Lösung: Zur Antike
-- Erklärung: Prüfe, zwischen welchen Grenzen das Jahr liegt. Denke daran: Bei v. Chr. ist die größere Zahl früher.
+  - ✓ Das Jahr liegt an der Grenze, und Bücher setzen die Grenze ungefähr. – Epochengrenzen sind Ordnungsvorschläge. Rund um 500 setzen Bücher sie unterschiedlich.
+  - ✗ Eines der beiden Bücher hat sich bei der Jahreszahl verrechnet. – Es geht nicht um eine Rechnung, sondern um die Grenze zwischen zwei Abschnitten.
+  - ✗ Das Jahr wurde später verschoben, deshalb gilt es doppelt. – Jahre werden nicht verschoben. Die Epochen sind es, die man verschieden einteilt.
+  - ✗ Im Jahr 476 gab es noch keinen Zeitstrahl, deshalb ist es unklar. – Den Zeitstrahl zeichnen wir heute. Das Jahr selbst ist klar.
+- Lösung: Das Jahr liegt an der Grenze, und Bücher setzen die Grenze ungefähr.
+- Erklärung: Die Grenze zwischen Antike und Mittelalter liegt um 500. Ob 476 noch Antike oder schon Mittelalter ist, ist eine Frage der Einteilung.
 - Link: [../?via=tutor#epochen-antike](../?via=tutor#epochen-antike)
 
 ### Aufgabe epochen-reihenfolge
@@ -125,9 +126,9 @@ Zeitleisten begegnen dir überall: im Kalender, im Stundenplan, auf Fotos, die n
   - ✓ Jahrhunderte – Sie fassen 100 Jahre zusammen, wenn du das Jahr nicht genau weißt.
   - ✓ Der Zeitstrahl – Er zeigt Reihenfolge und Abstand auf einen Blick.
   - ✓ Die Epochen – Sie geben große Abschnitte, in die du Ereignisse einsortierst.
-  - ✗ Das Gefühl, dass etwas sehr alt wirkt – Ein Gefühl sagt nichts über das Jahr. Alt aussehen kann täuschen.
+  - ✗ Die Reihenfolge, in der ein Buch die Ereignisse erzählt – Ein Buch erzählt oft nicht in der Reihenfolge der Zeit. Entscheidend sind die Jahre.
 - Lösung: Jahreszahlen mit v. Chr. und n. Chr.; Jahrhunderte; Der Zeitstrahl; Die Epochen
-- Erklärung: Jahreszahlen, Jahrhunderte, Zeitstrahl und Epochen ordnen Ereignisse. Ein Gefühl reicht nicht.
+- Erklärung: Jahreszahlen, Jahrhunderte, Zeitstrahl und Epochen ordnen Ereignisse. Die Erzählreihenfolge eines Buchs gehört nicht dazu.
 - Link: [../?via=tutor#urteil-zeit-belege](../?via=tutor#urteil-zeit-belege)
 
 ### Aufgabe urteil-zeit-art
@@ -135,8 +136,9 @@ Zeitleisten begegnen dir überall: im Kalender, im Stundenplan, auf Fotos, die n
 - Aufgabe: Jemand sagt: Das Mittelalter begann genau am 1. Januar 500. Wie beurteilst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Falsch begründet: Epochengrenzen sind ungefähr und von Menschen gesetzt. – Es gibt kein Datum, an dem sich das Leben plötzlich änderte.
-  - ✗ Richtig, denn Epochen beginnen immer an einem festen Tag. – Epochen sind ein Ordnungsvorschlag, kein Naturgesetz.
-- Lösung: Falsch begründet: Epochengrenzen sind ungefähr und von Menschen gesetzt.
+  - ✓ Das stimmt nicht: Epochengrenzen sind ungefähr und von Menschen gesetzt. – Es gibt kein Datum, an dem sich das Leben plötzlich änderte.
+  - ✗ Das stimmt: Wer ein Jahr nennt, hat es genau berechnet. – Ein rundes Jahr wie 500 ist eine Näherung und keine Rechnung.
+  - ✗ Das stimmt: Epochen beginnen immer an einem festen Tag. – Epochen sind ein Ordnungsvorschlag, kein Naturgesetz.
+- Lösung: Das stimmt nicht: Epochengrenzen sind ungefähr und von Menschen gesetzt.
 - Erklärung: Die Jahre 500 und 1500 sind runde Näherungen. Sie helfen beim Ordnen, mehr nicht.
 - Link: [../?via=tutor#urteil-zeit-art](../?via=tutor#urteil-zeit-art)

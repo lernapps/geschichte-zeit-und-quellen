@@ -71,34 +71,42 @@ Das Fach **Geschichte** beschäftigt sich mit der Vergangenheit. Es fragt: Was i
 
 ### Üben
 
-- Aufgabe `vergangenheit-reihenfolge` (unten)
+- Aufgabe `vergangenheit-abstand` (unten)
 
 - Aufgabe `vergangenheit-geschichte` (unten)
 
 ### Aufgabe vergangenheit-zeiten
 
-- Aufgabe: Welcher Satz handelt von der Vergangenheit?
+- Aufgabe: Mia liest heute das Tagebuch ihrer Uroma. Die Uroma schrieb den Eintrag 1950. Wo liegt der Tag, an dem die Uroma schrieb, aus Mias Sicht?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Mia hat gestern Geburtstag gefeiert. – Gestern ist schon geschehen. Das ist Vergangenheit, auch wenn es nur einen Tag her ist.
-  - ✗ Mia macht gerade ihre Hausaufgaben. – Das geschieht in diesem Augenblick. Das ist Gegenwart.
-  - ✗ Mia wird nächstes Jahr in den Urlaub fahren. – Das ist noch nicht geschehen. Das ist Zukunft.
-- Lösung: Mia hat gestern Geburtstag gefeiert.
-- Erklärung: Vergangenheit ist alles, was schon geschehen ist, gleich wie lange es her ist.
+  - ✓ In der Vergangenheit, denn es ist schon geschehen. – Es kommt darauf an, wann etwas geschah, nicht wann wir es lesen.
+  - ✗ In der Gegenwart, denn Mia liest es jetzt. – Mia liest jetzt, aber das Schreiben geschah 1950. Gegenwart ist nur der Augenblick, in dem etwas geschieht.
+  - ✗ In der Gegenwart, denn das Tagebuch gibt es noch. – Das Tagebuch gibt es noch, der Tag des Schreibens liegt aber hinter uns. Das Tagebuch ist eine Spur davon.
+  - ✗ In der Zukunft, denn Mia kennt den Inhalt noch nicht. – Ob jemand etwas kennt, ändert nichts daran, wann es geschah.
+- Lösung: In der Vergangenheit, denn es ist schon geschehen.
+- Erklärung: Vergangenheit ist alles, was schon geschehen ist, auch wenn wir erst heute davon erfahren.
 - Link: [../?via=tutor#vergangenheit-zeiten](../?via=tutor#vergangenheit-zeiten)
 
-### Aufgabe vergangenheit-reihenfolge
+### Aufgabe vergangenheit-abstand
 
-- Aufgabe: Mia ist 2015 geboren. Bringe diese Ereignisse aus ihrem Leben in die richtige Reihenfolge, das Früheste zuerst.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Mia wird geboren, 2. Mia lernt laufen, 3. Mia kommt in die Schule, 4. Mia feiert ihren zehnten Geburtstag
-- Erklärung: Auf dem Zeitstrahl steht das Frühere links. Zuerst wird ein Kind geboren (2015), dann lernt es laufen (etwa 2016), dann kommt die Schule (2021). Ihren zehnten Geburtstag feiert Mia erst danach (2025).
-- Link: [../?via=tutor#vergangenheit-reihenfolge](../?via=tutor#vergangenheit-reihenfolge)
+- Aufgabe: Auf Mias Strahl steht ein Kästchen für jedes Jahr. Sie wurde 2015 geboren und kam 2021 in die Schule. Wie viele Jahre liegen dazwischen?
+- Antwortformat: eine Zahl eintippen (Jahre)
+- Lösung: 6 Jahre
+- Erklärung: Der Abstand ist die spätere Zahl minus die frühere: 2021 − 2015 = 6. Auf dem Strahl sind das sechs Schritte nach rechts.
+- Typische Fehler und was die App sagt:
+  - 7: Du hast beide Kästchen mitgezählt, 2015 und 2021. Gezählt werden die Schritte von einem Kästchen zum nächsten.
+- Link: [../?via=tutor#vergangenheit-abstand](../?via=tutor#vergangenheit-abstand)
 
 ### Aufgabe vergangenheit-geschichte
 
-- Aufgabe: Geschichte beschäftigt sich nur mit Dingen, die schon viele hundert Jahre her sind.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Vergangenheit beginnt schon vor einer Sekunde. Auch Mias Schulanfang 2021 gehört zur Geschichte. Meist erforscht das Fach aber längere Zeiträume.
+- Aufgabe: Was gehört zum Fach Geschichte?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Was Menschen früher getan und hinterlassen haben und wie es bis heute wirkt. – Geschichte fragt nach dem Damals und nach der Verbindung zu heute.
+  - ✗ Nur die Taten von Königen und Kaisern und die großen Kriege. – Auch das Leben einfacher Menschen gehört dazu, zum Beispiel Mias Familie.
+  - ✗ Nur Ereignisse, die in Büchern mit Jahreszahlen stehen. – Vieles wissen wir aus Dingen und Erzählungen, nicht nur aus Büchern.
+  - ✗ Nur Dinge, die mehr als hundert Jahre zurückliegen. – Die Vergangenheit beginnt schon gestern. Auch die letzten Jahre sind Geschichte.
+- Lösung: Was Menschen früher getan und hinterlassen haben und wie es bis heute wirkt.
+- Erklärung: Geschichte beschäftigt sich mit allem, was Menschen in der Vergangenheit getan und erlebt haben, und mit seinen Folgen.
 - Link: [../?via=tutor#vergangenheit-geschichte](../?via=tutor#vergangenheit-geschichte)

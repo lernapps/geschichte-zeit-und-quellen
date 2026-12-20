@@ -106,8 +106,13 @@ Historiker sortieren Quellen nach ihrer Art:
 
 ### Aufgabe quellenarten-mehrere
 
-- Aufgabe: Ein Zeitungsausschnitt mit einem Foto kann zwei Arten von Quelle zugleich sein.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt.
-- Erklärung: Richtig. Der Text ist eine schriftliche, das Foto eine bildliche Quelle. Ein Gegenstand kann also mehrere Quellen enthalten.
+- Aufgabe: Mias Oma erzählt auf einer Kassette, wie das Dorffest früher war. Wie ordnest du das ein?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Die Aufnahme gibt eine mündliche Quelle wieder, die Kassette selbst ist ein Gegenstand. – Die Erzählung ist mündlich. Die Kassette bewahrt sie auf und ist als Ding gegenständlich.
+  - ✗ Es ist eine schriftliche Quelle, weil die Aufnahme gespeichert wurde. – Gespeichert heißt nicht geschrieben. Hier wird gesprochen.
+  - ✗ Es ist eine bildliche Quelle, weil man die Aufnahme abspielt. – Es gibt kein Bild. Man hört nur die Stimme.
+  - ✗ Es ist keine Quelle, weil niemand etwas aufgeschrieben hat. – Quellen müssen nicht geschrieben sein. Auch Erzählungen sind Quellen.
+- Lösung: Die Aufnahme gibt eine mündliche Quelle wieder, die Kassette selbst ist ein Gegenstand.
+- Erklärung: Es kommt auf die Form an, in der die Quelle spricht. Eine Erzählung bleibt mündlich, auch wenn sie aufgenommen ist.
 - Link: [../?via=tutor#quellenarten-mehrere](../?via=tutor#quellenarten-mehrere)

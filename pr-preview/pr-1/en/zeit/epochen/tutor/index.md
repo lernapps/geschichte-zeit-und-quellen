@@ -90,14 +90,15 @@ Timelines are everywhere: in a calendar, in a school timetable, in photos sorted
 
 ### Exercise epochen-antike
 
-- Task: Ancient times last from about 3000 BC to about AD 500. Which period does the year 100 BC belong to?
+- Task: One book puts the year 476 into Ancient times, another into the Middle Ages. How do you explain that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ Prehistory – Prehistory ends about 3000 BC. 100 BC is much later.
-  - ✓ Ancient times – 100 BC lies between 3000 BC and AD 500.
-  - ✗ The Middle Ages – The Middle Ages only begin about AD 500.
-- Solution: Ancient times
-- Explanation: Check between which limits the year lies. Remember: for BC the bigger number is earlier.
+  - ✓ The year lies at the limit, and books set the limit roughly. – Period limits are suggestions for ordering. Around AD 500 books set them differently.
+  - ✗ One of the two books made a mistake in the year. – It is not about a calculation but about the limit between two sections.
+  - ✗ The year was moved later, so it counts twice. – Years are not moved. It is the periods that are divided differently.
+  - ✗ In 476 there was no timeline yet, so it is unclear. – We draw the timeline today. The year itself is clear.
+- Solution: The year lies at the limit, and books set the limit roughly.
+- Explanation: The limit between Ancient times and the Middle Ages lies around AD 500. Whether 476 is still Ancient times or already the Middle Ages is a question of how you divide.
 - Link: [../?via=tutor#epochen-antike](../?via=tutor#epochen-antike)
 
 ### Exercise epochen-reihenfolge
@@ -125,9 +126,9 @@ Timelines are everywhere: in a calendar, in a school timetable, in photos sorted
   - ✓ Centuries – They group 100 years together when you do not know the exact year.
   - ✓ The timeline – It shows order and gap at a glance.
   - ✓ The periods – They give big sections into which you sort events.
-  - ✗ A feeling that something looks very old – A feeling does not tell you the year. Looking old can be misleading.
+  - ✗ The order in which a book tells the events – A book often does not tell events in the order of time. What counts are the years.
 - Solution: Years with BC and AD; Centuries; The timeline; The periods
-- Explanation: Years, centuries, timeline and periods put events in order. A feeling is not enough.
+- Explanation: Years, centuries, timeline and periods put events in order. The order a book tells things in does not belong to them.
 - Link: [../?via=tutor#urteil-zeit-belege](../?via=tutor#urteil-zeit-belege)
 
 ### Exercise urteil-zeit-art
@@ -135,8 +136,9 @@ Timelines are everywhere: in a calendar, in a school timetable, in photos sorted
 - Task: Someone says: The Middle Ages began exactly on 1 January AD 500. How do you judge that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Wrongly argued: period limits are rough and set by people. – There is no date on which life suddenly changed.
-  - ✗ Right, because periods always begin on a fixed day. – Periods are a way of ordering, not a law of nature.
-- Solution: Wrongly argued: period limits are rough and set by people.
+  - ✓ That is wrong: period limits are rough and set by people. – There is no date on which life suddenly changed.
+  - ✗ That is right: whoever names a year has worked it out exactly. – A round year like 500 is an approximation, not a calculation.
+  - ✗ That is right: periods always begin on a fixed day. – Periods are a way of ordering, not a law of nature.
+- Solution: That is wrong: period limits are rough and set by people.
 - Explanation: The years 500 and 1500 are round approximations. They help with ordering, nothing more.
 - Link: [../?via=tutor#urteil-zeit-art](../?via=tutor#urteil-zeit-art)

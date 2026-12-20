@@ -71,7 +71,7 @@ A **trace of the past** is something left over from an earlier time, for example
   - ✓ A monument in the market square – It was built to remember something, and it is still there.
   - ✓ A street name like "Tanners Street" – The name reminds us of tanners who worked there long ago.
   - ✓ An old town gate – It tells us that the town used to be protected by a wall.
-  - ✗ A weather report for tomorrow – Tomorrow is the future, not a trace of the past.
+  - ✗ A copy of a knight's castle in a theme park – The copy was built new. It shows how people imagine the past, but it is not itself something left over.
 - Solution: A monument in the market square; A street name like "Tanners Street"; An old town gate
 - Explanation: A trace is something left over from an earlier time that is still there today.
 - Link: [../?via=tutor#spuren-finden](../?via=tutor#spuren-finden)
@@ -86,8 +86,13 @@ A **trace of the past** is something left over from an earlier time, for example
 
 ### Exercise spuren-immer-alt
 
-- Task: A trace of the past is always many hundreds of years old.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. A house from 1950 or a monument from 1990 is also a trace of the past. What matters is that it is left over from an earlier time.
+- Task: A house was built in 1950 and is still standing. Is it a trace of the past?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ Yes, it is left over from an earlier time, even if it is not centuries old. – What counts is that it comes from an earlier time, not how old it is.
+  - ✗ No, traces are only things from the time before the birth of Christ. – There are traces from every time, also from after the birth of Christ.
+  - ✗ No, it is still standing and so it belongs to the present. – The fact that it stands today makes it a trace: it tells about the time it was built.
+  - ✗ No, a house is only a trace if it is a museum. – Any house from an earlier time can be a trace, not only museums.
+- Solution: Yes, it is left over from an earlier time, even if it is not centuries old.
+- Explanation: A trace is something left over from an earlier time, even from your grandparents' time.
 - Link: [../?via=tutor#spuren-immer-alt](../?via=tutor#spuren-immer-alt)

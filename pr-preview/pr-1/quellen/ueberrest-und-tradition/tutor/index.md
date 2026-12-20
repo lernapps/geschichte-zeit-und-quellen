@@ -20,11 +20,11 @@ Eltern und Lehrkräfte sehen hier, was der Tutor bekommt. [Zur Seite](../)
 
 ## Wo das Kind gerade ist
 
-- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=ueberrest-zettel`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
+- Die erste Nachricht des Kindes nennt diese Seite und je Aufgabe die Nummer, die das Kind gerade vor sich hat, z. B. `?uebung=ueberrest-auswahl`. Schlag die Nummern unten bei den Aufgaben nach. Kommt das Kind mit „Hilfe“, nennt `uebung=` die Aufgabe und `abschnitt=` ihren Abschnitt.
 - Steht in der Nachricht „Die App sagt: …“, hat die App das zur Eingabe des Kindes gemeldet. Setz dort an, ohne es zu wiederholen.
 - Eine Zeile wie „…, Nr. 16: richtig im 2. Versuch.“ kommt von „Zurück“ in der App: Aufgabe, Nummer und wie weit das Kind damit kam.
 - „Ich habe auf … geübt:“ kommt von „Zurück zum Tutor“: diese Seite mit den Nummern, dann je geübter Aufgabe, wie es lief, bei einer falschen mit Eingabe und Meldung der App. Setz bei den falschen an, eine nach der anderen.
-- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/quellen/ueberrest-und-tradition/?via=tutor#ueberrest-zettel`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
+- Jede Nummer hat einen Link: die Adresse der Seite, also dieser Tutor-Seite ohne `tutor/` und ohne `?…`, mit der Nummer und `via=tutor`, z. B. `…/quellen/ueberrest-und-tradition/?via=tutor#ueberrest-auswahl`. Schick ihn immer als volle Adresse, mit Schema und Host dieser Tutor-Seite (z. B. `https://`). Zum Weiterüben nimm eine andere Nummer der Aufgabe und nenn ihren Text. Sag dazu: „Löse sie in der App und drück dann ‚Zurück‘. Füg die Zeile hier ein.“
 
 ## Besondere Anforderungen
 
@@ -44,8 +44,6 @@ Unterscheiden, ob eine Quelle zufällig erhalten oder für die Nachwelt gemacht 
 ### Zufall oder Absicht?
 
 Mias Oma hat einen alten Einkaufszettel in einem Buch gefunden. Mia und ihre Oma sind erfunden. Der Zettel war nie für später gedacht. Er ist nur übrig geblieben. In der Familie liegt aber auch eine Chronik, die der Urgroßvater für seine Enkel geschrieben hat. Was ist der Unterschied?
-
-- Aufgabe `ueberrest-zettel` (unten)
 
 ### Überrest und Tradition
 
@@ -74,18 +72,7 @@ Quellenkärtchen zu einer Scherbe (erfundenes Beispiel):
 
 - Aufgabe `ueberrest-tradition-wahr` (unten)
 
-- Aufgabe `ueberrest-zuordnen` (unten)
-
-### Aufgabe ueberrest-zettel
-
-- Aufgabe: Der Einkaufszettel wurde nicht für spätere Zeiten geschrieben. Er ist nur zufällig erhalten. Wie nennt man so eine Quelle?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Überrest – Ein Überrest ist zufällig erhalten und wurde nicht für die Nachwelt gemacht.
-  - ✗ Tradition – Eine Tradition wurde mit Absicht für spätere Leser gemacht. Der Zettel nicht.
-- Lösung: Überrest
-- Erklärung: Entscheidend ist, ob jemand die Quelle für die Nachwelt gemacht hat. Beim Zettel: nein.
-- Link: [../?via=tutor#ueberrest-zettel](../?via=tutor#ueberrest-zettel)
+- Aufgabe `ueberrest-heft` (unten)
 
 ### Aufgabe ueberrest-auswahl
 
@@ -102,16 +89,26 @@ Quellenkärtchen zu einer Scherbe (erfundenes Beispiel):
 
 ### Aufgabe ueberrest-tradition-wahr
 
-- Aufgabe: Eine Tradition ist immer glaubwürdiger als ein Überrest, weil sie mit Absicht geschrieben wurde.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Wer für die Nachwelt schreibt, will oft etwas zeigen oder sich selbst gut darstellen. Darum prüfst du eine Tradition besonders genau.
+- Aufgabe: Eine Inschrift lobt einen König als den größten Sieger aller Zeiten. Wie liest du sie als Tradition?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Sie zeigt, wie der König gesehen werden wollte. Ich prüfe sie mit anderen Quellen. – Eine Tradition entsteht mit Absicht. Darum fragst du, was sie erreichen soll.
+  - ✗ Sie ist wahr, denn Inschriften sind in Stein gemeißelt. – Stein hält lange, sagt aber nichts über Wahrheit.
+  - ✗ Sie ist wertlos, denn sie übertreibt. – Auch Übertreibung verrät etwas: Sie zeigt, was der Auftraggeber wollte.
+  - ✗ Sie ist ein Überrest, denn sie ist heute noch zufällig da. – Sie wurde mit Absicht für spätere Zeiten gemacht. Das macht sie zur Tradition.
+- Lösung: Sie zeigt, wie der König gesehen werden wollte. Ich prüfe sie mit anderen Quellen.
+- Erklärung: Eine Tradition erzählt, was jemand die Nachwelt wissen lassen wollte. Sie braucht den prüfenden Blick.
 - Link: [../?via=tutor#ueberrest-tradition-wahr](../?via=tutor#ueberrest-tradition-wahr)
 
-### Aufgabe ueberrest-zuordnen
+### Aufgabe ueberrest-heft
 
-- Aufgabe: Ist die Quelle ein Überrest oder eine Tradition? Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Eine Scherbe aus einem Abfallhaufen – Überrest; Eine Chronik, die ein Mönch für spätere Leser schrieb – Tradition
-- Erklärung: Die Scherbe wurde weggeworfen, nicht um uns etwas zu erzählen. Die Chronik wurde dafür geschrieben.
-- Link: [../?via=tutor#ueberrest-zuordnen](../?via=tutor#ueberrest-zuordnen)
+- Aufgabe: Mia findet das Hausaufgabenheft ihrer Oma. Es sollte nie für später aufgehoben werden. Welche Aussage stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Es ist ein Überrest: nie für die Nachwelt gedacht, aber es erzählt von früher. – Ein Überrest ist zufällig erhalten. Genau das trifft auf das Heft zu.
+  - ✗ Es ist eine Tradition, denn es ist bis heute erhalten. – Erhalten ist es zufällig. Eine Tradition wird dafür gemacht.
+  - ✗ Es ist keine Quelle, denn niemand wollte es aufheben. – Gerade Überreste sind wichtige Quellen, weil sie nichts beweisen wollen.
+  - ✗ Es ist eine Tradition, denn ein Mensch hat es geschrieben. – Auch Überreste stammen von Menschen. Entscheidend ist die Absicht für später.
+- Lösung: Es ist ein Überrest: nie für die Nachwelt gedacht, aber es erzählt von früher.
+- Erklärung: Frage dich immer: Wurde es mit Absicht für spätere Zeiten gemacht? Beim Heft nicht.
+- Link: [../?via=tutor#ueberrest-heft](../?via=tutor#ueberrest-heft)

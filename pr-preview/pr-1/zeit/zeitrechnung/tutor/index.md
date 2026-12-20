@@ -88,13 +88,15 @@ Die Reihenfolge ist: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n.
 
 ### Aufgabe zeitrechnung-frueher
 
-- Aufgabe: Welches Jahr liegt früher: 300 v. Chr. oder 200 v. Chr.?
+- Aufgabe: Welche Reihe steht in der richtigen Reihenfolge, das Früheste zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ 300 v. Chr. – Bei v. Chr. zählt man rückwärts. 300 Jahre vor Christus liegt weiter zurück als 200 Jahre vor Christus.
-  - ✗ 200 v. Chr. – 200 v. Chr. liegt näher an Christi Geburt, also später als 300 v. Chr.
-- Lösung: 300 v. Chr.
-- Erklärung: Vor Christi Geburt zählt die Zahl die Jahre bis zum Startpunkt. Mehr Jahre bis zum Startpunkt heißt: früher.
+  - ✓ 200 v. Chr., 100 v. Chr., 1 n. Chr., 100 n. Chr. – Bei v. Chr. ist die größere Zahl früher. Danach kommen die Jahre n. Chr. von klein nach groß.
+  - ✗ 100 v. Chr., 200 v. Chr., 1 n. Chr., 100 n. Chr. – Hier steht 100 v. Chr. vor 200 v. Chr. Vor Christus zählt man aber rückwärts: 200 v. Chr. ist früher.
+  - ✗ 1 n. Chr., 100 n. Chr., 200 v. Chr., 100 v. Chr. – Die Jahre v. Chr. liegen alle vor den Jahren n. Chr.
+  - ✗ 100 n. Chr., 1 n. Chr., 100 v. Chr., 200 v. Chr. – Diese Reihe steht von spät nach früh, das Früheste soll zuerst stehen.
+- Lösung: 200 v. Chr., 100 v. Chr., 1 n. Chr., 100 n. Chr.
+- Erklärung: Erst kommen die Jahre v. Chr. mit der größten Zahl zuerst, dann 1 n. Chr. und die späteren Jahre.
 - Link: [../?via=tutor#zeitrechnung-frueher](../?via=tutor#zeitrechnung-frueher)
 
 ### Aufgabe zeitrechnung-abstand
@@ -118,8 +120,11 @@ Die Reihenfolge ist: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n.
 
 ### Aufgabe zeitrechnung-jahrnull
 
-- Aufgabe: Zwischen dem Jahr 1 v. Chr. und dem Jahr 1 n. Chr. liegt ein Jahr 0.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Auf 1 v. Chr. folgt direkt 1 n. Chr. Darum zieht man beim Rechnen über Christi Geburt 1 ab. Wer die 1 vergisst, kommt auf 1229 statt 1228 Jahre zwischen 753 v. Chr. und 476.
+- Aufgabe: Wie viele Jahre liegen zwischen dem Jahr 1 v. Chr. und dem Jahr 1 n. Chr.?
+- Antwortformat: eine Zahl eintippen (Jahr)
+- Lösung: 1 Jahr
+- Erklärung: 1 + 1 − 1 = 1. Auf 1 v. Chr. folgt direkt 1 n. Chr. Wer die 1 vergisst, kommt bei 753 v. Chr. bis 476 auf 1229 statt 1228 Jahre.
+- Typische Fehler und was die App sagt:
+  - 2: Du hast 1 + 1 gerechnet. Über Christi Geburt ziehst du danach 1 ab, weil es kein Jahr 0 gibt.
+  - 0: Dann gäbe es ein Jahr 0 dazwischen. Auf 1 v. Chr. folgt aber direkt 1 n. Chr.
 - Link: [../?via=tutor#zeitrechnung-jahrnull](../?via=tutor#zeitrechnung-jahrnull)

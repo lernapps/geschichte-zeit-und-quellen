@@ -88,13 +88,15 @@ The order is: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC i
 
 ### Exercise zeitrechnung-frueher
 
-- Task: Which year is earlier: 300 BC or 200 BC?
+- Task: Which row is in the right order, the earliest first?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ 300 BC – BC years are counted backwards. 300 years before Christ is further back than 200 years before Christ.
-  - ✗ 200 BC – 200 BC is closer to the birth of Christ, so it is later than 300 BC.
-- Solution: 300 BC
-- Explanation: Before the birth of Christ the number counts the years up to the starting point. More years to the starting point means: earlier.
+  - ✓ 200 BC, 100 BC, AD 1, AD 100 – For BC the bigger number is earlier. After that come the AD years from small to big.
+  - ✗ 100 BC, 200 BC, AD 1, AD 100 – Here 100 BC stands before 200 BC. But BC years count backwards: 200 BC is earlier.
+  - ✗ AD 1, AD 100, 200 BC, 100 BC – All the BC years lie before the AD years.
+  - ✗ AD 100, AD 1, 100 BC, 200 BC – This row goes from late to early, but the earliest should come first.
+- Solution: 200 BC, 100 BC, AD 1, AD 100
+- Explanation: First come the BC years with the biggest number first, then AD 1 and the later years.
 - Link: [../?via=tutor#zeitrechnung-frueher](../?via=tutor#zeitrechnung-frueher)
 
 ### Exercise zeitrechnung-abstand
@@ -118,8 +120,11 @@ The order is: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC i
 
 ### Exercise zeitrechnung-jahrnull
 
-- Task: Between the year 1 BC and the year AD 1 there is a year 0.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. 1 BC is followed directly by AD 1. That is why you take away 1 when you count across the birth of Christ. Whoever forgets this 1 gets 1229 instead of 1228 years between 753 BC and AD 476.
+- Task: How many years lie between the year 1 BC and the year AD 1?
+- Answer format: type a number (year)
+- Solution: 1 year
+- Explanation: 1 + 1 − 1 = 1. 1 BC is followed directly by AD 1. Whoever forgets the 1 gets 1229 instead of 1228 years for 753 BC to AD 476.
+- Typical mistakes and what the app says:
+  - 2: You worked out 1 + 1. Across the birth of Christ you then take away 1, because there is no year 0.
+  - 0: Then there would be a year 0 between them. But 1 BC is followed directly by AD 1.
 - Link: [../?via=tutor#zeitrechnung-jahrnull](../?via=tutor#zeitrechnung-jahrnull)

@@ -71,34 +71,42 @@ The subject **history** is about the past. It asks: What happened back then? Why
 
 ### Practise
 
-- Exercise `vergangenheit-reihenfolge` (below)
+- Exercise `vergangenheit-abstand` (below)
 
 - Exercise `vergangenheit-geschichte` (below)
 
 ### Exercise vergangenheit-zeiten
 
-- Task: Which sentence is about the past?
+- Task: Today Mia reads her great-grandmother's diary. The great-grandmother wrote the entry in 1950. Where does the day lie on which she wrote, from Mia's point of view?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Mia celebrated her birthday yesterday. – Yesterday has already happened. That is the past, even if it was only one day ago.
-  - ✗ Mia is doing her homework right now. – That is happening at this moment. That is the present.
-  - ✗ Mia will go on holiday next year. – That has not happened yet. That is the future.
-- Solution: Mia celebrated her birthday yesterday.
-- Explanation: The past is everything that has already happened, no matter how long ago.
+  - ✓ In the past, because it has already happened. – What counts is when something happened, not when we read it.
+  - ✗ In the present, because Mia is reading it now. – Mia reads now, but the writing happened in 1950. The present is only the moment in which something happens.
+  - ✗ In the present, because the diary still exists. – The diary still exists, but the day of writing is behind us. The diary is a trace of it.
+  - ✗ In the future, because Mia does not know the content yet. – Whether somebody knows something does not change when it happened.
+- Solution: In the past, because it has already happened.
+- Explanation: The past is everything that has already happened, even if we only learn about it today.
 - Link: [../?via=tutor#vergangenheit-zeiten](../?via=tutor#vergangenheit-zeiten)
 
-### Exercise vergangenheit-reihenfolge
+### Exercise vergangenheit-abstand
 
-- Task: Mia was born in 2015. Put these events from her life in the right order, the earliest first.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. Mia is born, 2. Mia learns to walk, 3. Mia starts school, 4. Mia celebrates her tenth birthday
-- Explanation: On a timeline the earlier things are on the left. First a child is born (2015), then it learns to walk (about 2016), then school starts (2021). Mia celebrates her tenth birthday only after that (2025).
-- Link: [../?via=tutor#vergangenheit-reihenfolge](../?via=tutor#vergangenheit-reihenfolge)
+- Task: On Mia's line there is one box for each year. She was born in 2015 and started school in 2021. How many years lie between?
+- Answer format: type a number (years)
+- Solution: 6 years
+- Explanation: The gap is the later year minus the earlier year: 2021 − 2015 = 6. On the line that is six steps to the right.
+- Typical mistakes and what the app says:
+  - 7: You counted both boxes, 2015 and 2021. You count the steps from one box to the next.
+- Link: [../?via=tutor#vergangenheit-abstand](../?via=tutor#vergangenheit-abstand)
 
 ### Exercise vergangenheit-geschichte
 
-- Task: History is only about things that happened many hundreds of years ago.
-- Answer format: choose “true” or “false”
-- Solution: The statement is false.
-- Explanation: False. The past begins a second ago. Mia's first school day in 2021 is also history. But the subject mostly studies longer stretches of time.
+- Task: What belongs to the subject history?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ What people did and left behind in the past and how it still has an effect today. – History asks about back then and about the link to today.
+  - ✗ Only the deeds of kings and emperors and the big wars. – The lives of ordinary people belong to it too, for example Mia's family.
+  - ✗ Only events that are in books with years. – We know a lot from things and stories, not only from books.
+  - ✗ Only things that are more than a hundred years back. – The past begins yesterday. The last few years are history too.
+- Solution: What people did and left behind in the past and how it still has an effect today.
+- Explanation: History deals with everything people did and experienced in the past, and with its consequences.
 - Link: [../?via=tutor#vergangenheit-geschichte](../?via=tutor#vergangenheit-geschichte)

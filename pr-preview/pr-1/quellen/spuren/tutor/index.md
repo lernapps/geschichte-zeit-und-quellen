@@ -71,7 +71,7 @@ Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zu
   - ✓ Ein Denkmal auf dem Marktplatz – Es wurde gebaut, um an etwas zu erinnern, und steht noch.
   - ✓ Ein Straßenname wie „Gerberstraße“ – Der Name erinnert an Gerber, die dort früher arbeiteten.
   - ✓ Ein altes Stadttor – Es erzählt, dass die Stadt früher von einer Mauer geschützt wurde.
-  - ✗ Ein Wetterbericht für morgen – Morgen ist Zukunft, keine Spur der Vergangenheit.
+  - ✗ Der Nachbau einer Ritterburg in einem Freizeitpark – Der Nachbau ist neu gebaut. Er zeigt, wie man sich früher etwas vorstellte, ist aber selbst nichts Übriggebliebenes.
 - Lösung: Ein Denkmal auf dem Marktplatz; Ein Straßenname wie „Gerberstraße“; Ein altes Stadttor
 - Erklärung: Eine Spur ist etwas, das aus früherer Zeit übrig ist und heute noch da ist.
 - Link: [../?via=tutor#spuren-finden](../?via=tutor#spuren-finden)
@@ -86,8 +86,13 @@ Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zu
 
 ### Aufgabe spuren-immer-alt
 
-- Aufgabe: Eine Spur der Vergangenheit ist immer viele hundert Jahre alt.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Auch ein Haus aus dem Jahr 1950 oder ein Denkmal von 1990 ist eine Spur der Vergangenheit. Entscheidend ist, dass es aus früherer Zeit übrig ist.
+- Aufgabe: Ein Haus wurde 1950 gebaut und steht noch. Ist es eine Spur der Vergangenheit?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ja, es ist aus früherer Zeit übrig, auch wenn es keine Jahrhunderte alt ist. – Entscheidend ist, dass es aus früherer Zeit stammt, nicht wie alt es ist.
+  - ✗ Nein, Spuren sind nur Dinge aus der Zeit vor Christi Geburt. – Es gibt Spuren aus jeder Zeit, auch aus der Zeit nach Christi Geburt.
+  - ✗ Nein, es steht noch und gehört darum zur Gegenwart. – Dass es heute steht, macht es zur Spur: Es erzählt von der Zeit, in der es gebaut wurde.
+  - ✗ Nein, ein Haus ist nur eine Spur, wenn es ein Museum ist. – Jedes Haus aus früherer Zeit kann eine Spur sein, nicht nur Museen.
+- Lösung: Ja, es ist aus früherer Zeit übrig, auch wenn es keine Jahrhunderte alt ist.
+- Erklärung: Eine Spur ist etwas Übriggebliebenes aus früherer Zeit, auch aus der Zeit deiner Großeltern.
 - Link: [../?via=tutor#spuren-immer-alt](../?via=tutor#spuren-immer-alt)

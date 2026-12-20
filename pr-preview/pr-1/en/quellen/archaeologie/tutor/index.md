@@ -128,8 +128,9 @@ Sources of you will survive, too: photos, messages, drawings. Perhaps somebody w
 - Task: Somebody finds a letter from 1920 and says: That is how all people thought back then. How do you judge that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Too general: a letter shows one person's point of view. You need more sources. – Every source has an author with their own point of view.
-  - ✗ Right: a source always shows what everybody thought. – One person does not speak for everybody.
-- Solution: Too general: a letter shows one person's point of view. You need more sources.
+  - ✓ Too general: a letter shows one person's point of view, you need more sources. – Every source has an author with their own point of view.
+  - ✗ Right: a letter from the time is a source and shows how everybody thought. – One person does not speak for everybody.
+  - ✗ Wrong: a letter is not a source, because only one person wrote it. – A letter by one person is a source too, just with one point of view.
+- Solution: Too general: a letter shows one person's point of view, you need more sources.
 - Explanation: Good judgements rest on several sources of different types and ask: Who? For whom? Why?
 - Link: [../?via=tutor#urteil-quellen-art](../?via=tutor#urteil-quellen-art)

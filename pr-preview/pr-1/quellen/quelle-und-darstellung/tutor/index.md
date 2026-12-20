@@ -43,13 +43,13 @@ Eine Quelle von einer Darstellung unterscheiden und die Quellenlupe benutzen.
 
 ### Zwei Texte über denselben Mann
 
-Hier stehen zwei Texte über Gaius Julius Caesar, einen römischen Feldherrn. Der erste stammt von ihm selbst. Der zweite wurde viel später geschrieben.
+Hier stehen zwei Texte über Gaius Julius Caesar, einen römischen Feldherrn. Text A hat seine Herkunft darunter, Text B in Klammern davor.
 
 > Ganz Gallien ist in drei Teile geteilt.
 >
 > – Gaius Julius Caesar, Der Gallische Krieg, Buch 1, Kapitel 1, um 50 v. Chr.
 
-**Darstellung** (Schulbuchtext, 2026 geschrieben, eigener Text): Gaius Julius Caesar war ein römischer Feldherr und Politiker. Ungefähr von 58 bis 50 v. Chr. eroberte er Gallien. Das Land entspricht ungefähr dem heutigen Frankreich.
+**Text B** (aus einem Schulbuch, 2026 geschrieben, eigener Text): Gaius Julius Caesar war ein römischer Feldherr und Politiker. Ungefähr von 58 bis 50 v. Chr. eroberte er Gallien. Das Land entspricht ungefähr dem heutigen Frankreich.
 
 - Aufgabe `quelle-welcher` (unten)
 
@@ -78,17 +78,17 @@ Quellenkärtchen zu Caesars Satz:
 
 - Aufgabe `quelle-darstellung-wahr` (unten)
 
-- Aufgabe `quelle-darstellung-zuordnen` (unten)
-
 ### Aufgabe quelle-welcher
 
-- Aufgabe: Welcher der beiden Texte ist eine Quelle für die Zeit Caesars?
+- Aufgabe: Du willst wissen, wie Caesar um 50 v. Chr. über seinen Krieg dachte. Welchen Text nimmst du und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Der Satz von Caesar („Ganz Gallien …“) – Er stammt aus der Zeit selbst, Caesar hat ihn um 50 v. Chr. geschrieben.
-  - ✗ Der Schulbuchtext von 2026 – Er wurde rund 2000 Jahre später geschrieben. Er erzählt über die Zeit. Er ist eine Darstellung.
-- Lösung: Der Satz von Caesar („Ganz Gallien …“)
-- Erklärung: Eine Quelle stammt aus der Zeit, über die wir etwas wissen wollen. Eine Darstellung wurde später darüber geschrieben.
+  - ✓ Text A, denn er entstand zu Caesars Zeit und stammt von ihm. – Eine Quelle stammt aus der Zeit selbst. So kommst du an Caesars eigene Sicht.
+  - ✗ Text B, denn er ist genauer, weil er mehr Jahre und Namen nennt. – Text B wurde rund 2000 Jahre später geschrieben und gibt nicht Caesars Sicht wieder.
+  - ✗ Beide gleich, denn beide sprechen über Caesar und Gallien. – Entscheidend ist, wann und von wem ein Text stammt, nicht nur sein Thema.
+  - ✗ Keinen, denn alte Texte zeigen nur Vermutungen. – Alte Texte sind gerade die Quellen der Geschichte. Man prüft sie mit der Quellenlupe.
+- Lösung: Text A, denn er entstand zu Caesars Zeit und stammt von ihm.
+- Erklärung: Text A ist eine Quelle, denn er stammt aus der Zeit. Text B ist eine Darstellung, denn er wurde später darüber geschrieben.
 - Link: [../?via=tutor#quelle-welcher](../?via=tutor#quelle-welcher)
 
 ### Aufgabe quelle-sortieren
@@ -106,16 +106,13 @@ Quellenkärtchen zu Caesars Satz:
 
 ### Aufgabe quelle-darstellung-wahr
 
-- Aufgabe: Eine Quelle sagt immer die ganze Wahrheit, weil sie aus der Zeit stammt.
-- Antwortformat: „Stimmt“ oder „Stimmt nicht“ wählen
-- Lösung: Die Aussage stimmt nicht.
-- Erklärung: Falsch. Auch eine Quelle hat einen Verfasser, der etwas will. Darum fragst du mit der Quellenlupe: Wer? Für wen? Warum?
+- Aufgabe: Ein erfundener Stadtschreiber berichtet 1600, der Rat der Stadt habe nie einen Fehler gemacht. Wie gehst du mit dieser Quelle um?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Ich frage, für wen und warum er schrieb, und suche weitere Quellen. – Die Quellenlupe hilft: Wer? Für wen? Warum? Dann vergleichst du mit anderen Quellen.
+  - ✗ Ich glaube es, denn er hat damals gelebt und es gesehen. – Auch wer dabei war, sieht aus seiner Sicht und will etwas erreichen.
+  - ✗ Ich glaube es nicht, denn die Quelle ist sehr alt. – Alter allein sagt nichts darüber, ob etwas stimmt.
+  - ✗ Ich nehme es als Darstellung, denn es ist ein Bericht. – Er schrieb 1600 über seine eigene Zeit. Das macht den Text zur Quelle für diese Zeit.
+- Lösung: Ich frage, für wen und warum er schrieb, und suche weitere Quellen.
+- Erklärung: Jede Quelle hat einen Verfasser mit einer Sicht. Darum fragst du nach Wer, Für wen und Warum und vergleichst.
 - Link: [../?via=tutor#quelle-darstellung-wahr](../?via=tutor#quelle-darstellung-wahr)
-
-### Aufgabe quelle-darstellung-zuordnen
-
-- Aufgabe: Quelle oder Darstellung? Ordne zu.
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ein Tagebuch, das ein Mädchen 1944 schrieb – Quelle; Ein Film von 2020 über das Jahr 1944 – Darstellung
-- Erklärung: Das Tagebuch entstand im Jahr 1944 selbst. Der Film wurde viel später gemacht und erzählt über die Zeit.
-- Link: [../?via=tutor#quelle-darstellung-zuordnen](../?via=tutor#quelle-darstellung-zuordnen)
