@@ -46,26 +46,56 @@ blocks:
       - type: single-choice
         id: epochen-antike
         text:
-          de: "Die Antike reicht ungefähr von 3000 v. Chr. bis 500. Zu welcher Epoche gehört das Jahr 100 v. Chr.?"
-          en: "Ancient times last from about 3000 BC to about AD 500. Which period does the year 100 BC belong to?"
+          de: "Ein Buch ordnet das Jahr 476 der Antike zu, ein anderes dem Mittelalter. Wie erklärst du das?"
+          en: "One book puts the year 476 into Ancient times, another into the Middle Ages. How do you explain that?"
         options:
-          - text: { de: Zur Urgeschichte, en: Prehistory }
+          - text:
+              {
+                de: "Das Jahr liegt an der Grenze, und Bücher setzen die Grenze ungefähr.",
+                en: "The year lies at the limit, and books set the limit roughly.",
+              }
+            correct: true
+            info:
+              {
+                de: "Epochengrenzen sind Ordnungsvorschläge. Rund um 500 setzen Bücher sie unterschiedlich.",
+                en: "Period limits are suggestions for ordering. Around AD 500 books set them differently.",
+              }
+          - text:
+              {
+                de: "Eines der beiden Bücher hat sich bei der Jahreszahl verrechnet.",
+                en: "One of the two books made a mistake in the year.",
+              }
             correct: false
             info:
               {
-                de: "Die Urgeschichte endet etwa 3000 v. Chr. 100 v. Chr. ist viel später.",
-                en: "Prehistory ends about 3000 BC. 100 BC is much later.",
+                de: "Es geht nicht um eine Rechnung, sondern um die Grenze zwischen zwei Abschnitten.",
+                en: "It is not about a calculation but about the limit between two sections.",
               }
-          - text: { de: Zur Antike, en: Ancient times }
-            correct: true
-            info:
-              { de: "100 v. Chr. liegt zwischen 3000 v. Chr. und 500.", en: "100 BC lies between 3000 BC and AD 500." }
-          - text: { de: Zum Mittelalter, en: The Middle Ages }
+          - text:
+              {
+                de: "Das Jahr wurde später verschoben, deshalb gilt es doppelt.",
+                en: "The year was moved later, so it counts twice.",
+              }
             correct: false
-            info: { de: "Das Mittelalter beginnt erst um 500.", en: "The Middle Ages only begin about AD 500." }
+            info:
+              {
+                de: "Jahre werden nicht verschoben. Die Epochen sind es, die man verschieden einteilt.",
+                en: "Years are not moved. It is the periods that are divided differently.",
+              }
+          - text:
+              {
+                de: "Im Jahr 476 gab es noch keinen Zeitstrahl, deshalb ist es unklar.",
+                en: "In 476 there was no timeline yet, so it is unclear.",
+              }
+            correct: false
+            info:
+              {
+                de: "Den Zeitstrahl zeichnen wir heute. Das Jahr selbst ist klar.",
+                en: "We draw the timeline today. The year itself is clear.",
+              }
         explanation:
-          de: "Prüfe, zwischen welchen Grenzen das Jahr liegt. Denke daran: Bei v. Chr. ist die größere Zahl früher."
-          en: "Check between which limits the year lies. Remember: for BC the bigger number is earlier."
+          de: "Die Grenze zwischen Antike und Mittelalter liegt um 500. Ob 476 noch Antike oder schon Mittelalter ist, ist eine Frage der Einteilung."
+          en: "The limit between Ancient times and the Middle Ages lies around AD 500. Whether 476 is still Ancient times or already the Middle Ages is a question of how you divide."
   - type: section
     id: erklaerung
     title:
@@ -217,16 +247,20 @@ blocks:
                 de: "Sie geben große Abschnitte, in die du Ereignisse einsortierst.",
                 en: "They give big sections into which you sort events.",
               }
-          - text: { de: "Das Gefühl, dass etwas sehr alt wirkt", en: "A feeling that something looks very old" }
+          - text:
+              {
+                de: "Die Reihenfolge, in der ein Buch die Ereignisse erzählt",
+                en: "The order in which a book tells the events",
+              }
             correct: false
             info:
               {
-                de: "Ein Gefühl sagt nichts über das Jahr. Alt aussehen kann täuschen.",
-                en: "A feeling does not tell you the year. Looking old can be misleading.",
+                de: "Ein Buch erzählt oft nicht in der Reihenfolge der Zeit. Entscheidend sind die Jahre.",
+                en: "A book often does not tell events in the order of time. What counts are the years.",
               }
         explanation:
-          de: "Jahreszahlen, Jahrhunderte, Zeitstrahl und Epochen ordnen Ereignisse. Ein Gefühl reicht nicht."
-          en: "Years, centuries, timeline and periods put events in order. A feeling is not enough."
+          de: "Jahreszahlen, Jahrhunderte, Zeitstrahl und Epochen ordnen Ereignisse. Die Erzählreihenfolge eines Buchs gehört nicht dazu."
+          en: "Years, centuries, timeline and periods put events in order. The order a book tells things in does not belong to them."
       - type: single-choice
         id: urteil-zeit-art
         text:
@@ -235,8 +269,8 @@ blocks:
         options:
           - text:
               {
-                de: "Falsch begründet: Epochengrenzen sind ungefähr und von Menschen gesetzt.",
-                en: "Wrongly argued: period limits are rough and set by people.",
+                de: "Das stimmt nicht: Epochengrenzen sind ungefähr und von Menschen gesetzt.",
+                en: "That is wrong: period limits are rough and set by people.",
               }
             correct: true
             info:
@@ -246,8 +280,19 @@ blocks:
               }
           - text:
               {
-                de: "Richtig, denn Epochen beginnen immer an einem festen Tag.",
-                en: "Right, because periods always begin on a fixed day.",
+                de: "Das stimmt: Wer ein Jahr nennt, hat es genau berechnet.",
+                en: "That is right: whoever names a year has worked it out exactly.",
+              }
+            correct: false
+            info:
+              {
+                de: "Ein rundes Jahr wie 500 ist eine Näherung und keine Rechnung.",
+                en: "A round year like 500 is an approximation, not a calculation.",
+              }
+          - text:
+              {
+                de: "Das stimmt: Epochen beginnen immer an einem festen Tag.",
+                en: "That is right: periods always begin on a fixed day.",
               }
             correct: false
             info:

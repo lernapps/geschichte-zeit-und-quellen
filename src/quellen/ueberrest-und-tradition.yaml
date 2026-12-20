@@ -19,29 +19,6 @@ blocks:
             Mias Oma hat einen alten Einkaufszettel in einem Buch gefunden. Mia und ihre Oma sind erfunden. Der Zettel war nie für später gedacht. Er ist nur übrig geblieben. In der Familie liegt aber auch eine Chronik, die der Urgroßvater für seine Enkel geschrieben hat. Was ist der Unterschied?
           en: |
             Mia's gran found an old shopping list in a book. Mia and her gran are invented. The list was never meant for later. It just survived. In the family there is also a chronicle that the great-grandfather wrote for his grandchildren. What is the difference?
-      - type: single-choice
-        id: ueberrest-zettel
-        text:
-          de: "Der Einkaufszettel wurde nicht für spätere Zeiten geschrieben. Er ist nur zufällig erhalten. Wie nennt man so eine Quelle?"
-          en: "The shopping list was not written for later times. It only survived by chance. What do we call such a source?"
-        options:
-          - text: { de: Überrest, en: Unintentional source (Überrest) }
-            correct: true
-            info:
-              {
-                de: "Ein Überrest ist zufällig erhalten und wurde nicht für die Nachwelt gemacht.",
-                en: "An Überrest survived by chance and was not made for the future.",
-              }
-          - text: { de: Tradition, en: Intentional source (Tradition) }
-            correct: false
-            info:
-              {
-                de: "Eine Tradition wurde mit Absicht für spätere Leser gemacht. Der Zettel nicht.",
-                en: "A Tradition was made on purpose for later readers. The list was not.",
-              }
-        explanation:
-          de: "Entscheidend ist, ob jemand die Quelle für die Nachwelt gemacht hat. Beim Zettel: nein."
-          en: "What matters is whether somebody made the source for the future. For the list: no."
   - type: section
     id: erklaerung
     title:
@@ -137,33 +114,105 @@ blocks:
         explanation:
           de: "Frage dich: Hat jemand das mit Absicht für spätere Zeiten gemacht? Wenn nein, ist es ein Überrest."
           en: "Ask yourself: Did somebody make this on purpose for later times? If not, it is an Überrest."
-      - type: true-false
+      - type: single-choice
         id: ueberrest-tradition-wahr
         text:
-          de: "Eine Tradition ist immer glaubwürdiger als ein Überrest, weil sie mit Absicht geschrieben wurde."
-          en: "A Tradition is always more reliable than an Überrest, because it was written on purpose."
-        answer: false
+          de: "Eine Inschrift lobt einen König als den größten Sieger aller Zeiten. Wie liest du sie als Tradition?"
+          en: "An inscription praises a king as the greatest winner of all time. How do you read it as a Tradition?"
+        options:
+          - text:
+              {
+                de: "Sie zeigt, wie der König gesehen werden wollte. Ich prüfe sie mit anderen Quellen.",
+                en: "It shows how the king wanted to be seen. I check it against other sources.",
+              }
+            correct: true
+            info:
+              {
+                de: "Eine Tradition entsteht mit Absicht. Darum fragst du, was sie erreichen soll.",
+                en: "A Tradition is made with a purpose. So you ask what it is meant to achieve.",
+              }
+          - text:
+              {
+                de: "Sie ist wahr, denn Inschriften sind in Stein gemeißelt.",
+                en: "It is true, because inscriptions are carved in stone.",
+              }
+            correct: false
+            info:
+              {
+                de: "Stein hält lange, sagt aber nichts über Wahrheit.",
+                en: "Stone lasts long, but says nothing about truth.",
+              }
+          - text: { de: "Sie ist wertlos, denn sie übertreibt.", en: "It is worthless, because it exaggerates." }
+            correct: false
+            info:
+              {
+                de: "Auch Übertreibung verrät etwas: Sie zeigt, was der Auftraggeber wollte.",
+                en: "Even exaggeration tells something: it shows what the client wanted.",
+              }
+          - text:
+              {
+                de: "Sie ist ein Überrest, denn sie ist heute noch zufällig da.",
+                en: "It is an Überrest, because it happens to still be there today.",
+              }
+            correct: false
+            info:
+              {
+                de: "Sie wurde mit Absicht für spätere Zeiten gemacht. Das macht sie zur Tradition.",
+                en: "It was made on purpose for later times. That makes it a Tradition.",
+              }
         explanation:
-          de: "Falsch. Wer für die Nachwelt schreibt, will oft etwas zeigen oder sich selbst gut darstellen. Darum prüfst du eine Tradition besonders genau."
-          en: "False. Whoever writes for the future often wants to show something or to look good. That is why you check a Tradition especially carefully."
-      - type: matching
-        id: ueberrest-zuordnen
+          de: "Eine Tradition erzählt, was jemand die Nachwelt wissen lassen wollte. Sie braucht den prüfenden Blick."
+          en: "A Tradition tells what somebody wanted future people to know. It needs a checking eye."
+      - type: single-choice
+        id: ueberrest-heft
         text:
-          de: "Ist die Quelle ein Überrest oder eine Tradition? Ordne zu."
-          en: "Is the source an Überrest or a Tradition? Match."
-        pairs:
-          - {
-              left: { de: "Eine Scherbe aus einem Abfallhaufen", en: "A shard from a rubbish heap" },
-              right: { de: Überrest, en: Überrest },
-            }
-          - {
-              left:
-                {
-                  de: "Eine Chronik, die ein Mönch für spätere Leser schrieb",
-                  en: "A chronicle that a monk wrote for later readers",
-                },
-              right: { de: Tradition, en: Tradition },
-            }
+          de: "Mia findet das Hausaufgabenheft ihrer Oma. Es sollte nie für später aufgehoben werden. Welche Aussage stimmt?"
+          en: "Mia finds her gran's homework book. It was never meant to be kept for later. Which statement is right?"
+        options:
+          - text:
+              {
+                de: "Es ist ein Überrest: nie für die Nachwelt gedacht, aber es erzählt von früher.",
+                en: "It is an Überrest: never meant for the future, but it tells about the past.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein Überrest ist zufällig erhalten. Genau das trifft auf das Heft zu.",
+                en: "An Überrest survived by chance. That is exactly true of the book.",
+              }
+          - text:
+              {
+                de: "Es ist eine Tradition, denn es ist bis heute erhalten.",
+                en: "It is a Tradition, because it has survived until today.",
+              }
+            correct: false
+            info:
+              {
+                de: "Erhalten ist es zufällig. Eine Tradition wird dafür gemacht.",
+                en: "It survived by chance. A Tradition is made for it.",
+              }
+          - text:
+              {
+                de: "Es ist keine Quelle, denn niemand wollte es aufheben.",
+                en: "It is not a source, because nobody wanted to keep it.",
+              }
+            correct: false
+            info:
+              {
+                de: "Gerade Überreste sind wichtige Quellen, weil sie nichts beweisen wollen.",
+                en: "Überreste are important sources precisely because they do not want to prove anything.",
+              }
+          - text:
+              {
+                de: "Es ist eine Tradition, denn ein Mensch hat es geschrieben.",
+                en: "It is a Tradition, because a person wrote it.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch Überreste stammen von Menschen. Entscheidend ist die Absicht für später.",
+                en: "Überreste also come from people. What counts is the purpose for later.",
+              }
         explanation:
-          de: "Die Scherbe wurde weggeworfen, nicht um uns etwas zu erzählen. Die Chronik wurde dafür geschrieben."
-          en: "The shard was thrown away, not to tell us something. The chronicle was written for exactly that."
+          de: "Frage dich immer: Wurde es mit Absicht für spätere Zeiten gemacht? Beim Heft nicht."
+          en: "Always ask: Was it made on purpose for later times? Not so with the book."

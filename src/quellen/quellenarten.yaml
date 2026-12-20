@@ -204,12 +204,53 @@ blocks:
         explanation:
           de: "Papier mit Text ist schriftlich, ein Foto ist bildlich, ein Gegenstand ist gegenständlich, eine Erzählung ist mündlich."
           en: "Paper with text is written, a photo is pictorial, a thing is an object source, a story is spoken."
-      - type: true-false
+      - type: single-choice
         id: quellenarten-mehrere
         text:
-          de: "Ein Zeitungsausschnitt mit einem Foto kann zwei Arten von Quelle zugleich sein."
-          en: "A newspaper cutting with a photo can be two types of source at once."
-        answer: true
+          de: "Mias Oma erzählt auf einer Kassette, wie das Dorffest früher war. Wie ordnest du das ein?"
+          en: "On a cassette, Mia's gran tells how the village fair used to be. How do you classify that?"
+        options:
+          - text:
+              {
+                de: "Die Aufnahme gibt eine mündliche Quelle wieder, die Kassette selbst ist ein Gegenstand.",
+                en: "The recording carries a spoken source, the cassette itself is an object.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Erzählung ist mündlich. Die Kassette bewahrt sie auf und ist als Ding gegenständlich.",
+                en: "The story is spoken. The cassette keeps it and is an object as a thing.",
+              }
+          - text:
+              {
+                de: "Es ist eine schriftliche Quelle, weil die Aufnahme gespeichert wurde.",
+                en: "It is a written source, because the recording was saved.",
+              }
+            correct: false
+            info:
+              {
+                de: "Gespeichert heißt nicht geschrieben. Hier wird gesprochen.",
+                en: "Saved does not mean written. Here somebody speaks.",
+              }
+          - text:
+              {
+                de: "Es ist eine bildliche Quelle, weil man die Aufnahme abspielt.",
+                en: "It is a pictorial source, because you play the recording.",
+              }
+            correct: false
+            info:
+              { de: "Es gibt kein Bild. Man hört nur die Stimme.", en: "There is no picture. You only hear the voice." }
+          - text:
+              {
+                de: "Es ist keine Quelle, weil niemand etwas aufgeschrieben hat.",
+                en: "It is not a source, because nobody wrote anything down.",
+              }
+            correct: false
+            info:
+              {
+                de: "Quellen müssen nicht geschrieben sein. Auch Erzählungen sind Quellen.",
+                en: "Sources do not have to be written. Stories are sources too.",
+              }
         explanation:
-          de: "Richtig. Der Text ist eine schriftliche, das Foto eine bildliche Quelle. Ein Gegenstand kann also mehrere Quellen enthalten."
-          en: "Right. The text is a written source, the photo a pictorial source. So one object can hold several sources."
+          de: "Es kommt auf die Form an, in der die Quelle spricht. Eine Erzählung bleibt mündlich, auch wenn sie aufgenommen ist."
+          en: "What counts is the form in which the source speaks. A story stays spoken, even when it is recorded."

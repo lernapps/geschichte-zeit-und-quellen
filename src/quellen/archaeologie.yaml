@@ -218,8 +218,8 @@ blocks:
         options:
           - text:
               {
-                de: "Zu allgemein: Ein Brief zeigt die Sicht eines Menschen. Man braucht mehr Quellen.",
-                en: "Too general: a letter shows one person's point of view. You need more sources.",
+                de: "Zu allgemein: Ein Brief zeigt die Sicht eines Menschen, man braucht mehr Quellen.",
+                en: "Too general: a letter shows one person's point of view, you need more sources.",
               }
             correct: true
             info:
@@ -229,11 +229,22 @@ blocks:
               }
           - text:
               {
-                de: "Richtig: Eine Quelle zeigt immer, was alle dachten.",
-                en: "Right: a source always shows what everybody thought.",
+                de: "Richtig: Ein Brief aus der Zeit ist eine Quelle und zeigt, wie alle dachten.",
+                en: "Right: a letter from the time is a source and shows how everybody thought.",
               }
             correct: false
             info: { de: "Ein Mensch spricht nicht für alle.", en: "One person does not speak for everybody." }
+          - text:
+              {
+                de: "Falsch: Ein Brief ist keine Quelle, weil ihn nur eine Person schrieb.",
+                en: "Wrong: a letter is not a source, because only one person wrote it.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch ein Brief einer Person ist eine Quelle, nur eben mit einer Sicht.",
+                en: "A letter by one person is a source too, just with one point of view.",
+              }
         explanation:
           de: "Gute Urteile stützen sich auf mehrere Quellen verschiedener Art und fragen: Wer? Für wen? Warum?"
           en: "Good judgements rest on several sources of different types and ask: Who? For whom? Why?"

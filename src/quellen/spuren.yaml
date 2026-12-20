@@ -85,12 +85,16 @@ blocks:
                 de: "Es erzählt, dass die Stadt früher von einer Mauer geschützt wurde.",
                 en: "It tells us that the town used to be protected by a wall.",
               }
-          - text: { de: Ein Wetterbericht für morgen, en: A weather report for tomorrow }
+          - text:
+              {
+                de: "Der Nachbau einer Ritterburg in einem Freizeitpark",
+                en: "A copy of a knight's castle in a theme park",
+              }
             correct: false
             info:
               {
-                de: "Morgen ist Zukunft, keine Spur der Vergangenheit.",
-                en: "Tomorrow is the future, not a trace of the past.",
+                de: "Der Nachbau ist neu gebaut. Er zeigt, wie man sich früher etwas vorstellte, ist aber selbst nichts Übriggebliebenes.",
+                en: "The copy was built new. It shows how people imagine the past, but it is not itself something left over.",
               }
         explanation:
           de: "Eine Spur ist etwas, das aus früherer Zeit übrig ist und heute noch da ist."
@@ -149,16 +153,60 @@ blocks:
                 },
             }
         distractors:
-          - { de: "Dort wird bald ein neues Haus gebaut.", en: "A new house will soon be built there." }
+          - { de: "Dort wurde früher Getreide gelagert.", en: "Grain used to be stored there." }
         explanation:
           de: "Spuren geben Hinweise auf früher. Der Name, das Tor und das Denkmal erzählen jeweils etwas anderes."
           en: "Traces give hints about the past. The name, the gate and the monument each tell something different."
-      - type: true-false
+      - type: single-choice
         id: spuren-immer-alt
         text:
-          de: "Eine Spur der Vergangenheit ist immer viele hundert Jahre alt."
-          en: "A trace of the past is always many hundreds of years old."
-        answer: false
+          de: "Ein Haus wurde 1950 gebaut und steht noch. Ist es eine Spur der Vergangenheit?"
+          en: "A house was built in 1950 and is still standing. Is it a trace of the past?"
+        options:
+          - text:
+              {
+                de: "Ja, es ist aus früherer Zeit übrig, auch wenn es keine Jahrhunderte alt ist.",
+                en: "Yes, it is left over from an earlier time, even if it is not centuries old.",
+              }
+            correct: true
+            info:
+              {
+                de: "Entscheidend ist, dass es aus früherer Zeit stammt, nicht wie alt es ist.",
+                en: "What counts is that it comes from an earlier time, not how old it is.",
+              }
+          - text:
+              {
+                de: "Nein, Spuren sind nur Dinge aus der Zeit vor Christi Geburt.",
+                en: "No, traces are only things from the time before the birth of Christ.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es gibt Spuren aus jeder Zeit, auch aus der Zeit nach Christi Geburt.",
+                en: "There are traces from every time, also from after the birth of Christ.",
+              }
+          - text:
+              {
+                de: "Nein, es steht noch und gehört darum zur Gegenwart.",
+                en: "No, it is still standing and so it belongs to the present.",
+              }
+            correct: false
+            info:
+              {
+                de: "Dass es heute steht, macht es zur Spur: Es erzählt von der Zeit, in der es gebaut wurde.",
+                en: "The fact that it stands today makes it a trace: it tells about the time it was built.",
+              }
+          - text:
+              {
+                de: "Nein, ein Haus ist nur eine Spur, wenn es ein Museum ist.",
+                en: "No, a house is only a trace if it is a museum.",
+              }
+            correct: false
+            info:
+              {
+                de: "Jedes Haus aus früherer Zeit kann eine Spur sein, nicht nur Museen.",
+                en: "Any house from an earlier time can be a trace, not only museums.",
+              }
         explanation:
-          de: "Falsch. Auch ein Haus aus dem Jahr 1950 oder ein Denkmal von 1990 ist eine Spur der Vergangenheit. Entscheidend ist, dass es aus früherer Zeit übrig ist."
-          en: "False. A house from 1950 or a monument from 1990 is also a trace of the past. What matters is that it is left over from an earlier time."
+          de: "Eine Spur ist etwas Übriggebliebenes aus früherer Zeit, auch aus der Zeit deiner Großeltern."
+          en: "A trace is something left over from an earlier time, even from your grandparents' time."

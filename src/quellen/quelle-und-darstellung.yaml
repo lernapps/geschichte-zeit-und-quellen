@@ -16,9 +16,9 @@ blocks:
       - type: text
         text:
           de: |
-            Hier stehen zwei Texte über Gaius Julius Caesar, einen römischen Feldherrn. Der erste stammt von ihm selbst. Der zweite wurde viel später geschrieben.
+            Hier stehen zwei Texte über Gaius Julius Caesar, einen römischen Feldherrn. Text A hat seine Herkunft darunter, Text B in Klammern davor.
           en: |
-            Here are two texts about Gaius Julius Caesar, a Roman general. The first comes from him himself. The second was written much later.
+            Here are two texts about Gaius Julius Caesar, a Roman general. Text A has its origin underneath, Text B in brackets before.
       - type: quote
         text:
           de: "Ganz Gallien ist in drei Teile geteilt."
@@ -32,32 +32,62 @@ blocks:
       - type: text
         text:
           de: |
-            **Darstellung** (Schulbuchtext, 2026 geschrieben, eigener Text): Gaius Julius Caesar war ein römischer Feldherr und Politiker. Ungefähr von 58 bis 50 v. Chr. eroberte er Gallien. Das Land entspricht ungefähr dem heutigen Frankreich.
+            **Text B** (aus einem Schulbuch, 2026 geschrieben, eigener Text): Gaius Julius Caesar war ein römischer Feldherr und Politiker. Ungefähr von 58 bis 50 v. Chr. eroberte er Gallien. Das Land entspricht ungefähr dem heutigen Frankreich.
           en: |
-            **Account** (textbook text, written in 2026, own text): Gaius Julius Caesar was a Roman general and politician. From about 58 to 50 BC he conquered Gaul. The land is roughly the same as today's France.
+            **Text B** (from a textbook, written in 2026, own text): Gaius Julius Caesar was a Roman general and politician. From about 58 to 50 BC he conquered Gaul. The land is roughly the same as today's France.
       - type: single-choice
         id: quelle-welcher
         text:
-          de: "Welcher der beiden Texte ist eine Quelle für die Zeit Caesars?"
-          en: "Which of the two texts is a source for the time of Caesar?"
+          de: "Du willst wissen, wie Caesar um 50 v. Chr. über seinen Krieg dachte. Welchen Text nimmst du und warum?"
+          en: "You want to know how Caesar thought about his war about 50 BC. Which text do you take and why?"
         options:
-          - text: { de: "Der Satz von Caesar („Ganz Gallien …“)", en: 'Caesar''s sentence ("All Gaul …")' }
+          - text:
+              {
+                de: "Text A, denn er entstand zu Caesars Zeit und stammt von ihm.",
+                en: "Text A, because it was made in Caesar's time and comes from him.",
+              }
             correct: true
             info:
               {
-                de: "Er stammt aus der Zeit selbst, Caesar hat ihn um 50 v. Chr. geschrieben.",
-                en: "It comes from the time itself. Caesar wrote it about 50 BC.",
+                de: "Eine Quelle stammt aus der Zeit selbst. So kommst du an Caesars eigene Sicht.",
+                en: "A source comes from the time itself. That is how you get to Caesar's own point of view.",
               }
-          - text: { de: "Der Schulbuchtext von 2026", en: "The textbook text from 2026" }
+          - text:
+              {
+                de: "Text B, denn er ist genauer, weil er mehr Jahre und Namen nennt.",
+                en: "Text B, because it is more exact, as it names more years and names.",
+              }
             correct: false
             info:
               {
-                de: "Er wurde rund 2000 Jahre später geschrieben. Er erzählt über die Zeit. Er ist eine Darstellung.",
-                en: "It was written about 2000 years later. It tells about the time. It is an account.",
+                de: "Text B wurde rund 2000 Jahre später geschrieben und gibt nicht Caesars Sicht wieder.",
+                en: "Text B was written about 2000 years later and does not give Caesar's point of view.",
+              }
+          - text:
+              {
+                de: "Beide gleich, denn beide sprechen über Caesar und Gallien.",
+                en: "Both the same, because both speak about Caesar and Gaul.",
+              }
+            correct: false
+            info:
+              {
+                de: "Entscheidend ist, wann und von wem ein Text stammt, nicht nur sein Thema.",
+                en: "What counts is when and by whom a text was made, not only its topic.",
+              }
+          - text:
+              {
+                de: "Keinen, denn alte Texte zeigen nur Vermutungen.",
+                en: "Neither, because old texts show only guesses.",
+              }
+            correct: false
+            info:
+              {
+                de: "Alte Texte sind gerade die Quellen der Geschichte. Man prüft sie mit der Quellenlupe.",
+                en: "Old texts are exactly the sources of history. You check them with the source lens.",
               }
         explanation:
-          de: "Eine Quelle stammt aus der Zeit, über die wir etwas wissen wollen. Eine Darstellung wurde später darüber geschrieben."
-          en: "A source comes from the time we want to know about. An account was written about it later."
+          de: "Text A ist eine Quelle, denn er stammt aus der Zeit. Text B ist eine Darstellung, denn er wurde später darüber geschrieben."
+          en: "Text A is a source, because it comes from the time. Text B is an account, because it was written about it later."
   - type: section
     id: erklaerung
     title:
@@ -149,29 +179,56 @@ blocks:
         explanation:
           de: "Die Frage ist immer: Wann ist es entstanden? Aus der Zeit selbst: Quelle. Später darüber: Darstellung."
           en: "The question is always: When was it made? From the time itself: source. Later about it: account."
-      - type: true-false
+      - type: single-choice
         id: quelle-darstellung-wahr
         text:
-          de: "Eine Quelle sagt immer die ganze Wahrheit, weil sie aus der Zeit stammt."
-          en: "A source always tells the whole truth because it comes from the time."
-        answer: false
+          de: "Ein erfundener Stadtschreiber berichtet 1600, der Rat der Stadt habe nie einen Fehler gemacht. Wie gehst du mit dieser Quelle um?"
+          en: "An invented town clerk reports in 1600 that the town council never made a mistake. How do you deal with this source?"
+        options:
+          - text:
+              {
+                de: "Ich frage, für wen und warum er schrieb, und suche weitere Quellen.",
+                en: "I ask for whom and why he wrote, and look for more sources.",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Quellenlupe hilft: Wer? Für wen? Warum? Dann vergleichst du mit anderen Quellen.",
+                en: "The source lens helps: Who? For whom? Why? Then you compare with other sources.",
+              }
+          - text:
+              {
+                de: "Ich glaube es, denn er hat damals gelebt und es gesehen.",
+                en: "I believe it, because he lived then and saw it.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch wer dabei war, sieht aus seiner Sicht und will etwas erreichen.",
+                en: "Even somebody who was there sees from their point of view and wants something.",
+              }
+          - text:
+              {
+                de: "Ich glaube es nicht, denn die Quelle ist sehr alt.",
+                en: "I do not believe it, because the source is very old.",
+              }
+            correct: false
+            info:
+              {
+                de: "Alter allein sagt nichts darüber, ob etwas stimmt.",
+                en: "Age alone says nothing about whether something is true.",
+              }
+          - text:
+              {
+                de: "Ich nehme es als Darstellung, denn es ist ein Bericht.",
+                en: "I take it as an account, because it is a report.",
+              }
+            correct: false
+            info:
+              {
+                de: "Er schrieb 1600 über seine eigene Zeit. Das macht den Text zur Quelle für diese Zeit.",
+                en: "He wrote in 1600 about his own time. That makes the text a source for that time.",
+              }
         explanation:
-          de: "Falsch. Auch eine Quelle hat einen Verfasser, der etwas will. Darum fragst du mit der Quellenlupe: Wer? Für wen? Warum?"
-          en: "False. A source also has an author who wants something. That is why you ask with the source lens: Who? For whom? Why?"
-      - type: matching
-        id: quelle-darstellung-zuordnen
-        text:
-          de: "Quelle oder Darstellung? Ordne zu."
-          en: "Source or account? Match."
-        pairs:
-          - {
-              left: { de: "Ein Tagebuch, das ein Mädchen 1944 schrieb", en: "A diary that a girl wrote in 1944" },
-              right: { de: Quelle, en: Source },
-            }
-          - {
-              left: { de: "Ein Film von 2020 über das Jahr 1944", en: "A film from 2020 about the year 1944" },
-              right: { de: Darstellung, en: Account },
-            }
-        explanation:
-          de: "Das Tagebuch entstand im Jahr 1944 selbst. Der Film wurde viel später gemacht und erzählt über die Zeit."
-          en: "The diary was made in 1944 itself. The film was made much later and tells about the time."
+          de: "Jede Quelle hat einen Verfasser mit einer Sicht. Darum fragst du nach Wer, Für wen und Warum und vergleichst."
+          en: "Every source has an author with a point of view. That is why you ask Who, For whom and Why and compare."

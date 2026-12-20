@@ -113,22 +113,53 @@ blocks:
       - type: single-choice
         id: zeitleiste-lesen
         text:
-          de: "Auf einer genauen Zeitleiste liegt ein Ereignis 3 cm links von einem anderen. Was sagt das?"
-          en: "On an exact timeline one event lies 3 cm to the left of another. What does that tell you?"
+          de: "Auf einer genauen Zeitleiste liegen die Ereignisse A und B 2 cm auseinander, B und C 4 cm. Was stimmt?"
+          en: "On an exact timeline the events A and B lie 2 cm apart, B and C 4 cm. What is right?"
         options:
-          - text: { de: Es war früher als das andere., en: It was earlier than the other one. }
+          - text:
+              {
+                de: "Zwischen B und C vergeht doppelt so viel Zeit wie zwischen A und B.",
+                en: "Twice as much time passes between B and C as between A and B.",
+              }
             correct: true
-            info: { de: "Links ist früher, rechts ist später.", en: "Left is earlier, right is later." }
-          - text: { de: Es war später als das andere., en: It was later than the other one. }
-            correct: false
-            info: { de: "Dann müsste es rechts liegen.", en: "Then it would have to lie to the right." }
-          - text: { de: Es war gleichzeitig., en: It was at the same time. }
+            info:
+              {
+                de: "Bei einer genauen Zeitleiste ist der Abstand ein Maß für die Zeit.",
+                en: "On an exact timeline the gap is a measure of the time.",
+              }
+          - text:
+              {
+                de: "Zwischen B und C vergeht halb so viel Zeit wie zwischen A und B.",
+                en: "Half as much time passes between B and C as between A and B.",
+              }
             correct: false
             info:
               {
-                de: "Gleichzeitige Ereignisse liegen an derselben Stelle.",
-                en: "Events at the same time lie at the same place.",
+                de: "Der größere Abstand bedeutet mehr Zeit, nicht weniger.",
+                en: "The bigger gap means more time, not less.",
+              }
+          - text:
+              {
+                de: "Zwischen beiden Abständen vergeht gleich viel Zeit, weil es immer zwei Ereignisse sind.",
+                en: "The same time passes in both gaps, because it is always two events.",
+              }
+            correct: false
+            info:
+              {
+                de: "Es zählt die Länge des Abstands, nicht die Zahl der Ereignisse.",
+                en: "What counts is the length of the gap, not the number of events.",
+              }
+          - text:
+              {
+                de: "Man kann nichts sagen, weil man die Jahreszahlen nicht kennt.",
+                en: "You cannot say anything, because you do not know the years.",
+              }
+            correct: false
+            info:
+              {
+                de: "Das Verhältnis der Zeiten kannst du schon am Verhältnis der Abstände sehen.",
+                en: "You can see the ratio of the times from the ratio of the gaps.",
               }
         explanation:
-          de: "Auf der Zeitleiste steht das Frühere links. Der Abstand zeigt, wie viel Zeit zwischen den Ereignissen liegt."
-          en: "On a timeline the earlier thing stands on the left. The gap shows how much time lies between the events."
+          de: "Bei gleichmäßiger Einteilung gilt: doppelter Abstand heißt doppelt so viel Zeit."
+          en: "With an even scale it holds: twice the gap means twice the time."

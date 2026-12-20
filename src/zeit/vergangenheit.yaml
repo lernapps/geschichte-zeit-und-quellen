@@ -84,33 +84,53 @@ blocks:
       - type: single-choice
         id: vergangenheit-zeiten
         text:
-          de: "Welcher Satz handelt von der Vergangenheit?"
-          en: "Which sentence is about the past?"
+          de: "Mia liest heute das Tagebuch ihrer Uroma. Die Uroma schrieb den Eintrag 1950. Wo liegt der Tag, an dem die Uroma schrieb, aus Mias Sicht?"
+          en: "Today Mia reads her great-grandmother's diary. The great-grandmother wrote the entry in 1950. Where does the day lie on which she wrote, from Mia's point of view?"
         options:
-          - text: { de: "Mia hat gestern Geburtstag gefeiert.", en: "Mia celebrated her birthday yesterday." }
+          - text:
+              {
+                de: "In der Vergangenheit, denn es ist schon geschehen.",
+                en: "In the past, because it has already happened.",
+              }
             correct: true
             info:
               {
-                de: "Gestern ist schon geschehen. Das ist Vergangenheit, auch wenn es nur einen Tag her ist.",
-                en: "Yesterday has already happened. That is the past, even if it was only one day ago.",
+                de: "Es kommt darauf an, wann etwas geschah, nicht wann wir es lesen.",
+                en: "What counts is when something happened, not when we read it.",
               }
-          - text: { de: "Mia macht gerade ihre Hausaufgaben.", en: "Mia is doing her homework right now." }
+          - text:
+              { de: "In der Gegenwart, denn Mia liest es jetzt.", en: "In the present, because Mia is reading it now." }
             correct: false
             info:
               {
-                de: "Das geschieht in diesem Augenblick. Das ist Gegenwart.",
-                en: "That is happening at this moment. That is the present.",
+                de: "Mia liest jetzt, aber das Schreiben geschah 1950. Gegenwart ist nur der Augenblick, in dem etwas geschieht.",
+                en: "Mia reads now, but the writing happened in 1950. The present is only the moment in which something happens.",
               }
-          - text: { de: "Mia wird nächstes Jahr in den Urlaub fahren.", en: "Mia will go on holiday next year." }
+          - text:
+              {
+                de: "In der Gegenwart, denn das Tagebuch gibt es noch.",
+                en: "In the present, because the diary still exists.",
+              }
             correct: false
             info:
               {
-                de: "Das ist noch nicht geschehen. Das ist Zukunft.",
-                en: "That has not happened yet. That is the future.",
+                de: "Das Tagebuch gibt es noch, der Tag des Schreibens liegt aber hinter uns. Das Tagebuch ist eine Spur davon.",
+                en: "The diary still exists, but the day of writing is behind us. The diary is a trace of it.",
+              }
+          - text:
+              {
+                de: "In der Zukunft, denn Mia kennt den Inhalt noch nicht.",
+                en: "In the future, because Mia does not know the content yet.",
+              }
+            correct: false
+            info:
+              {
+                de: "Ob jemand etwas kennt, ändert nichts daran, wann es geschah.",
+                en: "Whether somebody knows something does not change when it happened.",
               }
         explanation:
-          de: Vergangenheit ist alles, was schon geschehen ist, gleich wie lange es her ist.
-          en: The past is everything that has already happened, no matter how long ago.
+          de: "Vergangenheit ist alles, was schon geschehen ist, auch wenn wir erst heute davon erfahren."
+          en: "The past is everything that has already happened, even if we only learn about it today."
       - type: text
         text:
           de: |
@@ -133,25 +153,74 @@ blocks:
       de: Üben
       en: Practise
     blocks:
-      - type: ordering
-        id: vergangenheit-reihenfolge
+      - type: number
+        id: vergangenheit-abstand
         text:
-          de: Mia ist 2015 geboren. Bringe diese Ereignisse aus ihrem Leben in die richtige Reihenfolge, das Früheste zuerst.
-          en: Mia was born in 2015. Put these events from her life in the right order, the earliest first.
-        items:
-          - { de: Mia wird geboren, en: Mia is born }
-          - { de: Mia lernt laufen, en: Mia learns to walk }
-          - { de: Mia kommt in die Schule, en: Mia starts school }
-          - { de: Mia feiert ihren zehnten Geburtstag, en: Mia celebrates her tenth birthday }
+          de: "Auf Mias Strahl steht ein Kästchen für jedes Jahr. Sie wurde 2015 geboren und kam 2021 in die Schule. Wie viele Jahre liegen dazwischen?"
+          en: "On Mia's line there is one box for each year. She was born in 2015 and started school in 2021. How many years lie between?"
+        answer: 6
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 7
+            message:
+              {
+                de: "Du hast beide Kästchen mitgezählt, 2015 und 2021. Gezählt werden die Schritte von einem Kästchen zum nächsten.",
+                en: "You counted both boxes, 2015 and 2021. You count the steps from one box to the next.",
+              }
         explanation:
-          de: Auf dem Zeitstrahl steht das Frühere links. Zuerst wird ein Kind geboren (2015), dann lernt es laufen (etwa 2016), dann kommt die Schule (2021). Ihren zehnten Geburtstag feiert Mia erst danach (2025).
-          en: On a timeline the earlier things are on the left. First a child is born (2015), then it learns to walk (about 2016), then school starts (2021). Mia celebrates her tenth birthday only after that (2025).
-      - type: true-false
+          de: "Der Abstand ist die spätere Zahl minus die frühere: 2021 − 2015 = 6. Auf dem Strahl sind das sechs Schritte nach rechts."
+          en: "The gap is the later year minus the earlier year: 2021 − 2015 = 6. On the line that is six steps to the right."
+      - type: single-choice
         id: vergangenheit-geschichte
         text:
-          de: "Geschichte beschäftigt sich nur mit Dingen, die schon viele hundert Jahre her sind."
-          en: "History is only about things that happened many hundreds of years ago."
-        answer: false
+          de: "Was gehört zum Fach Geschichte?"
+          en: "What belongs to the subject history?"
+        options:
+          - text:
+              {
+                de: "Was Menschen früher getan und hinterlassen haben und wie es bis heute wirkt.",
+                en: "What people did and left behind in the past and how it still has an effect today.",
+              }
+            correct: true
+            info:
+              {
+                de: "Geschichte fragt nach dem Damals und nach der Verbindung zu heute.",
+                en: "History asks about back then and about the link to today.",
+              }
+          - text:
+              {
+                de: "Nur die Taten von Königen und Kaisern und die großen Kriege.",
+                en: "Only the deeds of kings and emperors and the big wars.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch das Leben einfacher Menschen gehört dazu, zum Beispiel Mias Familie.",
+                en: "The lives of ordinary people belong to it too, for example Mia's family.",
+              }
+          - text:
+              {
+                de: "Nur Ereignisse, die in Büchern mit Jahreszahlen stehen.",
+                en: "Only events that are in books with years.",
+              }
+            correct: false
+            info:
+              {
+                de: "Vieles wissen wir aus Dingen und Erzählungen, nicht nur aus Büchern.",
+                en: "We know a lot from things and stories, not only from books.",
+              }
+          - text:
+              {
+                de: "Nur Dinge, die mehr als hundert Jahre zurückliegen.",
+                en: "Only things that are more than a hundred years back.",
+              }
+            correct: false
+            info:
+              {
+                de: "Die Vergangenheit beginnt schon gestern. Auch die letzten Jahre sind Geschichte.",
+                en: "The past begins yesterday. The last few years are history too.",
+              }
         explanation:
-          de: Falsch. Vergangenheit beginnt schon vor einer Sekunde. Auch Mias Schulanfang 2021 gehört zur Geschichte. Meist erforscht das Fach aber längere Zeiträume.
-          en: False. The past begins a second ago. Mia's first school day in 2021 is also history. But the subject mostly studies longer stretches of time.
+          de: "Geschichte beschäftigt sich mit allem, was Menschen in der Vergangenheit getan und erlebt haben, und mit seinen Folgen."
+          en: "History deals with everything people did and experienced in the past, and with its consequences."
