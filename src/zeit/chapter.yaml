@@ -1,0 +1,8 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Zeit messen und ordnen
+  en: Measuring and ordering time
+summary:
+  de: "Leitfrage: Wie kann ich ordnen, wann etwas war?"
+  en: "Key question: How can I put things in order of when they happened?"
+pages: [vergangenheit, zeitrechnung, jahrhunderte, zeitleiste, epochen]

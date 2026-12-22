@@ -1,0 +1,243 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title:
+  de: Zeitrechnung vor und nach Christus
+  en: Dating the years - BC and AD
+description:
+  de: Jahre vor und nach Christi Geburt lesen und ausrechnen, wie lange etwas her ist.
+  en: Read years before and after the birth of Christ and work out how long ago something was.
+competencies: [zeitrechnung]
+blocks:
+  - type: section
+    id: einstieg
+    title:
+      de: Drei Generationen
+      en: Three generations
+    blocks:
+      - type: text
+        text:
+          de: |
+            Mias Oma, Mias Mutter und Mia sind drei Generationen einer Familie. Alle drei sind erfunden.
+
+            Wann wurden die drei geboren? Das zeigt der Zeitstrahl. Weil er viele Jahrzehnte zeigt, ist ein Kästchen hier ein **Jahrzehnt**, also zehn Jahre.
+          en: |
+            Mia's gran, Mia's mum and Mia are three generations of a family. All three are invented.
+
+            When were the three born? The timeline shows that. It covers many decades, so here one box is one **decade**, that is ten years.
+      - type: vue-component
+        component: ZeitstrahlAnzeige
+        props:
+          massstab: familie
+          abschnitt: { von: 1950, bis: 2026, name: { de: Mias Familie, en: Mia's family } }
+          ereignisse:
+            - { name: { de: Oma wird geboren, en: Gran is born }, jahr: 1953 }
+            - { name: { de: Mutter wird geboren, en: Mum is born }, jahr: 1981 }
+            - { name: { de: Mia wird geboren, en: Mia is born }, jahr: 2015 }
+          texte:
+            massstab: { de: "Maßstab: meine Familie", en: "Scale: my family" }
+            kaestchen: { de: "Ein Kästchen ist ein Jahrzehnt.", en: "One box is one decade." }
+            satz:
+              de: "Zeitstrahl von Mias Familie, von 1950 bis 2026, ein Kästchen pro Jahrzehnt. Eingetragen sind die Geburten von Oma 1953, Mutter 1981 und Mia 2015."
+              en: "Timeline of Mia's family from 1950 to 2026, one box for each decade. Marked are the births of Gran in 1953, Mum in 1981 and Mia in 2015."
+            ur: { de: "Ur­ge­schich­te", en: "Pre­his­tory" }
+            antike: { de: "Antike", en: "Ancient times" }
+            mittelalter: { de: "Mittel­alter", en: "Middle Ages" }
+            neuzeit: { de: "Neuzeit", en: "Modern times" }
+            schrift: { de: "ca. 3000 v. Chr.", en: "about 3000 BC" }
+            christi: { de: "Christi Geburt", en: "Birth of Christ" }
+            heute: { de: "heute", en: "today" }
+            vChr: { de: "v. Chr.", en: "BC" }
+            ereignisse: { de: "Eingetragen:", en: "Marked:" }
+            davor: { de: "Davor schon eingetragen:", en: "Already marked before:" }
+        nojs:
+          de: "Zeitstrahl von Mias Familie mit acht Kästchen, eines für jedes Jahrzehnt von 1950 bis 2020. Eingetragen sind: 1953 Oma wird geboren, 1981 Mutter wird geboren, 2015 Mia wird geboren."
+          en: "Timeline of Mia's family with eight boxes, one for each decade from 1950 to 2020. Marked: 1953 Gran is born, 1981 Mum is born, 2015 Mia is born."
+      - type: number
+        id: zeitrechnung-oma
+        text:
+          de: "Mias Oma wurde 1953 geboren, Mia 2015. Wie viele Jahre liegen dazwischen?"
+          en: "Mia's gran was born in 1953 and Mia in 2015. How many years lie between them?"
+        answer: 62
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 72
+            message:
+              {
+                de: "Du liegst um zehn Jahre daneben. Rechne noch einmal Schritt für Schritt: 2015 − 1953, also größere Zahl minus kleinere Zahl.",
+                en: "You are ten years out. Work it out again step by step: 2015 − 1953, the bigger number minus the smaller one.",
+              }
+        explanation:
+          de: "Beide Jahre liegen nach der Geburt von Jesus Christus. Deshalb rechnest du einfach: 2015 − 1953 = 62."
+          en: "Both years are after the birth of Jesus Christ. So you just subtract: 2015 − 1953 = 62."
+  - type: section
+    id: erklaerung
+    title:
+      de: Vor und nach Christi Geburt
+      en: Before and after the birth of Christ
+    blocks:
+      - type: text
+        text:
+          de: |
+            Viele Länder zählen die Jahre ab **Christi Geburt**, also ab der Geburt von Jesus Christus. Die Jahre seit seiner Geburt heißen **n. Chr.** (nach Christus). Die Zählung beginnt mit dem Jahr 1 n. Chr. Die Jahre davor heißen **v. Chr.** (vor Christus).
+
+            Die Jahre **v. Chr.** zählt man von Christi Geburt aus rückwärts. Deshalb gilt: Je größer die Zahl, desto früher war es. 300 v. Chr. ist also früher als 200 v. Chr.
+
+            Rund um Christi Geburt folgen die Jahre so aufeinander: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n. Chr. **Ein Jahr 0 gibt es nicht.** Auf 1 v. Chr. folgt gleich 1 n. Chr.
+
+            Das Geburtsjahr von Jesus hat man erst viel später berechnet. Wahrscheinlich liegt diese Rechnung um ein paar Jahre daneben. Trotzdem zählt man bis heute so.
+          en: |
+            Many countries count the years from the **birth of Christ**, that is, the birth of Jesus Christ. The years since his birth are called **AD** (anno Domini, "in the year of the Lord"). The counting starts with the year AD 1. The years before that are called **BC** (before Christ).
+
+            **BC** years are counted backwards from the birth of Christ. That is why the bigger number is the earlier year. So 300 BC is earlier than 200 BC.
+
+            Around the birth of Christ the years follow each other like this: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC is followed straight away by AD 1.
+
+            The year in which Jesus was born was only worked out much later. It is probably wrong by a few years. Still, people count this way to this day.
+      - type: definition
+        term: { de: "v. Chr. (vor Christus)", en: "BC (before Christ)" }
+        explanation:
+          de: Ein Jahr vor Christi Geburt. Man zählt rückwärts, deshalb ist die größere Zahl früher.
+          en: "A year before the birth of Christ. You count backwards, so the bigger number is earlier."
+      - type: definition
+        term: { de: "n. Chr. (nach Christus)", en: "AD (anno Domini)" }
+        explanation:
+          de: Ein Jahr nach Christi Geburt. Man zählt vorwärts, deshalb ist die größere Zahl später.
+          en: "A year after the birth of Christ. You count forwards, so the bigger number is later."
+      - type: definition
+        term: { de: Jahrzehnt, en: Decade }
+        explanation:
+          de: Zehn Jahre.
+          en: Ten years.
+      - type: single-choice
+        id: zeitrechnung-frueher
+        text:
+          de: "Welche Reihe steht in der richtigen Reihenfolge, das Früheste zuerst?"
+          en: "Which row is in the right order, the earliest first?"
+        options:
+          - text: { de: "100 v. Chr., 200 v. Chr., 1 n. Chr., 100 n. Chr.", en: "100 BC, 200 BC, AD 1, AD 100" }
+            correct: false
+            info:
+              {
+                de: "Hier steht 100 v. Chr. vor 200 v. Chr. Vor Christus zählt man aber rückwärts, deshalb ist 200 v. Chr. früher.",
+                en: "Here 100 BC stands before 200 BC. But BC years count backwards, so 200 BC is earlier.",
+              }
+          - text: { de: "1 n. Chr., 100 n. Chr., 200 v. Chr., 100 v. Chr.", en: "AD 1, AD 100, 200 BC, 100 BC" }
+            correct: false
+            info:
+              {
+                de: "Die Jahre v. Chr. liegen alle vor den Jahren n. Chr.",
+                en: "All the BC years lie before the AD years.",
+              }
+          - text: { de: "100 n. Chr., 1 n. Chr., 100 v. Chr., 200 v. Chr.", en: "AD 100, AD 1, 100 BC, 200 BC" }
+            correct: false
+            info:
+              {
+                de: "Diese Reihe beginnt mit dem Spätesten. Gefragt ist aber das Früheste zuerst.",
+                en: "This row starts with the latest year. But the question asks for the earliest first.",
+              }
+          - text: { de: "200 v. Chr., 100 v. Chr., 1 n. Chr., 100 n. Chr.", en: "200 BC, 100 BC, AD 1, AD 100" }
+            correct: true
+            info:
+              {
+                de: "Bei v. Chr. ist die größere Zahl früher. Nach diesen Jahren kommen die Jahre n. Chr., von der kleinen zur großen Zahl.",
+                en: "For BC the bigger number is earlier. After that come the AD years from small to big.",
+              }
+        explanation:
+          de: "Erst kommen die Jahre v. Chr. mit der größten Zahl zuerst, dann 1 n. Chr. und die späteren Jahre."
+          en: "First come the BC years with the biggest number first, then AD 1 and the later years."
+      - type: text
+        text:
+          de: |
+            **So rechnest du aus, wie viele Jahre zwischen zwei Jahren liegen.** Es kommt darauf an, auf welcher Seite von Christi Geburt die beiden Jahre liegen:
+
+            - Beide Jahre **v. Chr.** oder beide **n. Chr.**: Rechne größere Zahl minus kleinere Zahl. Von 753 v. Chr. bis 509 v. Chr. sind es 753 − 509 = 244 Jahre.
+            - Ein Jahr **v. Chr.** und eines **n. Chr.**: Zähle beide Zahlen zusammen und **ziehe 1 ab**, weil es kein Jahr 0 gibt. Von 753 v. Chr. bis 476 n. Chr. sind es 753 + 476 − 1 = 1228 Jahre.
+          en: |
+            **How to work out how many years lie between two years.** It depends on which side of the birth of Christ the two years are:
+
+            - Both years **BC** or both years **AD**: take the smaller number away from the bigger number. From 753 BC to 509 BC it is 753 − 509 = 244 years.
+            - One year **BC** and one **AD**: add the two numbers and **take away 1**, because there is no year 0. From 753 BC to AD 476 it is 753 + 476 − 1 = 1228 years.
+  - type: section
+    id: uebung
+    title:
+      de: Üben
+      en: Practise
+    blocks:
+      - type: number
+        id: zeitrechnung-abstand
+        text:
+          de: "Wie viele Jahre liegen zwischen 44 v. Chr. und dem Jahr 14 n. Chr.?"
+          en: "How many years lie between 44 BC and AD 14?"
+        answer: 57
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 58
+            message:
+              {
+                de: "Du hast 44 + 14 gerechnet. Es gibt aber kein Jahr 0: Das Jahr 0 hast du mitgezählt, ziehe 1 ab.",
+                en: "You worked out 44 + 14. But there is no year 0: you counted a year 0, so take away 1.",
+              }
+          - answer: 30
+            message:
+              {
+                de: "Du hast 44 − 14 gerechnet. Die Jahre liegen aber auf verschiedenen Seiten von Christi Geburt. Dann zählst du sie zusammen und ziehst 1 ab.",
+                en: "You worked out 44 − 14. But the years lie on different sides of the birth of Christ: then you add them and take away 1.",
+              }
+        explanation:
+          de: "Die Jahre liegen auf verschiedenen Seiten von Christi Geburt: 44 + 14 − 1 = 57. Du ziehst 1 ab, weil es kein Jahr 0 gibt."
+          en: "The years lie on different sides of the birth of Christ: 44 + 14 − 1 = 57. You take away 1 because there is no year 0."
+      - type: number
+        id: zeitrechnung-vor-christus
+        text:
+          de: "Eine erfundene Stadt baut eine Stadtmauer. Der Bau beginnt 620 v. Chr. und ist 585 v. Chr. fertig. Wie viele Jahre dauert der Bau?"
+          en: "An invented town builds a town wall. The work starts in 620 BC and is finished in 585 BC. How many years does the work take?"
+        answer: 35
+        tolerance: 0
+        unit: { de: Jahre, en: years }
+        mistakes:
+          - answer: 1205
+            message:
+              {
+                de: "Du hast 620 und 585 zusammengezählt. Beide Jahre sind aber v. Chr.: Rechne größere Zahl minus kleinere Zahl.",
+                en: "You added 620 and 585. But both years are BC: take the smaller number away from the bigger one.",
+              }
+          - answer: 1204
+            message:
+              {
+                de: "Du hast zusammengezählt und 1 abgezogen. Das gilt nur, wenn ein Jahr v. Chr. und eines n. Chr. liegt. Hier sind beide v. Chr.",
+                en: "You added and took away 1. That only applies if one year is BC and one is AD. Here both are BC.",
+              }
+          - answer: 34
+            message:
+              {
+                de: "Du hast noch 1 abgezogen. Das brauchst du nur, wenn du über Christi Geburt rechnest.",
+                en: "You took away 1 as well. You only need that when you count across the birth of Christ.",
+              }
+        explanation:
+          de: "Beide Jahre sind v. Chr. Deshalb rechnest du größere Zahl minus kleinere Zahl: 620 − 585 = 35."
+          en: "Both years are BC. So you take the smaller number away from the bigger one: 620 − 585 = 35."
+      - type: number
+        id: zeitrechnung-jahrnull
+        text:
+          de: "Wie viele Jahre liegen zwischen dem Jahr 1 v. Chr. und dem Jahr 1 n. Chr.?"
+          en: "How many years lie between the year 1 BC and the year AD 1?"
+        answer: 1
+        tolerance: 0
+        unit: { de: Jahr, en: year }
+        mistakes:
+          - answer: 2
+            message:
+              {
+                de: "Du hast 1 + 1 gerechnet. Über Christi Geburt ziehst du danach 1 ab, weil es kein Jahr 0 gibt.",
+                en: "You worked out 1 + 1. Across the birth of Christ you then take away 1, because there is no year 0.",
+              }
+          - answer: 0
+            message:
+              {
+                de: "Dann gäbe es ein Jahr 0 dazwischen. Auf 1 v. Chr. folgt aber direkt 1 n. Chr.",
+                en: "Then there would be a year 0 between them. But 1 BC is followed directly by AD 1.",
+              }
+        explanation:
+          de: "1 + 1 − 1 = 1. Auf 1 v. Chr. folgt direkt 1 n. Chr."
+          en: "1 + 1 − 1 = 1. 1 BC is followed directly by AD 1."
