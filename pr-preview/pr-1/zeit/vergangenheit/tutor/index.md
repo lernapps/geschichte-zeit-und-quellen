@@ -39,21 +39,23 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Vergangenheit, Gegenwart und Zukunft“
 
-Vergangenheit, Gegenwart und Zukunft unterscheiden und einen Lebensstrahl anlegen.
+Vergangenheit, Gegenwart und Zukunft unterscheiden und einen Zeitstrahl über ein Leben lesen.
 
-### Mias Lebensstrahl
+### Mias Zeitstrahl
 
 **Leitfrage: Wie kann ich ordnen, wann etwas war?**
 
-Mia ist eine erfundene Schülerin. Sie wurde 2015 geboren. Im Jahr 2021 kam sie in die Schule. Der Strahl zeigt ihre Jahre von 2015 bis heute. Jedes Kästchen ist ein Jahr.
+Mia ist eine erfundene Schülerin. Sie wurde 2015 geboren und kam 2021 in die Schule.
+
+Wann ist was in Mias Leben passiert? Das zeigt ein **Zeitstrahl**. Auf ihm stehen die Zeiten der Reihe nach: links das Frühere, rechts das Spätere. Mias Zeitstrahl reicht von 2015 bis heute, und jedes Kästchen ist ein Jahr.
 
 Interaktiv: Zeitstrahl von Mias Leben mit zwölf Kästchen, ein Kästchen für jedes Jahr von 2015 bis 2026. Eingetragen sind: 2015 Mia wird geboren, 2021 Mia kommt in die Schule.
 
 ### Drei Zeiten und der Zeitstrahl
 
-Alles, was schon geschehen ist, gehört zur **Vergangenheit**. Das kann vor einer Sekunde sein oder vor tausend Jahren. Was gerade passiert, ist die **Gegenwart**. Was noch kommt, ist die **Zukunft**.
+Wann etwas geschieht, kannst du mit drei Wörtern sagen. Alles, was schon geschehen ist, gehört zur **Vergangenheit**. Das kann eine Sekunde her sein oder tausend Jahre. Was gerade geschieht, ist die **Gegenwart**. Was noch kommt, ist die **Zukunft**.
 
-Mias Schulanfang ist heute Vergangenheit. Dass sie in zehn Jahren groß ist, liegt in der Zukunft.
+Ein Beispiel: Mias Schulanfang ist heute Vergangenheit, weil er schon geschehen ist. Dass Mia in zehn Jahren erwachsen ist, liegt dagegen in der Zukunft.
 
 - **Vergangenheit**: Alles, was schon geschehen ist.
 
@@ -63,11 +65,13 @@ Mias Schulanfang ist heute Vergangenheit. Dass sie in zehn Jahren groß ist, lie
 
 - Aufgabe `vergangenheit-zeiten` (unten)
 
-Das Fach **Geschichte** beschäftigt sich mit der Vergangenheit. Es fragt: Was ist damals geschehen? Warum? Und was hat das mit uns heute zu tun? Auf dem **Zeitstrahl** steht links das Frühere und rechts das Spätere. Ganz rechts ist heute.
+Mit der Vergangenheit beschäftigt sich das Fach **Geschichte**. Es fragt: Was ist damals geschehen? Warum ist es geschehen? Und was hat es mit uns heute zu tun?
+
+Damit du dabei den Überblick behältst, hilft dir der Zeitstrahl. Ganz rechts auf ihm ist heute, alles links davon ist Vergangenheit.
 
 - **Geschichte**: Das Fach, das herausfindet und erzählt, was in der Vergangenheit geschehen ist. Mit Geschichte meint man auch die Vergangenheit selbst.
 
-- **Zeitstrahl**: Ein Strahl, auf dem Ereignisse in der Reihenfolge stehen, in der sie geschehen sind. Links ist früher, rechts später.
+- **Zeitstrahl**: Eine Linie, auf der Ereignisse in der Reihenfolge stehen, in der sie geschehen sind. Links ist früher, rechts später.
 
 ### Üben
 
@@ -77,7 +81,7 @@ Das Fach **Geschichte** beschäftigt sich mit der Vergangenheit. Es fragt: Was i
 
 ### Aufgabe vergangenheit-zeiten
 
-- Aufgabe: Mia liest heute das Tagebuch ihrer Uroma. Die Uroma schrieb den Eintrag 1950. Wo liegt der Tag, an dem die Uroma schrieb, aus Mias Sicht?
+- Aufgabe: Mia liest heute das Tagebuch ihrer Uroma. Die Uroma schrieb den Eintrag 1950. Wo liegt für Mia der Tag, an dem die Uroma schrieb?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ In der Vergangenheit, denn es ist schon geschehen. – Es kommt darauf an, wann etwas geschah, nicht wann wir es lesen.
@@ -90,10 +94,10 @@ Das Fach **Geschichte** beschäftigt sich mit der Vergangenheit. Es fragt: Was i
 
 ### Aufgabe vergangenheit-abstand
 
-- Aufgabe: Auf Mias Strahl steht ein Kästchen für jedes Jahr. Sie wurde 2015 geboren und kam 2021 in die Schule. Wie viele Jahre liegen dazwischen?
+- Aufgabe: Auf Mias Zeitstrahl steht ein Kästchen für jedes Jahr. Sie wurde 2015 geboren und kam 2021 in die Schule. Wie viele Jahre liegen dazwischen?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 6 Jahre
-- Erklärung: Der Abstand ist die spätere Zahl minus die frühere: 2021 − 2015 = 6. Auf dem Strahl sind das sechs Schritte nach rechts.
+- Erklärung: Der Abstand ist die spätere Zahl minus die frühere: 2021 − 2015 = 6. Auf dem Zeitstrahl sind das sechs Schritte nach rechts.
 - Typische Fehler und was die App sagt:
   - 7: Du hast beide Kästchen mitgezählt, 2015 und 2021. Gezählt werden die Schritte von einem Kästchen zum nächsten.
 - Link: [../?via=tutor#vergangenheit-abstand](../?via=tutor#vergangenheit-abstand)
@@ -103,10 +107,10 @@ Das Fach **Geschichte** beschäftigt sich mit der Vergangenheit. Es fragt: Was i
 - Aufgabe: Was gehört zum Fach Geschichte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Was Menschen früher getan und hinterlassen haben und wie es bis heute wirkt. – Geschichte fragt nach dem Damals und nach der Verbindung zu heute.
+  - ✓ Was Menschen früher getan und hinterlassen haben und wie es bis heute wirkt. – Das Fach Geschichte fragt, was damals war und was das mit heute zu tun hat.
   - ✗ Nur die Taten von Königen und Kaisern und die großen Kriege. – Auch das Leben einfacher Menschen gehört dazu, zum Beispiel Mias Familie.
-  - ✗ Nur Ereignisse, die in Büchern mit Jahreszahlen stehen. – Vieles wissen wir aus Dingen und Erzählungen, nicht nur aus Büchern.
-  - ✗ Nur Dinge, die mehr als hundert Jahre zurückliegen. – Die Vergangenheit beginnt schon gestern. Auch die letzten Jahre sind Geschichte.
+  - ✗ Nur Ereignisse, die in Büchern mit Jahreszahlen stehen. – Vieles wissen wir nicht aus Büchern, sondern aus alten Dingen und Erzählungen.
+  - ✗ Nur Dinge, die mehr als hundert Jahre zurückliegen. – Auch gestern ist schon Vergangenheit. Deshalb gehören auch die letzten Jahre zur Geschichte.
 - Lösung: Was Menschen früher getan und hinterlassen haben und wie es bis heute wirkt.
-- Erklärung: Geschichte beschäftigt sich mit allem, was Menschen in der Vergangenheit getan und erlebt haben, und mit seinen Folgen.
+- Erklärung: Das Fach Geschichte beschäftigt sich mit allem, was Menschen in der Vergangenheit getan und erlebt haben, und mit den Folgen bis heute.
 - Link: [../?via=tutor#vergangenheit-geschichte](../?via=tutor#vergangenheit-geschichte)

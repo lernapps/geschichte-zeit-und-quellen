@@ -36,8 +36,8 @@
     {
       "path": "zeit/zeitleiste/",
       "title": {
-        "de": "Die Zeitleiste",
-        "en": "The timeline"
+        "de": "Reihenfolge und Abstand auf dem Zeitstrahl",
+        "en": "Order and gaps on the timeline"
       },
       "competencies": [
         "zeitleiste"

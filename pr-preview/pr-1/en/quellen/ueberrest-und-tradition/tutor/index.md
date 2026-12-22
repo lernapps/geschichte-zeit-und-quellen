@@ -43,28 +43,34 @@ Tell whether a source survived by chance or was made for the future.
 
 ### By chance or on purpose?
 
-Mia's gran found an old shopping list in a book. Mia and her gran are invented. The list was never meant for later. It just survived. In the family there is also a chronicle that the great-grandfather wrote for his grandchildren. What is the difference?
+Mia's gran found an old shopping list in a book. Mia and her family are invented. Somebody wrote the list so as not to forget anything when shopping. Nobody was thinking about later times. The list just happened to survive.
 
-### Überrest and Tradition
+The family also has a chronicle, a report of what happened over many years. The great-grandfather wrote it so that his grandchildren would learn what he had lived through. Both are **sources**, because we learn something about the past from them. What is the difference?
 
-An **Überrest** (unintentional source) is a source that survived by chance: a shopping list, a pot shard, a bone in a rubbish heap. Nobody wanted to say something to later times with it.
+### Unintentional and intentional sources
 
-A **Tradition** (intentional source, also called a handed-down source) is a source that somebody made **on purpose** for later times: a chronicle, an inscription on a monument, an account of a life.
+An **unintentional source** is a source that survived by chance, for example a shopping list, a piece of a broken pot or a bone in a rubbish heap. Nobody wanted to tell later people anything with it.
 
-Both are valuable. An Überrest is often less made for effect, because it does not want to prove anything. A Tradition tells you what somebody wanted future people to know. That is why you ask especially: **Why** was this written?
+An **intentional source** is a source that somebody made **on purpose** for later times, for example a chronicle, an inscription on a monument or the story of their own life.
 
-- **Überrest (unintentional source)**: A source that survived by chance and was not made for the future.
+Both types are valuable. The person who left an unintentional source behind did not want to impress later people. That is why such a source is often less polished to look good.
 
-- **Tradition (intentional source)**: A source that somebody made on purpose for later times.
+An intentional source shows you what somebody wanted future people to know. Perhaps the writer wanted to look good and left some things out. So with these sources you ask above all: **Why** was it made?
+
+- **Unintentional source**: A source that survived by chance and was not made for the future.
+
+- **Intentional source**: A source that somebody made on purpose for later times.
+
+Is a pot shard an unintentional or an intentional source? A card with the questions of the **source lens** shows it. These are the questions you ask of every source: What? Who? When? For whom? Why?
 
 Source card for a pot shard (invented example):
 - Question | Answer
-- What? | Shard of a clay pot from the practice dig
-- Who? | unknown, a potter
-- When? | unknown, has to be worked out
+- What? | Shard of a clay pot from a practice dig
+- Who? | a potter, name unknown
+- When? | not known yet, has to be worked out
 - For whom? | For the household that used the pot
 - Why? | For cooking and storing
-- Unintentional or intentional? | Unintentional: never made for the future
+- Unintentional or intentional source? | Unintentional source: never made for later times
 
 ### Practise
 
@@ -76,39 +82,39 @@ Source card for a pot shard (invented example):
 
 ### Exercise ueberrest-auswahl
 
-- Task: Which of these sources are Überreste (unintentional)? Choose all.
+- Task: Which of these are unintentional sources? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A shard from a rubbish heap – Whoever throws away rubbish does not think of the future.
-  - ✓ A shopping list in an old book – It was meant for shopping, not for later.
-  - ✗ A chronicle of a town that a monk wrote – A chronicle is written so that later readers read it. That is a Tradition.
-  - ✗ An inscription on a victory monument – It is meant to remember a victory. That is a Tradition.
+  - ✓ A shard from a rubbish heap – People who throw away rubbish do not want to tell later people anything with it.
+  - ✓ A shopping list in an old book – It was meant to help with the shopping. Nobody was thinking about later.
+  - ✗ A chronicle of a town that a monk wrote – The monk wrote so that people would still know about the events later. So the chronicle is an intentional source.
+  - ✗ An inscription on a victory monument – The inscription is meant to remind people of the victory, even later. So it is an intentional source.
 - Solution: A shard from a rubbish heap; A shopping list in an old book
-- Explanation: Ask yourself: Did somebody make this on purpose for later times? If not, it is an Überrest.
+- Explanation: Ask yourself: Did somebody make this on purpose for later times? If not, it is an unintentional source.
 - Link: [../?via=tutor#ueberrest-auswahl](../?via=tutor#ueberrest-auswahl)
 
 ### Exercise ueberrest-tradition-wahr
 
-- Task: An inscription praises a king as the greatest winner of all time. How do you read it as a Tradition?
+- Task: An inscription on a monument praises a king as the greatest winner of all time. How do you deal with it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It shows how the king wanted to be seen. I check it against other sources. – A Tradition is made with a purpose. So you ask what it is meant to achieve.
-  - ✗ It is true, because inscriptions are carved in stone. – Stone lasts long, but says nothing about truth.
-  - ✗ It is worthless, because it exaggerates. – Even exaggeration tells something: it shows what the client wanted.
-  - ✗ It is an Überrest, because it happens to still be there today. – It was made on purpose for later times. That makes it a Tradition.
-- Solution: It shows how the king wanted to be seen. I check it against other sources.
-- Explanation: A Tradition tells what somebody wanted future people to know. It needs a checking eye.
+  - ✓ It shows how the king was meant to look. I check that. – The inscription is an intentional source: it shows how people were meant to see the king. You have to check if that is true.
+  - ✗ It is true, because inscriptions are carved in stone. – Stone lasts a long time. That does not mean that what is written on it is true.
+  - ✗ It is worthless, because it exaggerates. – Even an exaggeration tells us something: it shows what the person who ordered the inscription wanted.
+  - ✗ It is an unintentional source, because it is still there today. – It was made on purpose for later times. That is why it is an intentional source.
+- Solution: It shows how the king was meant to look. I check that.
+- Explanation: An intentional source shows what somebody wanted future people to know. That is why you have to check it.
 - Link: [../?via=tutor#ueberrest-tradition-wahr](../?via=tutor#ueberrest-tradition-wahr)
 
 ### Exercise ueberrest-heft
 
-- Task: Mia finds her gran's homework book. It was never meant to be kept for later. Which statement is right?
+- Task: Mia finds her gran's old homework diary. Gran only wanted to remember her tasks, not to tell later people about them. Which statement is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It is an Überrest: never meant for the future, but it tells about the past. – An Überrest survived by chance. That is exactly true of the book.
-  - ✗ It is a Tradition, because it has survived until today. – It survived by chance. A Tradition is made for it.
-  - ✗ It is not a source, because nobody wanted to keep it. – Überreste are important sources precisely because they do not want to prove anything.
-  - ✗ It is a Tradition, because a person wrote it. – Überreste also come from people. What counts is the purpose for later.
-- Solution: It is an Überrest: never meant for the future, but it tells about the past.
-- Explanation: Always ask: Was it made on purpose for later times? Not so with the book.
+  - ✓ It is an unintentional source, because it survived by chance. – The diary was never meant for later people. It still tells us about the past.
+  - ✗ It is an intentional source, because it is still there today. – The diary is only there by chance. An intentional source is made on purpose for later.
+  - ✗ It is not a source, because nobody wanted to keep it. – Unintentional sources are important too. They are valuable because they were not made to impress later people.
+  - ✗ It is an intentional source, because Gran wrote it. – Unintentional sources also come from people. What counts is whether somebody made something on purpose for later.
+- Solution: It is an unintentional source, because it survived by chance.
+- Explanation: Always ask: Was it made on purpose for later times? The diary was not.
 - Link: [../?via=tutor#ueberrest-heft](../?via=tutor#ueberrest-heft)

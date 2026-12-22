@@ -43,13 +43,15 @@ Schriftliche, bildliche, gegenständliche und mündliche Quellen unterscheiden.
 
 ### Die Schatzkiste
 
-Mias Familie hat eine Kiste mit alten Dingen. Mia und ihre Familie sind erfunden. Aus diesen Dingen kannst du viel über früher erfahren. Alles, woraus wir etwas über die Vergangenheit lernen, heißt **Quelle**.
+Mias Familie hat eine Kiste mit alten Dingen aufgehoben. Mia und ihre Familie sind erfunden. Aus diesen Dingen kannst du erfahren, wie die Familie früher lebte. Alles, woraus wir etwas über die Vergangenheit erfahren, heißt **Quelle**.
+
+Was liegt in der Kiste? Das Bild zeigt fünf Dinge.
 
 Bild: Fünf Dinge liegen auf einem Tisch: 1 ein Foto, 2 ein Brief, 3 eine Taschenuhr, 4 eine Kassette mit einer Aufnahme und 5 ein Zeitungsausschnitt. Bildunterschrift: Dinge aus Mias Schatzkiste (erfundene Familie) Beschriftungen: 1 Foto: Mias Urgroßeltern vor ihrem Haus, 2 Brief: Mias Oma schreibt an eine Freundin, 3 Taschenuhr: gehörte Mias Urgroßvater, 4 Kassette: Mias Oma erzählt vom Dorffest, 5 Zeitungsausschnitt: Bericht über das Dorffest
 
 ### Vier Arten von Quellen
 
-Historiker sortieren Quellen nach ihrer Art:
+Wie können Quellen uns etwas sagen? Sie tun es auf verschiedene Weise, zum Beispiel mit Wörtern oder mit Bildern. Deshalb sortieren Historiker, also Menschen, die Geschichte erforschen, die Quellen in vier Arten:
 
 - **Schriftliche Quellen** (Textquellen): Briefe, Tagebücher, Urkunden, Zeitungen.
 - **Bildliche Quellen**: Fotos, Gemälde, Zeichnungen, Filme.
@@ -81,7 +83,7 @@ Historiker sortieren Quellen nach ihrer Art:
 - Aufgabe: Zu welcher Art von Quelle gehört jedes Ding aus Mias Schatzkiste?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Ein Foto der Urgroßeltern – bildliche Quelle; Ein Brief von Mias Oma – schriftliche Quelle; Die Taschenuhr des Urgroßvaters – gegenständliche Quelle; Omas Erzählung vom Dorffest – mündliche Quelle
-- Erklärung: Entscheidend ist, in welcher Form uns die Quelle etwas sagt: als Bild, als Text, als Gegenstand oder als Erzählung.
+- Erklärung: Frage dich: Wie sagt uns die Quelle etwas? Als Bild, als Text, als Gegenstand oder als Erzählung?
 - Link: [../?via=tutor#quellenarten-sortieren](../?via=tutor#quellenarten-sortieren)
 
 ### Aufgabe quellenarten-eine
@@ -89,9 +91,9 @@ Historiker sortieren Quellen nach ihrer Art:
 - Aufgabe: Ein Museum zeigt einen Faustkeil aus Stein. Welche Art Quelle ist das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Eine schriftliche Quelle – Ein Faustkeil enthält keinen Text.
-  - ✓ Eine gegenständliche Quelle – Er ist ein Gegenstand aus früherer Zeit.
-  - ✗ Eine mündliche Quelle – Niemand hat ihn erzählt. Er liegt als Gegenstand vor.
+  - ✗ Eine schriftliche Quelle – Auf einem Faustkeil steht kein Text.
+  - ✓ Eine gegenständliche Quelle – Der Faustkeil ist ein Gegenstand aus früherer Zeit.
+  - ✗ Eine mündliche Quelle – Ein Faustkeil ist keine Erzählung. Er ist ein Ding, das man anfassen kann.
 - Lösung: Eine gegenständliche Quelle
 - Erklärung: Werkzeuge, Waffen und Schmuck sind gegenständliche Quellen.
 - Link: [../?via=tutor#quellenarten-eine](../?via=tutor#quellenarten-eine)
@@ -101,18 +103,18 @@ Historiker sortieren Quellen nach ihrer Art:
 - Aufgabe: Zu welcher Art von Quelle gehört jedes Beispiel aus dem Schulalltag?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Ein Zeugnis auf Papier – schriftliche Quelle; Ein Klassenfoto – bildliche Quelle; Eine alte Schulbank – gegenständliche Quelle; Die Erinnerung einer Lehrerin an ihre erste Klasse – mündliche Quelle
-- Erklärung: Papier mit Text ist schriftlich, ein Foto ist bildlich, ein Gegenstand ist gegenständlich, eine Erzählung ist mündlich.
+- Erklärung: Das Zeugnis spricht durch Text, das Klassenfoto durch ein Bild. Die Schulbank ist ein Gegenstand, die Erinnerung wird erzählt.
 - Link: [../?via=tutor#quellenarten-schule](../?via=tutor#quellenarten-schule)
 
 ### Aufgabe quellenarten-mehrere
 
-- Aufgabe: Mias Oma erzählt auf einer Kassette, wie das Dorffest früher war. Wie ordnest du das ein?
+- Aufgabe: Mias Oma erzählt auf einer Kassette, wie das Dorffest früher war. Welche Art Quelle ist das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Aufnahme gibt eine mündliche Quelle wieder, die Kassette selbst ist ein Gegenstand. – Die Erzählung ist mündlich. Die Kassette bewahrt sie auf und ist als Ding gegenständlich.
-  - ✗ Es ist eine schriftliche Quelle, weil die Aufnahme gespeichert wurde. – Gespeichert heißt nicht geschrieben. Hier wird gesprochen.
+  - ✓ Die Erzählung ist mündlich, die Kassette ein Gegenstand. – Oma erzählt, also ist es eine mündliche Quelle. Die Kassette bewahrt die Erzählung auf. Sie selbst ist ein Ding.
+  - ✗ Es ist eine schriftliche Quelle, weil die Aufnahme gespeichert wurde. – Aufgenommen heißt nicht aufgeschrieben. Hier spricht jemand.
   - ✗ Es ist eine bildliche Quelle, weil man die Aufnahme abspielt. – Es gibt kein Bild. Man hört nur die Stimme.
   - ✗ Es ist keine Quelle, weil niemand etwas aufgeschrieben hat. – Quellen müssen nicht geschrieben sein. Auch Erzählungen sind Quellen.
-- Lösung: Die Aufnahme gibt eine mündliche Quelle wieder, die Kassette selbst ist ein Gegenstand.
-- Erklärung: Es kommt auf die Form an, in der die Quelle spricht. Eine Erzählung bleibt mündlich, auch wenn sie aufgenommen ist.
+- Lösung: Die Erzählung ist mündlich, die Kassette ein Gegenstand.
+- Erklärung: Es kommt darauf an, wie die Quelle uns etwas sagt. Eine Erzählung bleibt deshalb mündlich, auch wenn jemand sie aufnimmt.
 - Link: [../?via=tutor#quellenarten-mehrere](../?via=tutor#quellenarten-mehrere)

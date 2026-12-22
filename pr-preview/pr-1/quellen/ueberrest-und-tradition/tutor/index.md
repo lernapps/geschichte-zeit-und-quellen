@@ -43,25 +43,31 @@ Unterscheiden, ob eine Quelle zufällig erhalten oder für die Nachwelt gemacht 
 
 ### Zufall oder Absicht?
 
-Mias Oma hat einen alten Einkaufszettel in einem Buch gefunden. Mia und ihre Oma sind erfunden. Der Zettel war nie für später gedacht. Er ist nur übrig geblieben. In der Familie liegt aber auch eine Chronik, die der Urgroßvater für seine Enkel geschrieben hat. Was ist der Unterschied?
+Mias Oma hat in einem Buch einen alten Einkaufszettel gefunden. Mia und ihre Familie sind erfunden. Den Zettel hatte jemand geschrieben, um beim Einkaufen nichts zu vergessen. An später dachte dabei niemand. Er ist nur zufällig übrig geblieben.
+
+In der Familie gibt es auch eine Chronik, also einen Bericht über die Ereignisse vieler Jahre. Der Urgroßvater hat sie geschrieben, damit seine Enkel erfahren, was er erlebt hat. Beides sind **Quellen**, weil wir daraus etwas über früher erfahren. Was ist der Unterschied?
 
 ### Überrest und Tradition
 
-Ein **Überrest** ist eine Quelle, die zufällig erhalten ist: ein Einkaufszettel, eine Scherbe, ein Knochen im Abfall. Niemand wollte damit etwas für später sagen.
+Ein **Überrest** ist eine Quelle, die zufällig erhalten ist, zum Beispiel ein Einkaufszettel, eine Scherbe oder ein Knochen im Abfall. Niemand wollte damit den Menschen später etwas sagen.
 
-Eine **Tradition** (auch **Überlieferung**) ist eine Quelle, die jemand **mit Absicht** für spätere Zeiten gemacht hat: eine Chronik, eine Inschrift auf einem Denkmal, ein Lebensbericht.
+Eine **Tradition** (auch **Überlieferung**) ist eine Quelle, die jemand **mit Absicht** für spätere Zeiten gemacht hat, zum Beispiel eine Chronik, eine Inschrift auf einem Denkmal oder ein Bericht über das eigene Leben.
 
-Beide sind wertvoll. Ein Überrest ist oft weniger auf Wirkung angelegt, weil er nichts beweisen will. Eine Tradition sagt dir, was jemand die Nachwelt wissen lassen wollte. Darum fragst du bei ihr besonders: **Warum** wurde das geschrieben?
+Beide Arten sind wertvoll. Wer einen Überrest hinterließ, wollte die Menschen später nicht beeindrucken. Deshalb ist ein Überrest oft weniger geschönt.
+
+Eine Tradition zeigt dir, was jemand die Nachwelt, also die Menschen später, wissen lassen wollte. Vielleicht wollte der Verfasser gut dastehen und hat manches weggelassen. Deshalb fragst du bei ihr besonders: **Warum** wurde sie gemacht?
 
 - **Überrest**: Eine Quelle, die zufällig erhalten ist und nicht für die Nachwelt gemacht wurde.
 
 - **Tradition (Überlieferung)**: Eine Quelle, die jemand mit Absicht für spätere Zeiten gemacht hat.
 
+Ist eine Scherbe ein Überrest oder eine Tradition? Das klärt ein Kärtchen mit den Fragen der **Quellenlupe**. So heißen die Fragen, die du an jede Quelle stellst: Was? Wer? Wann? Für wen? Warum?
+
 Quellenkärtchen zu einer Scherbe (erfundenes Beispiel):
 - Frage | Antwort
-- Was? | Scherbe eines Tontopfs aus der Übungsgrabung
-- Wer? | unbekannt, ein Töpfer
-- Wann? | unbekannt, muss bestimmt werden
+- Was? | Scherbe eines Tontopfs aus einer Übungsgrabung
+- Wer? | ein Töpfer, Name unbekannt
+- Wann? | noch unbekannt, muss man herausfinden
 - Für wen? | Für den Haushalt, der den Topf benutzte
 - Warum? | Zum Kochen und Aufbewahren
 - Überrest oder Tradition? | Überrest: nie für die Nachwelt gemacht
@@ -76,39 +82,39 @@ Quellenkärtchen zu einer Scherbe (erfundenes Beispiel):
 
 ### Aufgabe ueberrest-auswahl
 
-- Aufgabe: Welche dieser Quellen sind Überreste? Wähle alle.
+- Aufgabe: Welche dieser Quellen sind Überreste, also nur zufällig erhalten? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Eine Scherbe aus einem Müllhaufen – Wer Müll wegwirft, denkt nicht an die Nachwelt.
-  - ✓ Ein Einkaufszettel in einem alten Buch – Er war für den Einkauf gedacht, nicht für später.
-  - ✗ Die Chronik einer Stadt, die ein Mönch schrieb – Eine Chronik wird geschrieben, damit spätere Leser sie lesen. Das ist eine Tradition.
-  - ✗ Eine Inschrift auf einem Siegesdenkmal – Sie soll an einen Sieg erinnern. Das ist eine Tradition.
+  - ✓ Eine Scherbe aus einem Müllhaufen – Wer Müll wegwirft, will damit niemandem später etwas sagen.
+  - ✓ Ein Einkaufszettel in einem alten Buch – Er sollte beim Einkaufen helfen. An später dachte dabei niemand.
+  - ✗ Die Chronik einer Stadt, die ein Mönch schrieb – Der Mönch schrieb, damit man auch später von den Ereignissen weiß. Deshalb ist die Chronik eine Tradition.
+  - ✗ Eine Inschrift auf einem Siegesdenkmal – Die Inschrift soll auch später noch an den Sieg erinnern. Deshalb ist sie eine Tradition.
 - Lösung: Eine Scherbe aus einem Müllhaufen; Ein Einkaufszettel in einem alten Buch
 - Erklärung: Frage dich: Hat jemand das mit Absicht für spätere Zeiten gemacht? Wenn nein, ist es ein Überrest.
 - Link: [../?via=tutor#ueberrest-auswahl](../?via=tutor#ueberrest-auswahl)
 
 ### Aufgabe ueberrest-tradition-wahr
 
-- Aufgabe: Eine Inschrift lobt einen König als den größten Sieger aller Zeiten. Wie liest du sie als Tradition?
+- Aufgabe: Eine Inschrift auf einem Denkmal lobt einen König als den größten Sieger aller Zeiten. Wie gehst du mit ihr um?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Sie zeigt, wie der König gesehen werden wollte. Ich prüfe sie mit anderen Quellen. – Eine Tradition entsteht mit Absicht. Darum fragst du, was sie erreichen soll.
-  - ✗ Sie ist wahr, denn Inschriften sind in Stein gemeißelt. – Stein hält lange, sagt aber nichts über Wahrheit.
-  - ✗ Sie ist wertlos, denn sie übertreibt. – Auch Übertreibung verrät etwas: Sie zeigt, was der Auftraggeber wollte.
-  - ✗ Sie ist ein Überrest, denn sie ist heute noch zufällig da. – Sie wurde mit Absicht für spätere Zeiten gemacht. Das macht sie zur Tradition.
-- Lösung: Sie zeigt, wie der König gesehen werden wollte. Ich prüfe sie mit anderen Quellen.
-- Erklärung: Eine Tradition erzählt, was jemand die Nachwelt wissen lassen wollte. Sie braucht den prüfenden Blick.
+  - ✓ Sie zeigt, wie der König wirken sollte. Ich prüfe das nach. – Die Inschrift ist eine Tradition: Sie zeigt, wie man den König sehen sollte. Ob das stimmt, musst du prüfen.
+  - ✗ Sie ist wahr, denn Inschriften sind in Stein gemeißelt. – Stein hält lange. Deshalb muss noch nicht wahr sein, was darauf steht.
+  - ✗ Sie ist wertlos, denn sie übertreibt. – Auch eine Übertreibung verrät etwas: Sie zeigt, was der Auftraggeber wollte, also wer die Inschrift bestellt hat.
+  - ✗ Sie ist ein Überrest, denn sie ist heute noch da. – Sie wurde mit Absicht für spätere Zeiten gemacht. Deshalb ist sie eine Tradition.
+- Lösung: Sie zeigt, wie der König wirken sollte. Ich prüfe das nach.
+- Erklärung: Eine Tradition zeigt, was jemand die Nachwelt wissen lassen wollte. Deshalb musst du sie prüfen.
 - Link: [../?via=tutor#ueberrest-tradition-wahr](../?via=tutor#ueberrest-tradition-wahr)
 
 ### Aufgabe ueberrest-heft
 
-- Aufgabe: Mia findet das Hausaufgabenheft ihrer Oma. Es sollte nie für später aufgehoben werden. Welche Aussage stimmt?
+- Aufgabe: Mia findet das alte Hausaufgabenheft ihrer Oma. Oma wollte damit nur ihre Aufgaben merken, nicht später davon erzählen. Welche Aussage stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Es ist ein Überrest: nie für die Nachwelt gedacht, aber es erzählt von früher. – Ein Überrest ist zufällig erhalten. Genau das trifft auf das Heft zu.
-  - ✗ Es ist eine Tradition, denn es ist bis heute erhalten. – Erhalten ist es zufällig. Eine Tradition wird dafür gemacht.
-  - ✗ Es ist keine Quelle, denn niemand wollte es aufheben. – Gerade Überreste sind wichtige Quellen, weil sie nichts beweisen wollen.
-  - ✗ Es ist eine Tradition, denn ein Mensch hat es geschrieben. – Auch Überreste stammen von Menschen. Entscheidend ist die Absicht für später.
-- Lösung: Es ist ein Überrest: nie für die Nachwelt gedacht, aber es erzählt von früher.
-- Erklärung: Frage dich immer: Wurde es mit Absicht für spätere Zeiten gemacht? Beim Heft nicht.
+  - ✓ Es ist ein Überrest, denn es blieb zufällig erhalten. – Das Heft war nie für die Nachwelt gedacht. Trotzdem erzählt es von früher.
+  - ✗ Es ist eine Tradition, denn es ist heute noch da. – Das Heft ist nur zufällig noch da. Eine Tradition macht man mit Absicht für später.
+  - ✗ Es ist keine Quelle, denn niemand wollte es aufheben. – Auch Überreste sind wichtige Quellen. Sie sind wertvoll, weil sie die Menschen später nicht beeindrucken wollen.
+  - ✗ Es ist eine Tradition, denn Oma hat es geschrieben. – Auch Überreste stammen von Menschen. Es kommt darauf an, ob jemand etwas mit Absicht für später gemacht hat.
+- Lösung: Es ist ein Überrest, denn es blieb zufällig erhalten.
+- Erklärung: Frage dich immer: Wurde es mit Absicht für spätere Zeiten gemacht? Beim Heft war das nicht so.
 - Link: [../?via=tutor#ueberrest-heft](../?via=tutor#ueberrest-heft)

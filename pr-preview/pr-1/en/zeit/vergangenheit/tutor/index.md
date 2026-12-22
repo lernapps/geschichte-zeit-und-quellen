@@ -39,21 +39,23 @@ If the address of this page names `bedarf=`, each section it names holds, severa
 
 ## Context: the page “Past, present and future”
 
-Tell past, present and future apart and make a timeline of a life.
+Tell past, present and future apart and read a timeline of a life.
 
-### Mia's life timeline
+### Mia's timeline
 
 **Key question: How can I put things in order of when they happened?**
 
-Mia is an invented pupil. She was born in 2015. In 2021 she started school. The line shows her years from 2015 until today. Each box is one year.
+Mia is an invented pupil. She was born in 2015 and started school in 2021.
+
+When did things happen in Mia's life? A **timeline** shows that. It puts times in order: earlier on the left, later on the right. Mia's timeline goes from 2015 until today, and each box is one year.
 
 Interactive: Timeline of Mia's life with twelve boxes, one box for each year from 2015 to 2026. Marked: 2015 Mia is born, 2021 Mia starts school.
 
 ### Three times and the timeline
 
-Everything that has already happened belongs to the **past**. That can be a second ago or a thousand years ago. What is happening right now is the **present**. What is still to come is the **future**.
+You can say when something happens with three words. Everything that has already happened belongs to the **past**. That can be one second ago or a thousand years ago. What is happening right now is the **present**. What is still to come is the **future**.
 
-Mia's first school day is in the past today. That she will be grown up in ten years lies in the future.
+An example: Mia's first school day is in the past today, because it has already happened. That Mia will be an adult in ten years, however, lies in the future.
 
 - **Past**: Everything that has already happened.
 
@@ -63,7 +65,9 @@ Mia's first school day is in the past today. That she will be grown up in ten ye
 
 - Exercise `vergangenheit-zeiten` (below)
 
-The subject **history** is about the past. It asks: What happened back then? Why? And what has it to do with us today? On a **timeline** the earlier things stand on the left and the later things on the right. Today is at the far right.
+The subject **history** deals with the past. It asks: What happened back then? Why did it happen? And what has it got to do with us today?
+
+The timeline helps you to keep track. Today is at its far right, and everything to the left of today is the past.
 
 - **History**: The subject that finds out and tells what happened in the past. People also use the word for the past itself.
 
@@ -77,7 +81,7 @@ The subject **history** is about the past. It asks: What happened back then? Why
 
 ### Exercise vergangenheit-zeiten
 
-- Task: Today Mia reads her great-grandmother's diary. The great-grandmother wrote the entry in 1950. Where does the day lie on which she wrote, from Mia's point of view?
+- Task: Today Mia reads her great-grandmother's diary. The great-grandmother wrote the entry in 1950. For Mia, where does the day lie on which her great-grandmother wrote?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ In the past, because it has already happened. – What counts is when something happened, not when we read it.
@@ -90,10 +94,10 @@ The subject **history** is about the past. It asks: What happened back then? Why
 
 ### Exercise vergangenheit-abstand
 
-- Task: On Mia's line there is one box for each year. She was born in 2015 and started school in 2021. How many years lie between?
+- Task: On Mia's timeline there is one box for each year. She was born in 2015 and started school in 2021. How many years lie between these two years?
 - Answer format: type a number (years)
 - Solution: 6 years
-- Explanation: The gap is the later year minus the earlier year: 2021 − 2015 = 6. On the line that is six steps to the right.
+- Explanation: The gap is the later year minus the earlier year: 2021 − 2015 = 6. On the timeline that is six steps to the right.
 - Typical mistakes and what the app says:
   - 7: You counted both boxes, 2015 and 2021. You count the steps from one box to the next.
 - Link: [../?via=tutor#vergangenheit-abstand](../?via=tutor#vergangenheit-abstand)
@@ -103,10 +107,10 @@ The subject **history** is about the past. It asks: What happened back then? Why
 - Task: What belongs to the subject history?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ What people did and left behind in the past and how it still has an effect today. – History asks about back then and about the link to today.
+  - ✓ What people did and left behind in the past and how it still has an effect today. – History asks what happened back then and what it has to do with today.
   - ✗ Only the deeds of kings and emperors and the big wars. – The lives of ordinary people belong to it too, for example Mia's family.
-  - ✗ Only events that are in books with years. – We know a lot from things and stories, not only from books.
-  - ✗ Only things that are more than a hundred years back. – The past begins yesterday. The last few years are history too.
+  - ✗ Only events that are in books with years. – We know many things not from books but from old objects and stories.
+  - ✗ Only things that are more than a hundred years back. – Even yesterday is already the past. So the last few years are part of history too.
 - Solution: What people did and left behind in the past and how it still has an effect today.
-- Explanation: History deals with everything people did and experienced in the past, and with its consequences.
+- Explanation: History deals with everything people did and experienced in the past, and with what followed from it up to today.
 - Link: [../?via=tutor#vergangenheit-geschichte](../?via=tutor#vergangenheit-geschichte)

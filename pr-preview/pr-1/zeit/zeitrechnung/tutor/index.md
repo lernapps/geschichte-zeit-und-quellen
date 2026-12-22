@@ -43,7 +43,9 @@ Jahre vor und nach Christi Geburt lesen und ausrechnen, wie lange etwas her ist.
 
 ### Drei Generationen
 
-Mias Oma wurde 1953 geboren, Mias Mutter 1981 und Mia 2015. Alle drei sind erfunden. Der Strahl zeigt ihre drei Generationen. Hier ist ein Kästchen ein **Jahrzehnt**, also zehn Jahre.
+Mias Oma, Mias Mutter und Mia sind drei Generationen einer Familie. Alle drei sind erfunden.
+
+Wann wurden die drei geboren? Das zeigt der Zeitstrahl, also die Linie, auf der links das Frühere und rechts das Spätere steht. Weil er viele Jahrzehnte zeigt, ist ein Kästchen hier ein **Jahrzehnt**, also zehn Jahre.
 
 Interaktiv: Zeitstrahl von Mias Familie mit acht Kästchen, eines für jedes Jahrzehnt von 1950 bis 2020. Eingetragen sind: 1953 Oma wird geboren, 1981 Mutter wird geboren, 2015 Mia wird geboren.
 
@@ -51,22 +53,24 @@ Interaktiv: Zeitstrahl von Mias Familie mit acht Kästchen, eines für jedes Jah
 
 ### Vor und nach Christi Geburt
 
-Viele Länder zählen die Jahre ab **Christi Geburt**. Die Zählung beginnt mit dem Jahr 1 n. Chr. Alles danach heißt **n. Chr.** (nach Christus). Alles davor heißt **v. Chr.** (vor Christus). Bei **v. Chr.** wird rückwärts gezählt: Je größer die Zahl, desto früher. 300 v. Chr. ist früher als 200 v. Chr.
+Viele Länder zählen die Jahre ab **Christi Geburt**, also ab der Geburt von Jesus Christus. Die Jahre seit seiner Geburt heißen **n. Chr.** (nach Christus). Die Zählung beginnt mit dem Jahr 1 n. Chr. Die Jahre davor heißen **v. Chr.** (vor Christus).
 
-Die Reihenfolge ist: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n. Chr. **Ein Jahr 0 gibt es nicht.** Auf 1 v. Chr. folgt gleich 1 n. Chr.
+Die Jahre **v. Chr.** zählt man von Christi Geburt aus rückwärts. Deshalb gilt: Je größer die Zahl, desto früher war es. 300 v. Chr. ist also früher als 200 v. Chr.
 
-- **v. Chr. (vor Christus)**: Ein Jahr vor Christi Geburt. Hier zählt man rückwärts, die größere Zahl ist früher.
+Rund um Christi Geburt folgen die Jahre so aufeinander: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n. Chr. **Ein Jahr 0 gibt es nicht.** Auf 1 v. Chr. folgt gleich 1 n. Chr.
 
-- **n. Chr. (nach Christus)**: Ein Jahr nach Christi Geburt. Hier zählt man vorwärts, die größere Zahl ist später.
+- **v. Chr. (vor Christus)**: Ein Jahr vor Christi Geburt. Man zählt rückwärts, deshalb ist die größere Zahl früher.
+
+- **n. Chr. (nach Christus)**: Ein Jahr nach Christi Geburt. Man zählt vorwärts, deshalb ist die größere Zahl später.
 
 - **Jahrzehnt**: Zehn Jahre.
 
 - Aufgabe `zeitrechnung-frueher` (unten)
 
-**So rechnest du:**
+**So rechnest du aus, wie viele Jahre zwischen zwei Jahren liegen.** Es kommt darauf an, auf welcher Seite von Christi Geburt die beiden Jahre liegen:
 
-- Beide Jahre **v. Chr.** oder beide **n. Chr.**: größere Zahl minus kleinere Zahl. Von 753 v. Chr. bis 509 v. Chr. sind es 753 − 509 = 244 Jahre.
-- Ein Jahr **v. Chr.** und eines **n. Chr.**: Zahlen addieren und **1 abziehen**, weil es kein Jahr 0 gibt. Von 753 v. Chr. bis 476 sind es 753 + 476 − 1 = 1228 Jahre.
+- Beide Jahre **v. Chr.** oder beide **n. Chr.**: Rechne größere Zahl minus kleinere Zahl. Von 753 v. Chr. bis 509 v. Chr. sind es 753 − 509 = 244 Jahre.
+- Ein Jahr **v. Chr.** und eines **n. Chr.**: Zähle beide Zahlen zusammen und **ziehe 1 ab**, weil es kein Jahr 0 gibt. Von 753 v. Chr. bis 476 n. Chr. sind es 753 + 476 − 1 = 1228 Jahre.
 
 ### Üben
 
@@ -81,7 +85,7 @@ Die Reihenfolge ist: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n.
 - Aufgabe: Mias Oma wurde 1953 geboren, Mia 2015. Wie viele Jahre liegen dazwischen?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 62 Jahre
-- Erklärung: Beide Jahre liegen nach Christi Geburt. Dann rechnest du einfach: 2015 − 1953 = 62.
+- Erklärung: Beide Jahre liegen nach der Geburt von Jesus Christus. Deshalb rechnest du einfach: 2015 − 1953 = 62.
 - Typische Fehler und was die App sagt:
   - 72: Du hast 2015 − 1943 gerechnet? Rechne 2015 − 1953: größere Zahl minus kleinere Zahl.
 - Link: [../?via=tutor#zeitrechnung-oma](../?via=tutor#zeitrechnung-oma)
@@ -91,10 +95,10 @@ Die Reihenfolge ist: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n.
 - Aufgabe: Welche Reihe steht in der richtigen Reihenfolge, das Früheste zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ 200 v. Chr., 100 v. Chr., 1 n. Chr., 100 n. Chr. – Bei v. Chr. ist die größere Zahl früher. Danach kommen die Jahre n. Chr. von klein nach groß.
-  - ✗ 100 v. Chr., 200 v. Chr., 1 n. Chr., 100 n. Chr. – Hier steht 100 v. Chr. vor 200 v. Chr. Vor Christus zählt man aber rückwärts: 200 v. Chr. ist früher.
+  - ✓ 200 v. Chr., 100 v. Chr., 1 n. Chr., 100 n. Chr. – Bei v. Chr. ist die größere Zahl früher. Nach diesen Jahren kommen die Jahre n. Chr., von der kleinen zur großen Zahl.
+  - ✗ 100 v. Chr., 200 v. Chr., 1 n. Chr., 100 n. Chr. – Hier steht 100 v. Chr. vor 200 v. Chr. Vor Christus zählt man aber rückwärts, deshalb ist 200 v. Chr. früher.
   - ✗ 1 n. Chr., 100 n. Chr., 200 v. Chr., 100 v. Chr. – Die Jahre v. Chr. liegen alle vor den Jahren n. Chr.
-  - ✗ 100 n. Chr., 1 n. Chr., 100 v. Chr., 200 v. Chr. – Diese Reihe steht von spät nach früh, das Früheste soll zuerst stehen.
+  - ✗ 100 n. Chr., 1 n. Chr., 100 v. Chr., 200 v. Chr. – Diese Reihe beginnt mit dem Spätesten. Gefragt ist aber das Früheste zuerst.
 - Lösung: 200 v. Chr., 100 v. Chr., 1 n. Chr., 100 n. Chr.
 - Erklärung: Erst kommen die Jahre v. Chr. mit der größten Zahl zuerst, dann 1 n. Chr. und die späteren Jahre.
 - Link: [../?via=tutor#zeitrechnung-frueher](../?via=tutor#zeitrechnung-frueher)
@@ -104,15 +108,15 @@ Die Reihenfolge ist: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n.
 - Aufgabe: Wie viele Jahre liegen zwischen 44 v. Chr. und dem Jahr 14 n. Chr.?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 57 Jahre
-- Erklärung: Die Jahre liegen auf verschiedenen Seiten: 44 + 14 − 1 = 57. Ein Jahr 0 gibt es nicht, deshalb ziehst du 1 ab.
+- Erklärung: Die Jahre liegen auf verschiedenen Seiten von Christi Geburt: 44 + 14 − 1 = 57. Du ziehst 1 ab, weil es kein Jahr 0 gibt.
 - Typische Fehler und was die App sagt:
   - 58: Du hast 44 + 14 gerechnet. Es gibt aber kein Jahr 0: Das Jahr 0 hast du mitgezählt, ziehe 1 ab.
-  - 30: Du hast 44 − 14 gerechnet. Die Jahre liegen aber auf verschiedenen Seiten von Christi Geburt: Dann addierst du.
+  - 30: Du hast 44 − 14 gerechnet. Die Jahre liegen aber auf verschiedenen Seiten von Christi Geburt. Dann zählst du sie zusammen und ziehst 1 ab.
 - Link: [../?via=tutor#zeitrechnung-abstand](../?via=tutor#zeitrechnung-abstand)
 
 ### Aufgabe zeitrechnung-vor-christus
 
-- Aufgabe: Nach römischer Überlieferung wurde Rom 753 v. Chr. gegründet und die Republik begann 509 v. Chr. Wie viele Jahre liegen dazwischen?
+- Aufgabe: Die Römer erzählten später: Die Stadt Rom wurde 753 v. Chr. gegründet, und 509 v. Chr. begann die römische Republik. Wie viele Jahre liegen dazwischen?
 - Antwortformat: eine Zahl eintippen (Jahre)
 - Lösung: 244 Jahre
 - Erklärung: Beide Jahre sind v. Chr.: 753 − 509 = 244.
@@ -123,7 +127,7 @@ Die Reihenfolge ist: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n.
 - Aufgabe: Wie viele Jahre liegen zwischen dem Jahr 1 v. Chr. und dem Jahr 1 n. Chr.?
 - Antwortformat: eine Zahl eintippen (Jahr)
 - Lösung: 1 Jahr
-- Erklärung: 1 + 1 − 1 = 1. Auf 1 v. Chr. folgt direkt 1 n. Chr. Wer die 1 vergisst, kommt bei 753 v. Chr. bis 476 auf 1229 statt 1228 Jahre.
+- Erklärung: 1 + 1 − 1 = 1. Auf 1 v. Chr. folgt direkt 1 n. Chr. Wenn du vergisst, 1 abzuziehen, kommst du von 753 v. Chr. bis 476 n. Chr. auf 1229 statt auf 1228 Jahre.
 - Typische Fehler und was die App sagt:
   - 2: Du hast 1 + 1 gerechnet. Über Christi Geburt ziehst du danach 1 ab, weil es kein Jahr 0 gibt.
   - 0: Dann gäbe es ein Jahr 0 dazwischen. Auf 1 v. Chr. folgt aber direkt 1 n. Chr.

@@ -43,15 +43,21 @@ Ein Jahr dem richtigen Jahrhundert und Jahrtausend zuordnen.
 
 ### Welches Jahrhundert?
 
-Ein **Jahrhundert** hat 100 Jahre. Ein **Jahrtausend** hat 1000 Jahre. Das **1. Jahrhundert** besteht aus den Jahren 1 bis 100, das **2. Jahrhundert** aus den Jahren 101 bis 200. Du siehst: Die Zahl des Jahrhunderts ist meist um 1 größer als die ersten Ziffern des Jahres (Ausnahme: Jahre auf 00, siehe unten).
+Für lange Zeiten gibt es eigene Wörter: Ein **Jahrhundert** hat 100 Jahre, ein **Jahrtausend** hat 1000 Jahre.
+
+Die Jahrhunderte werden gezählt. Das **1. Jahrhundert** sind die Jahre 1 bis 100, das **2. Jahrhundert** die Jahre 101 bis 200. Deshalb ist die Zahl des Jahrhunderts meist um 1 größer als die Jahreszahl ohne die letzten zwei Ziffern: 150 liegt im 2. Jahrhundert. Nur bei Jahren mit 00 am Ende ist das anders (siehe unten).
 
 - Aufgabe `jahrhunderte-1517` (unten)
 
 ### Die Regel
 
-**So findest du das Jahrhundert:** Nimm die Zahl ohne die letzten zwei Ziffern und zähle 1 dazu. 1517 → 15 + 1 = **16. Jahrhundert**. Ein Jahr, das auf **00** endet, gehört noch zum alten Jahrhundert: 1600 ist das letzte Jahr des 16. Jahrhunderts.
+**So findest du das Jahrhundert:** Nimm die Jahreszahl ohne die letzten zwei Ziffern und zähle 1 dazu. Beim Jahr 1517 rechnest du 15 + 1 = 16. Es liegt also im **16. Jahrhundert**.
 
-**Vor Christus** zählt man die Jahrhunderte auch von Christi Geburt aus. Das 1. Jahrhundert v. Chr. sind die Jahre 100 bis 1 v. Chr. 753 v. Chr. liegt im **8. Jahrhundert v. Chr.** (800 bis 701 v. Chr.).
+**Jahre mit 00 am Ende** sind eine Ausnahme, weil sie ein Jahrhundert abschließen. Hier zählst du nichts dazu: 1600 ist das letzte Jahr des 16. Jahrhunderts.
+
+**Vor Christus (v. Chr.)**, also vor Christi Geburt, zählt man auch die Jahrhunderte rückwärts. Das 1. Jahrhundert v. Chr. sind die Jahre 100 bis 1 v. Chr. Das Jahr 753 v. Chr. liegt im **8. Jahrhundert v. Chr.**, das von 800 bis 701 v. Chr. dauerte.
+
+Welche Jahre gehören zu welchem Jahrhundert? Die Tabelle zeigt Beispiele.
 
 Jahrhunderte und ihre Jahre:
 - Jahrhundert | Jahre
@@ -80,17 +86,17 @@ Jahrhunderte und ihre Jahre:
 - Lösung: 16 . Jahrhundert
 - Erklärung: 15 + 1 = 16. Die Jahre 1501 bis 1600 gehören zum 16. Jahrhundert.
 - Typische Fehler und was die App sagt:
-  - 15: Du hast die ersten zwei Ziffern genommen. Das 15. Jahrhundert endet schon 1500. Zähle 1 dazu.
+  - 15: Du hast nur die ersten zwei Ziffern genommen. Das 15. Jahrhundert endet aber schon im Jahr 1500. Zähle deshalb 1 dazu.
 - Link: [../?via=tutor#jahrhunderte-1517](../?via=tutor#jahrhunderte-1517)
 
 ### Aufgabe jahrhunderte-476
 
-- Aufgabe: Im Jahr 476 endete das Weströmische Reich. In welchem Jahrhundert liegt das Jahr 476?
+- Aufgabe: Im Jahr 476 endete das Weströmische Reich, also der westliche Teil des Römischen Reichs. In welchem Jahrhundert liegt das Jahr 476?
 - Antwortformat: eine Zahl eintippen (. Jahrhundert)
 - Lösung: 5 . Jahrhundert
 - Erklärung: 4 + 1 = 5. Die Jahre 401 bis 500 gehören zum 5. Jahrhundert.
 - Typische Fehler und was die App sagt:
-  - 4: Du hast die ersten Ziffern genommen und die 1 vergessen. Zähle 1 dazu.
+  - 4: Du hast nur die erste Ziffer genommen. Zähle noch 1 dazu.
 - Link: [../?via=tutor#jahrhunderte-476](../?via=tutor#jahrhunderte-476)
 
 ### Aufgabe jahrhunderte-zuordnen
@@ -98,17 +104,17 @@ Jahrhunderte und ihre Jahre:
 - Aufgabe: Ordne jedem Jahr sein Jahrhundert zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
 - Lösung: Das Jahr 800 – 8. Jahrhundert; Das Jahr 1789 – 18. Jahrhundert; Das Jahr 1914 – 20. Jahrhundert; Das Jahr 1000 – 10. Jahrhundert
-- Erklärung: 800 und 1000 enden auf 00: Sie sind noch das letzte Jahr des 8. und des 10. Jahrhunderts. 1789 → 17 + 1 = 18. 1914 → 19 + 1 = 20.
+- Erklärung: 800 und 1000 enden auf 00. Deshalb sind sie das letzte Jahr des 8. und des 10. Jahrhunderts. Bei 1789 rechnest du 17 + 1 = 18, bei 1914 rechnest du 19 + 1 = 20.
 - Link: [../?via=tutor#jahrhunderte-zuordnen](../?via=tutor#jahrhunderte-zuordnen)
 
 ### Aufgabe jahrhunderte-jahrtausend
 
-- Aufgabe: Zu welchem Jahrtausend gehört das Jahr 1789?
+- Aufgabe: Ein Jahrtausend sind 1000 Jahre. Zu welchem Jahrtausend gehört das Jahr 1789?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Zum 1. Jahrtausend – Das 1. Jahrtausend sind die Jahre 1 bis 1000.
-  - ✓ Zum 2. Jahrtausend – Das 2. Jahrtausend sind die Jahre 1001 bis 2000. 1789 liegt dazwischen.
+  - ✓ Zum 2. Jahrtausend – Das 2. Jahrtausend sind die Jahre 1001 bis 2000. 1789 liegt in diesem Zeitraum.
   - ✗ Zum 3. Jahrtausend – Das 3. Jahrtausend beginnt erst mit dem Jahr 2001.
 - Lösung: Zum 2. Jahrtausend
-- Erklärung: Bei Jahrtausenden gilt dieselbe Regel wie bei Jahrhunderten: erste Ziffern plus 1. 1 + 1 = 2.
+- Erklärung: Für Jahrtausende gilt eine ähnliche Regel wie für Jahrhunderte. Nimm die Jahreszahl ohne die letzten drei Ziffern und zähle 1 dazu: 1 + 1 = 2.
 - Link: [../?via=tutor#jahrhunderte-jahrtausend](../?via=tutor#jahrhunderte-jahrtausend)

@@ -45,7 +45,9 @@ Find and read traces of the past in your own surroundings.
 
 **Key question: How do we know about the past?**
 
-The past is over. But it has left **traces** that are still there today. The line shows three examples from Germany that you can visit.
+The past is over, and nobody can go back there. But you can still learn about it, because it has left **traces** that are still there today.
+
+Which times do the traces come from that you can visit today? The timeline shows three examples from Germany.
 
 Interactive: Timeline with three traces of the past: about AD 170 the Porta Nigra in Trier, from 1248 Cologne Cathedral, 1791 the Brandenburg Gate.
 
@@ -53,7 +55,9 @@ Interactive: Timeline with three traces of the past: about AD 170 the Porta Nigr
 
 ### Reading traces
 
-A **trace of the past** is something left over from an earlier time, for example an old building, a street name or a monument. Traces give hints, but they do not tell everything. You have to ask: Who built or named it? When? Why?
+A **trace of the past** is something left over from an earlier time, for example an old building, a street name or a monument. 
+
+A trace gives you hints, but it does not tell you everything. So you have to ask: Who built or named it? When? And why?
 
 - **Trace of the past**: Something from an earlier time that still exists today and tells about the past.
 
@@ -68,20 +72,20 @@ A **trace of the past** is something left over from an earlier time, for example
 - Task: You walk through your town. Which of these is a trace of the past? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A monument in the market square – It was built to remember something, and it is still there.
-  - ✓ A street name like "Tanners Street" – The name reminds us of tanners who worked there long ago.
-  - ✓ An old town gate – It tells us that the town used to be protected by a wall.
-  - ✗ A copy of a knight's castle in a theme park – The copy was built new. It shows how people imagine the past, but it is not itself something left over.
+  - ✓ A monument in the market square – People built it because they wanted to remember something. It is still there today.
+  - ✓ A street name like "Tanners Street" – The name reminds us of the tanners who worked there long ago. Tanners turned animal skins into leather.
+  - ✓ An old town gate – People came into the town through this gate. It shows that a wall used to protect the town.
+  - ✗ A copy of a knight's castle in a theme park – The copy is new. It shows how people today imagine a castle of the past. But it is not left over from an earlier time.
 - Solution: A monument in the market square; A street name like "Tanners Street"; An old town gate
 - Explanation: A trace is something left over from an earlier time that is still there today.
 - Link: [../?via=tutor#spuren-finden](../?via=tutor#spuren-finden)
 
 ### Exercise spuren-deuten
 
-- Task: What does the trace tell? Match.
+- Task: What does each trace tell you about the past? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: The street name "Tanners Street" – Tanners who made leather used to work there.; An old town gate – The town used to be protected by a wall.; A monument in the market square – People wanted to remember a person or an event.
-- Explanation: Traces give hints about the past. The name, the gate and the monument each tell something different.
+- Solution: The street name "Tanners Street" – Tanners who made leather used to work there.; An old town gate – A wall used to protect the town.; A monument in the market square – People wanted to remember a person or an event.
+- Explanation: Each trace gives a different hint: the name tells about a job, the gate about protecting the town, the monument about remembering.
 - Link: [../?via=tutor#spuren-deuten](../?via=tutor#spuren-deuten)
 
 ### Exercise spuren-immer-alt
@@ -89,10 +93,10 @@ A **trace of the past** is something left over from an earlier time, for example
 - Task: A house was built in 1950 and is still standing. Is it a trace of the past?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Yes, it is left over from an earlier time, even if it is not centuries old. – What counts is that it comes from an earlier time, not how old it is.
+  - ✓ Yes, because it is left over from an earlier time. – What counts is that something comes from an earlier time. It does not have to be centuries old.
   - ✗ No, traces are only things from the time before the birth of Christ. – There are traces from every time, also from after the birth of Christ.
-  - ✗ No, it is still standing and so it belongs to the present. – The fact that it stands today makes it a trace: it tells about the time it was built.
+  - ✗ No, it is still standing and so it belongs to the present. – It is still standing today, but it comes from the past. That is why it is a trace: it tells about the time when people built it.
   - ✗ No, a house is only a trace if it is a museum. – Any house from an earlier time can be a trace, not only museums.
-- Solution: Yes, it is left over from an earlier time, even if it is not centuries old.
+- Solution: Yes, because it is left over from an earlier time.
 - Explanation: A trace is something left over from an earlier time, even from your grandparents' time.
 - Link: [../?via=tutor#spuren-immer-alt](../?via=tutor#spuren-immer-alt)

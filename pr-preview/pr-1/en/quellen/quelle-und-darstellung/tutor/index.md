@@ -43,7 +43,7 @@ Tell a source from an account written later and use the source lens.
 
 ### Two texts about the same man
 
-Here are two texts about Gaius Julius Caesar, a Roman general. Text A has its origin underneath, Text B in brackets before.
+Do all texts about the past tell us the same kind of thing? Compare two texts about Gaius Julius Caesar, a Roman general, that is, a leader of soldiers. Look at who wrote each text and when. For Text A this is written underneath, for Text B in brackets before it.
 
 > All Gaul is divided into three parts.
 >
@@ -55,9 +55,11 @@ Here are two texts about Gaius Julius Caesar, a Roman general. Text A has its or
 
 ### Source, account and the source lens
 
-A **source** comes from the time we want to learn about. An **account** was written later and tells about the time, for example a textbook, a film or a text in a museum. Accounts are based on sources.
+A **source** comes from the time we want to learn about. An **account** was made later and tells about that time, for example a textbook, a film or a text in a museum. The people who make an account were usually not there. That is why an account is based on sources.
 
-For every source you ask the questions of the **source lens**. You write the answers on a card. Here is the card for Caesar's sentence:
+A source can be one-sided too, because a person with their own aims made it. So you ask the questions of the **source lens** about every source and write the answers on a card.
+
+What do we know about Caesar's sentence? The card answers the questions.
 
 Source card for Caesar's sentence:
 - Question | Answer
@@ -65,8 +67,8 @@ Source card for Caesar's sentence:
 - Who? | Gaius Julius Caesar, Roman general and politician
 - When? | about 50 BC
 - For whom? | For readers in Rome
-- Why? | Caesar probably wanted to make his deeds known and to look good in Rome.
-- Unintentional or intentional? | Intentional: written on purpose (more on the next page)
+- Why? | Caesar probably wanted people in Rome to hear about his deeds and to think well of him.
+- Unintentional or intentional source? | Intentional source: written on purpose for others and for later (more on the next page)
 
 - **Account (secondary source)**: Something written or made later about a time, for example a textbook or a film.
 
@@ -80,39 +82,39 @@ Source card for Caesar's sentence:
 
 ### Exercise quelle-welcher
 
-- Task: You want to know how Caesar thought about his war about 50 BC. Which text do you take and why?
+- Task: You want to know how Caesar himself thought about his war about 50 BC. Which text do you take and why?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Text A, because it was made in Caesar's time and comes from him. – A source comes from the time itself. That is how you get to Caesar's own point of view.
-  - ✗ Text B, because it is more exact, as it names more years and names. – Text B was written about 2000 years later and does not give Caesar's point of view.
-  - ✗ Both the same, because both speak about Caesar and Gaul. – What counts is when and by whom a text was made, not only its topic.
-  - ✗ Neither, because old texts show only guesses. – Old texts are exactly the sources of history. You check them with the source lens.
+  - ✓ Text A, because it was made in Caesar's time and comes from him. – Caesar wrote the sentence himself, at that time. That is why it shows you how Caesar saw things.
+  - ✗ Text B, because it is more exact, as it names more years and names. – Text B was written about 2000 years later. So it does not show how Caesar himself saw things.
+  - ✗ Both the same, because both speak about Caesar and Gaul. – The topic alone is not enough. It also matters who wrote the text and when.
+  - ✗ Neither, because old texts show only guesses. – Old texts are important sources. But you have to check them, for example: Who wrote them and why?
 - Solution: Text A, because it was made in Caesar's time and comes from him.
-- Explanation: Text A is a source, because it comes from the time. Text B is an account, because it was written about it later.
+- Explanation: Text A is a source, because it comes from Caesar's time. Text B is an account: somebody wrote it about that time much later.
 - Link: [../?via=tutor#quelle-welcher](../?via=tutor#quelle-welcher)
 
 ### Exercise quelle-sortieren
 
-- Task: You are studying life in a town in 1930. Which of these is a source? Choose all.
+- Task: You are studying how people lived in a town in 1930. Which of these is a source for that time? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A photo of the market from 1930 – It comes from the time itself.
-  - ✓ A letter that a trader wrote in 1930 – It also comes from the time.
-  - ✗ A history book from 2020 about the town – It was written later. That is an account.
-  - ✗ A film from 2015 about life back then – It was made later. That is an account.
+  - ✓ A photo of the market from 1930 – The photo comes from the time itself.
+  - ✓ A letter that a trader wrote in 1930 – The letter also comes from the time.
+  - ✗ A history book from 2020 about the town – The book was written much later. So it is an account.
+  - ✗ A film from 2015 about life back then – The film was made much later. So it is an account.
 - Solution: A photo of the market from 1930; A letter that a trader wrote in 1930
-- Explanation: The question is always: When was it made? From the time itself: source. Later about it: account.
+- Explanation: Always ask: When was it made? If it comes from the time itself, it is a source. If it tells about that time later, it is an account.
 - Link: [../?via=tutor#quelle-sortieren](../?via=tutor#quelle-sortieren)
 
 ### Exercise quelle-darstellung-wahr
 
-- Task: An invented town clerk reports in 1600 that the town council never made a mistake. How do you deal with this source?
+- Task: An invented town clerk works for the council that runs the town. In 1600 he writes that the council never made a mistake. How do you deal with this source?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ I ask for whom and why he wrote, and look for more sources. – The source lens helps: Who? For whom? Why? Then you compare with other sources.
-  - ✗ I believe it, because he lived then and saw it. – Even somebody who was there sees from their point of view and wants something.
+  - ✓ I ask for whom and why he wrote, and look for more sources. – Perhaps he wanted to please the council. So you ask: Who? For whom? Why? Then you compare with other sources.
+  - ✗ I believe it, because he lived then and saw it. – Even somebody who was there sees things from their own point of view. Often they want to achieve something with their text.
   - ✗ I do not believe it, because the source is very old. – Age alone says nothing about whether something is true.
-  - ✗ I take it as an account, because it is a report. – He wrote in 1600 about his own time. That makes the text a source for that time.
+  - ✗ I take it as an account, because it is a report. – He wrote in 1600 about his own time. That is why his text is a source for that time.
 - Solution: I ask for whom and why he wrote, and look for more sources.
-- Explanation: Every source has an author with a point of view. That is why you ask Who, For whom and Why and compare.
+- Explanation: Behind every source there are people with their own point of view. That is why you ask: Who? For whom? Why? And you compare.
 - Link: [../?via=tutor#quelle-darstellung-wahr](../?via=tutor#quelle-darstellung-wahr)

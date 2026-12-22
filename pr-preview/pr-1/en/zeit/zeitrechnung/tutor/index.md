@@ -43,7 +43,9 @@ Read years before and after the birth of Christ and work out how long ago someth
 
 ### Three generations
 
-Mia's gran was born in 1953, Mia's mum in 1981 and Mia in 2015. All three are invented. The line shows their three generations. Here one box is one **decade**, that is ten years.
+Mia's gran, Mia's mum and Mia are three generations of a family. All three are invented.
+
+When were the three born? The timeline shows that: the line with earlier times on the left and later times on the right. It covers many decades, so here one box is one **decade**, that is ten years.
 
 Interactive: Timeline of Mia's family with eight boxes, one for each decade from 1950 to 2020. Marked: 1953 Gran is born, 1981 Mum is born, 2015 Mia is born.
 
@@ -51,22 +53,24 @@ Interactive: Timeline of Mia's family with eight boxes, one for each decade from
 
 ### Before and after the birth of Christ
 
-Many countries count the years from the **birth of Christ**. The counting starts with the year AD 1. Everything after it is **AD** (anno Domini, "in the year of the Lord"). Everything before it is **BC** (before Christ). BC years are counted backwards: the bigger the number, the earlier. 300 BC is earlier than 200 BC.
+Many countries count the years from the **birth of Christ**, that is, the birth of Jesus Christ. The years since his birth are called **AD** (anno Domini, "in the year of the Lord"). The counting starts with the year AD 1. The years before that are called **BC** (before Christ).
 
-The order is: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC is followed straight away by AD 1.
+**BC** years are counted backwards from the birth of Christ. That is why the bigger number is the earlier year. So 300 BC is earlier than 200 BC.
 
-- **BC (before Christ)**: A year before the birth of Christ. Here you count backwards: the bigger number is earlier.
+Around the birth of Christ the years follow each other like this: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC is followed straight away by AD 1.
 
-- **AD (anno Domini)**: A year after the birth of Christ. Here you count forwards: the bigger number is later.
+- **BC (before Christ)**: A year before the birth of Christ. You count backwards, so the bigger number is earlier.
+
+- **AD (anno Domini)**: A year after the birth of Christ. You count forwards, so the bigger number is later.
 
 - **Decade**: Ten years.
 
 - Exercise `zeitrechnung-frueher` (below)
 
-**How to work it out:**
+**How to work out how many years lie between two years.** It depends on which side of the birth of Christ the two years are:
 
-- Both years **BC** or both years **AD**: bigger number minus smaller number. From 753 BC to 509 BC it is 753 − 509 = 244 years.
-- One year **BC** and one **AD**: add the numbers and **take away 1**, because there is no year 0. From 753 BC to AD 476 it is 753 + 476 − 1 = 1228 years.
+- Both years **BC** or both years **AD**: take the smaller number away from the bigger number. From 753 BC to 509 BC it is 753 − 509 = 244 years.
+- One year **BC** and one **AD**: add the two numbers and **take away 1**, because there is no year 0. From 753 BC to AD 476 it is 753 + 476 − 1 = 1228 years.
 
 ### Practise
 
@@ -81,7 +85,7 @@ The order is: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC i
 - Task: Mia's gran was born in 1953 and Mia in 2015. How many years lie between them?
 - Answer format: type a number (years)
 - Solution: 62 years
-- Explanation: Both years are after the birth of Christ. Then you just subtract: 2015 − 1953 = 62.
+- Explanation: Both years are after the birth of Jesus Christ. So you just subtract: 2015 − 1953 = 62.
 - Typical mistakes and what the app says:
   - 72: Did you work out 2015 − 1943? Work out 2015 − 1953: the bigger number minus the smaller one.
 - Link: [../?via=tutor#zeitrechnung-oma](../?via=tutor#zeitrechnung-oma)
@@ -92,9 +96,9 @@ The order is: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC i
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ 200 BC, 100 BC, AD 1, AD 100 – For BC the bigger number is earlier. After that come the AD years from small to big.
-  - ✗ 100 BC, 200 BC, AD 1, AD 100 – Here 100 BC stands before 200 BC. But BC years count backwards: 200 BC is earlier.
+  - ✗ 100 BC, 200 BC, AD 1, AD 100 – Here 100 BC stands before 200 BC. But BC years count backwards, so 200 BC is earlier.
   - ✗ AD 1, AD 100, 200 BC, 100 BC – All the BC years lie before the AD years.
-  - ✗ AD 100, AD 1, 100 BC, 200 BC – This row goes from late to early, but the earliest should come first.
+  - ✗ AD 100, AD 1, 100 BC, 200 BC – This row starts with the latest year. But the question asks for the earliest first.
 - Solution: 200 BC, 100 BC, AD 1, AD 100
 - Explanation: First come the BC years with the biggest number first, then AD 1 and the later years.
 - Link: [../?via=tutor#zeitrechnung-frueher](../?via=tutor#zeitrechnung-frueher)
@@ -104,15 +108,15 @@ The order is: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC i
 - Task: How many years lie between 44 BC and AD 14?
 - Answer format: type a number (years)
 - Solution: 57 years
-- Explanation: The years lie on different sides: 44 + 14 − 1 = 57. There is no year 0, so you take away 1.
+- Explanation: The years lie on different sides of the birth of Christ: 44 + 14 − 1 = 57. You take away 1 because there is no year 0.
 - Typical mistakes and what the app says:
   - 58: You worked out 44 + 14. But there is no year 0: you counted a year 0, so take away 1.
-  - 30: You worked out 44 − 14. But the years lie on different sides of the birth of Christ: then you add.
+  - 30: You worked out 44 − 14. But the years lie on different sides of the birth of Christ: then you add them and take away 1.
 - Link: [../?via=tutor#zeitrechnung-abstand](../?via=tutor#zeitrechnung-abstand)
 
 ### Exercise zeitrechnung-vor-christus
 
-- Task: According to Roman tradition Rome was founded in 753 BC and the Republic began in 509 BC. How many years lie between?
+- Task: The Romans later told this story: the city of Rome was founded in 753 BC, and the Roman Republic began in 509 BC. How many years lie between?
 - Answer format: type a number (years)
 - Solution: 244 years
 - Explanation: Both years are BC: 753 − 509 = 244.
@@ -123,7 +127,7 @@ The order is: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC i
 - Task: How many years lie between the year 1 BC and the year AD 1?
 - Answer format: type a number (year)
 - Solution: 1 year
-- Explanation: 1 + 1 − 1 = 1. 1 BC is followed directly by AD 1. Whoever forgets the 1 gets 1229 instead of 1228 years for 753 BC to AD 476.
+- Explanation: 1 + 1 − 1 = 1. 1 BC is followed directly by AD 1. If you forget to take away 1, you get 1229 instead of 1228 years from 753 BC to AD 476.
 - Typical mistakes and what the app says:
   - 2: You worked out 1 + 1. Across the birth of Christ you then take away 1, because there is no year 0.
   - 0: Then there would be a year 0 between them. But 1 BC is followed directly by AD 1.

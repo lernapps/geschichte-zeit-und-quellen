@@ -43,7 +43,9 @@ Explain how archaeologists dig up, date and interpret finds.
 
 ### The practice dig in the school garden
 
-Imagine a practice dig in a school garden. It is invented. The class digs a hole and finds four things in four layers of soil. The picture shows the side wall of the dig.
+Many things from the past lie in the ground. How can you find out which of them are older? Imagine a practice dig in a school garden. It is invented. The class digs a hole because they are looking for old things. They find four things in four layers of soil.
+
+Where did each thing lie? The picture shows the side wall of the dig.
 
 Picture: Side wall of a dig with four layers of soil. In the top layer lies 1 a plastic bottle, in the second 2 a marble, in the third 3 a coin and in the lowest 4 a pottery shard. Caption: Practice dig in a school garden (invented) Labels: 1 Plastic bottle, 2 Marble, 3 Coin, 4 Pottery shard
 
@@ -51,11 +53,11 @@ Picture: Side wall of a dig with four layers of soil. In the top layer lies 1 a 
 
 ### Digging, dating, interpreting
 
-**Archaeologists** study the past with finds from the ground. They work in three steps:
+**Archaeologists** study the past with **finds**, that is, things they dig up. So that a find can tell them something, they work in three steps:
 
-1. **Digging:** They remove the soil carefully, layer by layer. They photograph, draw and measure where every **find** lies.
-2. **Dating:** They work out the age. Deeper layers are older. For wood or bone you measure how much of a certain kind of carbon is left (**radiocarbon dating**). A coin shows that the find cannot be older than when it was minted. Radiocarbon only works up to about 50 000 years and gives a range.
-3. **Interpreting:** They ask what the find was for, who used it and what it says about life back then.
+1. **Digging:** They remove the soil carefully, layer by layer. They photograph, draw and measure where every find lies. This is because nobody can see that any more after the dig.
+2. **Dating:** They work out the age. The position helps: deeper layers are older if nobody has stirred them up. For wood or bone you measure how much of a certain kind of carbon is left (**radiocarbon dating**). It only reaches back about 50 000 years and does not give an exact year but a time span. A coin helps too: it shows that the find cannot be older than when the coin was minted, that is, made.
+3. **Interpreting:** They explain what the find means. To do this they ask what it was for, who used it and what it says about life back then.
 
 - **Archaeology**: The science that digs up, dates and interprets finds from the ground.
 
@@ -71,7 +73,7 @@ Picture: Side wall of a dig with four layers of soil. In the top layer lies 1 a 
 
 ### Back to the key question
 
-**Key question: How do we know about the past?** Now you know the source lens. What is your answer, and how do you support it?
+**Key question: How do we know about the past?** Now you know different sources and the source lens, the questions you ask of every source. What is your answer, and how do you support it?
 
 - Exercise `urteil-quellen-belege` (below)
 
@@ -79,22 +81,24 @@ Picture: Side wall of a dig with four layers of soil. In the top layer lies 1 a 
 
 ### And today?
 
-Sources of you will survive, too: photos, messages, drawings. Perhaps somebody will study in 100 years how you lived. What would you keep for that? And would somebody later know who made it and why? Write it down, like the card of the source lens.
+You will leave sources behind too, for example photos, messages and drawings. Perhaps somebody will study in 100 years how you lived. What would you keep for that?
+
+Would somebody later know who made it and why? So that they can know, write it down, like on a card of the source lens.
 
 ### Exercise archaeologie-schichten
 
-- Task: Put the finds in the order of their age, the oldest first. The layers are undisturbed.
+- Task: Put the finds from the dig in order of age, the oldest first. Nobody has stirred up the layers of soil.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. The pottery shard, 2. The coin, 3. The marble, 4. The plastic bottle
-- Explanation: New soil settles on top of old soil. So what lies further down is older, if nobody has stirred up the layers.
+- Explanation: New soil settles on top of old soil. So what lies further down is older. But this is only true if nobody has stirred up the layers.
 - Link: [../?via=tutor#archaeologie-schichten](../?via=tutor#archaeologie-schichten)
 
 ### Exercise archaeologie-schritte
 
-- Task: Put the steps of a dig in the right order.
+- Task: In which order do archaeologists work on a dig? Put the steps in order.
 - Answer format: put the items in the right order (the app shows them shuffled)
 - Solution: 1. Choose and mark out a site, 2. Remove the soil layer by layer, 3. Photograph the find and measure where it lies, 4. Examine the find and work out its age, 5. Interpret the find and publish the results
-- Explanation: First the site is chosen, then dug. The position has to be measured before the find is moved, otherwise it is lost. Dating and interpreting come last.
+- Explanation: First you choose the site, then you dig. You measure the position before anybody moves the find, because you cannot know it afterwards. Only then do you work out the age and interpret the find.
 - Link: [../?via=tutor#archaeologie-schritte](../?via=tutor#archaeologie-schritte)
 
 ### Exercise archaeologie-datieren
@@ -103,24 +107,24 @@ Sources of you will survive, too: photos, messages, drawings. Perhaps somebody w
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ You look at which layer of soil it lay in. – Deeper layers are older if they are undisturbed.
-  - ✓ For wood or bone you measure the carbon (radiocarbon dating). – You can calculate the age from the carbon that is left.
-  - ✓ You ask when a coin was minted. – The find cannot be older than the coin.
+  - ✓ For wood or bone you measure the carbon (radiocarbon dating). – There is less and less of this carbon as time goes by. So you can calculate the age from what is left.
+  - ✓ You ask when a coin was minted. – If the coin lies in the layer, the layer can only have formed after the coin was minted.
   - ✗ You ask the find how old it is. – A find cannot answer. You have to measure and compare.
 - Solution: You look at which layer of soil it lay in.; For wood or bone you measure the carbon (radiocarbon dating).; You ask when a coin was minted.
-- Explanation: Layers, radiocarbon dating and years help with dating.
+- Explanation: Layers of soil, radiocarbon dating and coins help with dating.
 - Link: [../?via=tutor#archaeologie-datieren](../?via=tutor#archaeologie-datieren)
 
 ### Exercise urteil-quellen-belege
 
-- Task: How do we know about the past? Choose all the proofs that are right.
+- Task: How do we know about the past? Choose all the reasons that are right.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ From sources: texts, pictures, objects and stories – These are the four types of sources.
-  - ✓ From finds that archaeologists dig up and date – Finds are object sources, often Überreste.
-  - ✓ From accounts that are based on sources – Accounts tell about the time later.
-  - ✗ From what a text says, without asking who wrote it – Then you overlook that every source has a point of view and a reason.
+  - ✓ From sources: texts, pictures, objects and stories – Texts, pictures, objects and stories are the four types of sources.
+  - ✓ From finds that archaeologists dig up and date – Finds are mostly object sources. Often they are unintentional sources, which survived by chance.
+  - ✓ From accounts that are based on sources – Accounts are made later. Because they are based on sources, we can learn from them too.
+  - ✗ From what a text says, without asking who wrote it – Then you miss that the writer had their own point of view and a reason for writing.
 - Solution: From sources: texts, pictures, objects and stories; From finds that archaeologists dig up and date; From accounts that are based on sources
-- Explanation: We know it from sources and from accounts that check sources. The source lens helps with that.
+- Explanation: We know it from sources and from accounts that are based on checked sources. The source lens helps you check them.
 - Link: [../?via=tutor#urteil-quellen-belege](../?via=tutor#urteil-quellen-belege)
 
 ### Exercise urteil-quellen-art
@@ -128,9 +132,9 @@ Sources of you will survive, too: photos, messages, drawings. Perhaps somebody w
 - Task: Somebody finds a letter from 1920 and says: That is how all people thought back then. How do you judge that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Too general: a letter shows one person's point of view, you need more sources. – Every source has an author with their own point of view.
+  - ✓ Too general: a letter shows only one person's point of view. – The writer of the letter had their own point of view. You only find out what others thought from more sources.
   - ✗ Right: a letter from the time is a source and shows how everybody thought. – One person does not speak for everybody.
-  - ✗ Wrong: a letter is not a source, because only one person wrote it. – A letter by one person is a source too, just with one point of view.
-- Solution: Too general: a letter shows one person's point of view, you need more sources.
-- Explanation: Good judgements rest on several sources of different types and ask: Who? For whom? Why?
+  - ✗ Wrong: a letter is not a source, because only one person wrote it. – A letter by just one person is a source too. But it only shows that person's point of view.
+- Solution: Too general: a letter shows only one person's point of view.
+- Explanation: For a good judgement you need several sources, ideally of different types. Ask of each one: Who? For whom? Why?
 - Link: [../?via=tutor#urteil-quellen-art](../?via=tutor#urteil-quellen-art)

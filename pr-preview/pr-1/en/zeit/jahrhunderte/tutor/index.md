@@ -43,15 +43,21 @@ Put a year into the right century and millennium.
 
 ### Which century?
 
-A **century** has 100 years. A **millennium** has 1000 years. The **1st century** is made of the years 1 to 100, the **2nd century** of the years 101 to 200. You can see that the number of the century is usually 1 more than the first digits of the year (exception: years ending in 00, see below).
+There are special words for long times: a **century** has 100 years, a **millennium** has 1000 years.
+
+Centuries are numbered. The **1st century** is the years 1 to 100, the **2nd century** the years 101 to 200. That is why the number of the century is usually 1 more than the year without its last two digits: 150 is in the 2nd century. Only years ending in 00 are different (see below).
 
 - Exercise `jahrhunderte-1517` (below)
 
 ### The rule
 
-**How to find the century:** Take the number without its last two digits and add 1. 1517 → 15 + 1 = **16th century**. A year that ends in **00** still belongs to the old century: 1600 is the last year of the 16th century.
+**How to find the century:** take the year without its last two digits and add 1. For the year 1517 you work out 15 + 1 = 16. So it is in the **16th century**.
 
-**Before Christ** you also count the centuries away from the birth of Christ. The 1st century BC is the years 100 to 1 BC. 753 BC lies in the **8th century BC** (800 to 701 BC).
+**Years ending in 00** are an exception, because they close a century. Here you add nothing: 1600 is the last year of the 16th century.
+
+**Before Christ (BC)**, that is before the birth of Christ, centuries are also counted backwards. The 1st century BC is the years 100 to 1 BC. The year 753 BC is in the **8th century BC**, which lasted from 800 to 701 BC.
+
+Which years belong to which century? The table shows examples.
 
 Centuries and their years:
 - Century | Years
@@ -80,17 +86,17 @@ Centuries and their years:
 - Solution: 16 th century
 - Explanation: 15 + 1 = 16. The years 1501 to 1600 belong to the 16th century.
 - Typical mistakes and what the app says:
-  - 15: You took the first two digits. The 15th century already ended in 1500. Add 1.
+  - 15: You only took the first two digits. But the 15th century already ended in 1500. So add 1.
 - Link: [../?via=tutor#jahrhunderte-1517](../?via=tutor#jahrhunderte-1517)
 
 ### Exercise jahrhunderte-476
 
-- Task: The Western Roman Empire ended in 476. In which century does the year 476 lie?
+- Task: The Western Roman Empire, the western part of the Roman Empire, ended in 476. In which century does the year 476 lie?
 - Answer format: type a number (th century)
 - Solution: 5 th century
 - Explanation: 4 + 1 = 5. The years 401 to 500 belong to the 5th century.
 - Typical mistakes and what the app says:
-  - 4: You took the first digit and forgot the 1. Add 1.
+  - 4: You only took the first digit. Now add 1.
 - Link: [../?via=tutor#jahrhunderte-476](../?via=tutor#jahrhunderte-476)
 
 ### Exercise jahrhunderte-zuordnen
@@ -98,17 +104,17 @@ Centuries and their years:
 - Task: Match each year to its century.
 - Answer format: match each item on the left with one on the right
 - Solution: The year 800 – 8th century; The year 1789 – 18th century; The year 1914 – 20th century; The year 1000 – 10th century
-- Explanation: 800 and 1000 end in 00: they are still the last year of the 8th and the 10th century. 1789 → 17 + 1 = 18. 1914 → 19 + 1 = 20.
+- Explanation: 800 and 1000 end in 00. So they are the last year of the 8th and the 10th century. For 1789 you work out 17 + 1 = 18, for 1914 you work out 19 + 1 = 20.
 - Link: [../?via=tutor#jahrhunderte-zuordnen](../?via=tutor#jahrhunderte-zuordnen)
 
 ### Exercise jahrhunderte-jahrtausend
 
-- Task: Which millennium does the year 1789 belong to?
+- Task: A millennium is 1000 years. Which millennium does the year 1789 belong to?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The 1st millennium – The 1st millennium is the years 1 to 1000.
-  - ✓ The 2nd millennium – The 2nd millennium is the years 1001 to 2000. 1789 lies in between.
+  - ✓ The 2nd millennium – The 2nd millennium is the years 1001 to 2000. 1789 is within this time.
   - ✗ The 3rd millennium – The 3rd millennium only begins with the year 2001.
 - Solution: The 2nd millennium
-- Explanation: For millennia the same rule holds as for centuries: the first digits plus 1. 1 + 1 = 2.
+- Explanation: The rule for millennia is like the rule for centuries. Take the year without its last three digits and add 1: 1 + 1 = 2.
 - Link: [../?via=tutor#jahrhunderte-jahrtausend](../?via=tutor#jahrhunderte-jahrtausend)

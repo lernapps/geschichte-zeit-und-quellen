@@ -43,13 +43,15 @@ Tell written, pictorial, object and spoken sources apart.
 
 ### The treasure chest
 
-Mia's family has a box of old things. Mia and her family are invented. You can learn a lot about the past from these things. Everything we can learn about the past from is called a **source**.
+Mia's family has kept a box of old things. Mia and her family are invented. From these things you can find out how the family lived in the past. Everything that tells us something about the past is called a **source**.
+
+What is in the box? The picture shows five things.
 
 Picture: Five things lie on a table: 1 a photo, 2 a letter, 3 a pocket watch, 4 a cassette with a recording and 5 a newspaper cutting. Caption: Things from Mia's treasure chest (invented family) Labels: 1 Photo: Mia's great-grandparents in front of their house, 2 Letter: Mia's gran writes to a friend, 3 Pocket watch: belonged to Mia's great-grandfather, 4 Cassette: Mia's gran tells about the village fair, 5 Newspaper cutting: report on the village fair
 
 ### Four types of sources
 
-Historians sort sources by their type:
+How can sources tell us something? They do it in different ways, for example with words or with pictures. That is why historians, people who study history, sort sources into four types:
 
 - **Written sources**: letters, diaries, documents, newspapers.
 - **Pictorial sources**: photos, paintings, drawings, films.
@@ -81,7 +83,7 @@ Historians sort sources by their type:
 - Task: Which type of source does each thing from Mia's treasure chest belong to?
 - Answer format: match each item on the left with one on the right
 - Solution: A photo of the great-grandparents – pictorial source; A letter from Mia's gran – written source; The great-grandfather's pocket watch – object source; Gran's story of the village fair – spoken source
-- Explanation: What matters is in which form the source tells us something: as a picture, as text, as an object or as a story.
+- Explanation: Ask yourself: How does the source tell us something? As a picture, as a text, as an object or as a story?
 - Link: [../?via=tutor#quellenarten-sortieren](../?via=tutor#quellenarten-sortieren)
 
 ### Exercise quellenarten-eine
@@ -89,9 +91,9 @@ Historians sort sources by their type:
 - Task: A museum shows a stone hand axe. What type of source is it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✗ A written source – A hand axe contains no text.
-  - ✓ An object source – It is an object from an earlier time.
-  - ✗ A spoken source – Nobody told it. It exists as an object.
+  - ✗ A written source – There is no writing on a hand axe.
+  - ✓ An object source – The hand axe is an object from an earlier time.
+  - ✗ A spoken source – A hand axe is not a story. It is a thing you can touch.
 - Solution: An object source
 - Explanation: Tools, weapons and jewellery are object sources.
 - Link: [../?via=tutor#quellenarten-eine](../?via=tutor#quellenarten-eine)
@@ -101,18 +103,18 @@ Historians sort sources by their type:
 - Task: Which type of source does each example from school life belong to?
 - Answer format: match each item on the left with one on the right
 - Solution: A school report on paper – written source; A class photo – pictorial source; An old school desk – object source; A teacher's memory of her first class – spoken source
-- Explanation: Paper with text is written, a photo is pictorial, a thing is an object source, a story is spoken.
+- Explanation: The school report speaks through text, the class photo through a picture. The desk is an object, the memory is told.
 - Link: [../?via=tutor#quellenarten-schule](../?via=tutor#quellenarten-schule)
 
 ### Exercise quellenarten-mehrere
 
-- Task: On a cassette, Mia's gran tells how the village fair used to be. How do you classify that?
+- Task: On a cassette, Mia's gran tells how the village fair used to be. What type of source is that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The recording carries a spoken source, the cassette itself is an object. – The story is spoken. The cassette keeps it and is an object as a thing.
-  - ✗ It is a written source, because the recording was saved. – Saved does not mean written. Here somebody speaks.
+  - ✓ The story is spoken, the cassette is an object. – Gran is telling a story, so it is a spoken source. The cassette keeps the story. The cassette itself is a thing.
+  - ✗ It is a written source, because the recording was saved. – Recorded does not mean written down. Here somebody is speaking.
   - ✗ It is a pictorial source, because you play the recording. – There is no picture. You only hear the voice.
   - ✗ It is not a source, because nobody wrote anything down. – Sources do not have to be written. Stories are sources too.
-- Solution: The recording carries a spoken source, the cassette itself is an object.
-- Explanation: What counts is the form in which the source speaks. A story stays spoken, even when it is recorded.
+- Solution: The story is spoken, the cassette is an object.
+- Explanation: What counts is how the source tells us something. So a story stays spoken, even when somebody records it.
 - Link: [../?via=tutor#quellenarten-mehrere](../?via=tutor#quellenarten-mehrere)

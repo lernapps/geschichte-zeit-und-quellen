@@ -45,7 +45,9 @@ Spuren der Vergangenheit in der eigenen Umgebung finden und deuten.
 
 **Leitfrage: Woher wissen wir etwas über die Vergangenheit?**
 
-Die Vergangenheit ist vorbei. Aber sie hat **Spuren** hinterlassen, die heute noch da sind. Der Strahl zeigt drei Beispiele aus Deutschland, die du besuchen kannst.
+Die Vergangenheit ist vorbei, niemand kann dorthin zurück. Trotzdem kannst du etwas über sie erfahren, weil sie **Spuren** hinterlassen hat, die heute noch da sind.
+
+Aus welchen Zeiten stammen Spuren, die du heute besuchen kannst? Der Zeitstrahl zeigt drei Beispiele aus Deutschland.
 
 Interaktiv: Zeitstrahl mit drei Spuren der Vergangenheit: um 170 die Porta Nigra in Trier, ab 1248 der Kölner Dom, 1791 das Brandenburger Tor.
 
@@ -53,7 +55,9 @@ Interaktiv: Zeitstrahl mit drei Spuren der Vergangenheit: um 170 die Porta Nigra
 
 ### Spuren lesen
 
-Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zum Beispiel ein altes Gebäude, ein Straßenname oder ein Denkmal. Spuren geben Hinweise, aber sie erzählen nicht alles. Du musst fragen: Wer hat das gebaut oder benannt? Wann? Warum?
+Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zum Beispiel ein altes Gebäude, ein Straßenname oder ein Denkmal. 
+
+Eine Spur gibt dir Hinweise, aber sie erzählt nicht alles. Deshalb musst du fragen: Wer hat das gebaut oder benannt? Wann? Und warum?
 
 - **Spur der Vergangenheit**: Etwas aus früherer Zeit, das es heute noch gibt und das von früher erzählt.
 
@@ -68,20 +72,20 @@ Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zu
 - Aufgabe: Du gehst durch deine Stadt. Was davon ist eine Spur der Vergangenheit? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Denkmal auf dem Marktplatz – Es wurde gebaut, um an etwas zu erinnern, und steht noch.
-  - ✓ Ein Straßenname wie „Gerberstraße“ – Der Name erinnert an Gerber, die dort früher arbeiteten.
-  - ✓ Ein altes Stadttor – Es erzählt, dass die Stadt früher von einer Mauer geschützt wurde.
-  - ✗ Der Nachbau einer Ritterburg in einem Freizeitpark – Der Nachbau ist neu gebaut. Er zeigt, wie man sich früher etwas vorstellte, ist aber selbst nichts Übriggebliebenes.
+  - ✓ Ein Denkmal auf dem Marktplatz – Menschen haben es gebaut, weil sie an etwas erinnern wollten. Es steht noch heute.
+  - ✓ Ein Straßenname wie „Gerberstraße“ – Der Name erinnert an die Gerber, die dort früher arbeiteten. Gerber machten aus Tierhäuten Leder.
+  - ✓ Ein altes Stadttor – Durch das Tor kam man in die Stadt. Es zeigt, dass früher eine Mauer die Stadt schützte.
+  - ✗ Der Nachbau einer Ritterburg in einem Freizeitpark – Der Nachbau ist neu. Er zeigt, wie man sich heute eine Burg von früher vorstellt. Er ist aber nicht aus früherer Zeit übrig.
 - Lösung: Ein Denkmal auf dem Marktplatz; Ein Straßenname wie „Gerberstraße“; Ein altes Stadttor
 - Erklärung: Eine Spur ist etwas, das aus früherer Zeit übrig ist und heute noch da ist.
 - Link: [../?via=tutor#spuren-finden](../?via=tutor#spuren-finden)
 
 ### Aufgabe spuren-deuten
 
-- Aufgabe: Was erzählt die Spur? Ordne zu.
+- Aufgabe: Was erzählt dir jede Spur über früher? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Straßenname „Gerberstraße“ – Dort arbeiteten früher Gerber, die Leder herstellten.; Ein altes Stadttor – Die Stadt war früher mit einer Mauer geschützt.; Ein Denkmal auf dem Marktplatz – Menschen wollten an eine Person oder ein Ereignis erinnern.
-- Erklärung: Spuren geben Hinweise auf früher. Der Name, das Tor und das Denkmal erzählen jeweils etwas anderes.
+- Lösung: Der Straßenname „Gerberstraße“ – Dort arbeiteten früher Gerber, die aus Tierhäuten Leder machten.; Ein altes Stadttor – Früher schützte eine Mauer die Stadt.; Ein Denkmal auf dem Marktplatz – Menschen wollten an eine Person oder ein Ereignis erinnern.
+- Erklärung: Jede Spur gibt einen anderen Hinweis: Der Name erzählt von einem Beruf, das Tor vom Schutz der Stadt, das Denkmal vom Erinnern.
 - Link: [../?via=tutor#spuren-deuten](../?via=tutor#spuren-deuten)
 
 ### Aufgabe spuren-immer-alt
@@ -89,10 +93,10 @@ Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zu
 - Aufgabe: Ein Haus wurde 1950 gebaut und steht noch. Ist es eine Spur der Vergangenheit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, es ist aus früherer Zeit übrig, auch wenn es keine Jahrhunderte alt ist. – Entscheidend ist, dass es aus früherer Zeit stammt, nicht wie alt es ist.
+  - ✓ Ja, denn es ist aus früherer Zeit übrig. – Es kommt darauf an, dass etwas aus früherer Zeit stammt. Es muss dafür nicht Jahrhunderte alt sein.
   - ✗ Nein, Spuren sind nur Dinge aus der Zeit vor Christi Geburt. – Es gibt Spuren aus jeder Zeit, auch aus der Zeit nach Christi Geburt.
-  - ✗ Nein, es steht noch und gehört darum zur Gegenwart. – Dass es heute steht, macht es zur Spur: Es erzählt von der Zeit, in der es gebaut wurde.
+  - ✗ Nein, es steht noch und gehört darum zur Gegenwart. – Es steht heute noch, stammt aber von früher. Deshalb ist es eine Spur: Es erzählt von der Zeit, in der man es baute.
   - ✗ Nein, ein Haus ist nur eine Spur, wenn es ein Museum ist. – Jedes Haus aus früherer Zeit kann eine Spur sein, nicht nur Museen.
-- Lösung: Ja, es ist aus früherer Zeit übrig, auch wenn es keine Jahrhunderte alt ist.
+- Lösung: Ja, denn es ist aus früherer Zeit übrig.
 - Erklärung: Eine Spur ist etwas Übriggebliebenes aus früherer Zeit, auch aus der Zeit deiner Großeltern.
 - Link: [../?via=tutor#spuren-immer-alt](../?via=tutor#spuren-immer-alt)

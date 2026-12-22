@@ -43,7 +43,9 @@ Put Prehistory, Ancient times, the Middle Ages and Modern times in order and dat
 
 ### Four sections
 
-The history of people is very long. That is why historians divide it into sections. Such a section is called a **period** (or *epoch*). Here you see the four periods you need in this toolbox. The marked bar shows Ancient times.
+The history of people is very long. To keep track of it, historians, the people who study history, divide it into sections. Such a section is called a **period** (or *epoch*).
+
+Which four periods do you need in this toolbox, and where are Ancient times, the time of the old Greeks and Romans? The timeline shows that: a line with earlier things on the left and later things on the right. The bar below it marks Ancient times. **BC** means before Christ, that is before the birth of Christ.
 
 Interactive: Timeline with four periods: Prehistory until about 3000 BC, Ancient times from about 3000 BC to about AD 500, the Middle Ages from about AD 500 to about 1500, Modern times from about 1500.
 
@@ -51,22 +53,24 @@ Interactive: Timeline with four periods: Prehistory until about 3000 BC, Ancient
 
 ### The periods and their limits
 
-The four periods, roughly:
-- Period | Time | Limit
+When did each of the four periods roughly begin and end, and what marks its limit?:
+- Period | Time | Limit at the end
 - Prehistory | until about 3000 BC | invention of writing
 - Ancient times | about 3000 BC to AD 500 | end of the Western Roman Empire in AD 476 (by the usual count)
 - Middle Ages | about AD 500 to 1500 | the time around 1500
 - Modern times | from about 1500 until today | –
 
-The limits are **rough**. There is no year in which all people suddenly lived in the Middle Ages instead of Ancient times. Books and countries also draw the limits a little differently. The division comes from European history. Periods are an order that people thought up later.
+The limits between the periods are only **rough**. Life did not change in one day: there is no year in which all people suddenly lived in the Middle Ages instead of Ancient times. That is why books and countries sometimes draw the limits a little differently.
 
-- **Period (epoch)**: A big section of history with a name, for example the Middle Ages.
+Periods are an order that people only thought up later, to keep track. This way of dividing comes from European history.
+
+- **Period (epoch)**: A big section of history with its own name, for example the Middle Ages.
 
 - **Prehistory**: The time before there was writing.
 
 - Exercise `epochen-reihenfolge` (below)
 
-- **Ancient times**: The time of the old high cultures, the Greeks and the Romans.
+- **Ancient times**: The time of the first big states with towns and writing, and later of the Greeks and the Romans.
 
 - **Middle Ages**: The time between Ancient times and Modern times.
 
@@ -78,7 +82,7 @@ The limits are **rough**. There is no year in which all people suddenly lived in
 
 ### Back to the key question
 
-**Key question: How can I put things in order of when they happened?** Now you have tools for it. Which ones help you, and why?
+**Key question: How can I put things in order of when they happened?** Now you know tools for this. Which ones help you, and why?
 
 - Exercise `urteil-zeit-belege` (below)
 
@@ -86,19 +90,19 @@ The limits are **rough**. There is no year in which all people suddenly lived in
 
 ### And today?
 
-Timelines are everywhere: in a calendar, in a school timetable, in photos sorted by date. Next time you read a date, ask yourself: Where is that on the line, and what came before?
+You meet things put in order of time everywhere: in a calendar, in a school timetable or in photos sorted by date. Next time you read a date, ask yourself: Where is it on the timeline, and what came before?
 
 ### Exercise epochen-antike
 
-- Task: One book puts the year 476 into Ancient times, another into the Middle Ages. How do you explain that?
+- Task: A period is a big section of history. One book puts the year 476 into the period of Ancient times, another into the Middle Ages. How do you explain that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ The year lies at the limit, and books set the limit roughly. – Period limits are suggestions for ordering. Around AD 500 books set them differently.
+  - ✓ The year lies close to the limit, and the limit is only rough. – The limits between periods are only suggestions for putting things in order. So books set the limit around AD 500 differently.
   - ✗ One of the two books made a mistake in the year. – It is not about a calculation but about the limit between two sections.
-  - ✗ The year was moved later, so it counts twice. – Years are not moved. It is the periods that are divided differently.
-  - ✗ In 476 there was no timeline yet, so it is unclear. – We draw the timeline today. The year itself is clear.
-- Solution: The year lies at the limit, and books set the limit roughly.
-- Explanation: The limit between Ancient times and the Middle Ages lies around AD 500. Whether 476 is still Ancient times or already the Middle Ages is a question of how you divide.
+  - ✗ The year was moved later, so it counts twice. – Years are not moved. What differs is only how people divide the periods.
+  - ✗ In 476 there was no timeline yet, so it is unclear. – We draw the timeline today. The year is clear; only the period you count it in is not.
+- Solution: The year lies close to the limit, and the limit is only rough.
+- Explanation: The limit between Ancient times and the Middle Ages lies around AD 500. Whether 476 still belongs to Ancient times or already to the Middle Ages depends on how you divide.
 - Link: [../?via=tutor#epochen-antike](../?via=tutor#epochen-antike)
 
 ### Exercise epochen-reihenfolge
@@ -113,8 +117,8 @@ Timelines are everywhere: in a calendar, in a school timetable, in photos sorted
 
 - Task: Match each event to its period.
 - Answer format: match each item on the left with one on the right
-- Solution: The plague reaches Europe about 1350 – Middle Ages; The building of the Great Pyramid about 2600 BC – Ancient times; The fall of the Berlin Wall in 1989 – Modern times; Hunters and gatherers 20 000 years ago – Prehistory
-- Explanation: The plague about 1350 lies before the limit around 1500, so in the Middle Ages. 1989 is after 1500: Modern times. 2600 BC is after 3000 BC: Ancient times. 20 000 years ago there was no writing yet.
+- Solution: The plague, a dangerous disease, reaches Europe about 1350 – Middle Ages; The building of the Great Pyramid about 2600 BC – Ancient times; The fall of the Berlin Wall in 1989 – Modern times; Hunters and gatherers 20 000 years ago – Prehistory
+- Explanation: The plague about 1350 came before the limit around 1500, so it belongs to the Middle Ages. 1989 is after 1500, so it belongs to Modern times. 2600 BC is later than 3000 BC, so it belongs to Ancient times. 20 000 years ago there was no writing yet, so that is Prehistory.
 - Link: [../?via=tutor#epochen-zuordnen](../?via=tutor#epochen-zuordnen)
 
 ### Exercise urteil-zeit-belege
@@ -122,13 +126,13 @@ Timelines are everywhere: in a calendar, in a school timetable, in photos sorted
 - Task: What can you use to put things in order of when they happened? Choose all that help.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Years with BC and AD – They say exactly when something was and let you work out gaps.
-  - ✓ Centuries – They group 100 years together when you do not know the exact year.
+  - ✓ Years with BC and AD – They say exactly when something was. So you can use them to work out gaps.
+  - ✓ Centuries – A century groups 100 years together. That helps when you do not know the exact year.
   - ✓ The timeline – It shows order and gap at a glance.
-  - ✓ The periods – They give big sections into which you sort events.
-  - ✗ The order in which a book tells the events – A book often does not tell events in the order of time. What counts are the years.
+  - ✓ The periods – They are big sections into which you can sort events.
+  - ✗ The order in which a book tells the events – A book often does not tell events in the order of time. So you have to look at the years.
 - Solution: Years with BC and AD; Centuries; The timeline; The periods
-- Explanation: Years, centuries, timeline and periods put events in order. The order a book tells things in does not belong to them.
+- Explanation: With years, centuries, the timeline and periods you can put events in order. The order in which a book tells things is not a safe help.
 - Link: [../?via=tutor#urteil-zeit-belege](../?via=tutor#urteil-zeit-belege)
 
 ### Exercise urteil-zeit-art
@@ -136,9 +140,9 @@ Timelines are everywhere: in a calendar, in a school timetable, in photos sorted
 - Task: Someone says: The Middle Ages began exactly on 1 January AD 500. How do you judge that?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ That is wrong: period limits are rough and set by people. – There is no date on which life suddenly changed.
-  - ✗ That is right: whoever names a year has worked it out exactly. – A round year like 500 is an approximation, not a calculation.
+  - ✓ That is wrong: period limits are rough and set by people. – There is no day on which everybody's life suddenly changed.
+  - ✗ That is right: whoever names a year has worked it out exactly. – A round year like 500 is only meant roughly; nobody worked it out.
   - ✗ That is right: periods always begin on a fixed day. – Periods are a way of ordering, not a law of nature.
 - Solution: That is wrong: period limits are rough and set by people.
-- Explanation: The years 500 and 1500 are round approximations. They help with ordering, nothing more.
+- Explanation: The years 500 and 1500 are round, rough numbers. They are only there to help you put things in order.
 - Link: [../?via=tutor#urteil-zeit-art](../?via=tutor#urteil-zeit-art)

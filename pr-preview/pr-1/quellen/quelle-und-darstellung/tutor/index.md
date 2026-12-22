@@ -43,7 +43,7 @@ Eine Quelle von einer Darstellung unterscheiden und die Quellenlupe benutzen.
 
 ### Zwei Texte über denselben Mann
 
-Hier stehen zwei Texte über Gaius Julius Caesar, einen römischen Feldherrn. Text A hat seine Herkunft darunter, Text B in Klammern davor.
+Sagen uns alle Texte über früher dasselbe? Vergleiche zwei Texte über Gaius Julius Caesar, einen römischen Feldherrn, also einen Anführer von Soldaten. Achte darauf, wer jeden Text wann geschrieben hat. Bei Text A steht das darunter, bei Text B in Klammern davor.
 
 > Ganz Gallien ist in drei Teile geteilt.
 >
@@ -55,9 +55,11 @@ Hier stehen zwei Texte über Gaius Julius Caesar, einen römischen Feldherrn. Te
 
 ### Quelle, Darstellung und die Quellenlupe
 
-Eine **Quelle** stammt aus der Zeit, über die wir etwas erfahren wollen. Eine **Darstellung** wurde später geschrieben und erzählt über die Zeit, zum Beispiel ein Schulbuch, ein Film oder ein Text im Museum. Darstellungen stützen sich auf Quellen.
+Eine **Quelle** stammt aus der Zeit, über die wir etwas erfahren wollen. Eine **Darstellung** entstand erst später und erzählt über diese Zeit, zum Beispiel ein Schulbuch, ein Film oder ein Text im Museum. Wer eine Darstellung macht, war meist nicht dabei. Deshalb stützt sie sich auf Quellen.
 
-Bei jeder Quelle stellst du dir die Fragen der **Quellenlupe**. Du schreibst die Antworten auf ein Kärtchen. Hier das Kärtchen zu Caesars Satz:
+Auch eine Quelle kann einseitig sein, weil ein Mensch mit eigenen Zielen sie gemacht hat. Deshalb stellst du an jede Quelle die Fragen der **Quellenlupe** und schreibst die Antworten auf ein Kärtchen.
+
+Was wissen wir über Caesars Satz? Das Kärtchen beantwortet die Fragen.
 
 Quellenkärtchen zu Caesars Satz:
 - Frage | Antwort
@@ -65,8 +67,8 @@ Quellenkärtchen zu Caesars Satz:
 - Wer? | Gaius Julius Caesar, römischer Feldherr und Politiker
 - Wann? | um 50 v. Chr.
 - Für wen? | Für Leserinnen und Leser in Rom
-- Warum? | Caesar wollte wahrscheinlich seine Taten bekannt machen und in Rom gut dastehen.
-- Überrest oder Tradition? | Tradition: absichtlich geschrieben (mehr dazu auf der nächsten Seite)
+- Warum? | Caesar wollte wahrscheinlich, dass man in Rom von seinen Taten erfährt und gut über ihn denkt.
+- Überrest oder Tradition? | Tradition, also mit Absicht für andere und für später geschrieben (mehr dazu auf der nächsten Seite)
 
 - **Darstellung**: Etwas, das später über eine Zeit geschrieben oder gemacht wurde, zum Beispiel ein Schulbuch oder ein Film.
 
@@ -80,39 +82,39 @@ Quellenkärtchen zu Caesars Satz:
 
 ### Aufgabe quelle-welcher
 
-- Aufgabe: Du willst wissen, wie Caesar um 50 v. Chr. über seinen Krieg dachte. Welchen Text nimmst du und warum?
+- Aufgabe: Du willst wissen, wie Caesar selbst um 50 v. Chr. über seinen Krieg dachte. Welchen Text nimmst du und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Text A, denn er entstand zu Caesars Zeit und stammt von ihm. – Eine Quelle stammt aus der Zeit selbst. So kommst du an Caesars eigene Sicht.
-  - ✗ Text B, denn er ist genauer, weil er mehr Jahre und Namen nennt. – Text B wurde rund 2000 Jahre später geschrieben und gibt nicht Caesars Sicht wieder.
-  - ✗ Beide gleich, denn beide sprechen über Caesar und Gallien. – Entscheidend ist, wann und von wem ein Text stammt, nicht nur sein Thema.
-  - ✗ Keinen, denn alte Texte zeigen nur Vermutungen. – Alte Texte sind gerade die Quellen der Geschichte. Man prüft sie mit der Quellenlupe.
+  - ✓ Text A, denn er entstand zu Caesars Zeit und stammt von ihm. – Caesar schrieb den Satz selbst und damals. Deshalb zeigt er dir, wie Caesar die Dinge sah.
+  - ✗ Text B, denn er ist genauer, weil er mehr Jahre und Namen nennt. – Text B wurde rund 2000 Jahre später geschrieben. Deshalb zeigt er nicht, wie Caesar selbst die Dinge sah.
+  - ✗ Beide gleich, denn beide sprechen über Caesar und Gallien. – Das Thema allein reicht nicht. Es kommt auch darauf an, wer den Text wann geschrieben hat.
+  - ✗ Keinen, denn alte Texte zeigen nur Vermutungen. – Alte Texte sind wichtige Quellen. Man muss sie aber prüfen, zum Beispiel: Wer schrieb sie und warum?
 - Lösung: Text A, denn er entstand zu Caesars Zeit und stammt von ihm.
-- Erklärung: Text A ist eine Quelle, denn er stammt aus der Zeit. Text B ist eine Darstellung, denn er wurde später darüber geschrieben.
+- Erklärung: Text A ist eine Quelle, weil er aus Caesars Zeit stammt. Text B ist eine Darstellung: Jemand hat ihn viel später über diese Zeit geschrieben.
 - Link: [../?via=tutor#quelle-welcher](../?via=tutor#quelle-welcher)
 
 ### Aufgabe quelle-sortieren
 
-- Aufgabe: Du erforschst das Leben in einer Stadt im Jahr 1930. Was davon ist eine Quelle? Wähle alle.
+- Aufgabe: Du erforschst, wie man 1930 in einer Stadt lebte. Was davon ist eine Quelle für diese Zeit? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Foto vom Markt aus dem Jahr 1930 – Es stammt aus der Zeit selbst.
-  - ✓ Ein Brief, den ein Händler 1930 schrieb – Auch er stammt aus der Zeit.
-  - ✗ Ein Geschichtsbuch von 2020 über die Stadt – Es wurde später geschrieben. Das ist eine Darstellung.
-  - ✗ Ein Film von 2015 über das Leben damals – Er wurde später gedreht. Das ist eine Darstellung.
+  - ✓ Ein Foto vom Markt aus dem Jahr 1930 – Das Foto stammt aus der Zeit selbst.
+  - ✓ Ein Brief, den ein Händler 1930 schrieb – Auch der Brief stammt aus der Zeit.
+  - ✗ Ein Geschichtsbuch von 2020 über die Stadt – Das Buch entstand viel später. Deshalb ist es eine Darstellung.
+  - ✗ Ein Film von 2015 über das Leben damals – Der Film entstand viel später. Deshalb ist er eine Darstellung.
 - Lösung: Ein Foto vom Markt aus dem Jahr 1930; Ein Brief, den ein Händler 1930 schrieb
-- Erklärung: Die Frage ist immer: Wann ist es entstanden? Aus der Zeit selbst: Quelle. Später darüber: Darstellung.
+- Erklärung: Frage dich immer: Wann ist es entstanden? Stammt es aus der Zeit selbst, ist es eine Quelle. Berichtet es später darüber, ist es eine Darstellung.
 - Link: [../?via=tutor#quelle-sortieren](../?via=tutor#quelle-sortieren)
 
 ### Aufgabe quelle-darstellung-wahr
 
-- Aufgabe: Ein erfundener Stadtschreiber berichtet 1600, der Rat der Stadt habe nie einen Fehler gemacht. Wie gehst du mit dieser Quelle um?
+- Aufgabe: Ein erfundener Stadtschreiber arbeitet für den Rat, der die Stadt regiert. 1600 schreibt er, der Rat habe nie einen Fehler gemacht. Wie gehst du mit dieser Quelle um?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ich frage, für wen und warum er schrieb, und suche weitere Quellen. – Die Quellenlupe hilft: Wer? Für wen? Warum? Dann vergleichst du mit anderen Quellen.
-  - ✗ Ich glaube es, denn er hat damals gelebt und es gesehen. – Auch wer dabei war, sieht aus seiner Sicht und will etwas erreichen.
+  - ✓ Ich frage, für wen und warum er schrieb, und suche weitere Quellen. – Vielleicht wollte er dem Rat gefallen. Deshalb fragst du: Wer? Für wen? Warum? Dann vergleichst du mit anderen Quellen.
+  - ✗ Ich glaube es, denn er hat damals gelebt und es gesehen. – Auch wer dabei war, sieht nur aus seiner Sicht. Oft will er mit seinem Text etwas erreichen.
   - ✗ Ich glaube es nicht, denn die Quelle ist sehr alt. – Alter allein sagt nichts darüber, ob etwas stimmt.
-  - ✗ Ich nehme es als Darstellung, denn es ist ein Bericht. – Er schrieb 1600 über seine eigene Zeit. Das macht den Text zur Quelle für diese Zeit.
+  - ✗ Ich nehme es als Darstellung, denn es ist ein Bericht. – Er schrieb 1600 über seine eigene Zeit. Deshalb ist sein Text eine Quelle für diese Zeit.
 - Lösung: Ich frage, für wen und warum er schrieb, und suche weitere Quellen.
-- Erklärung: Jede Quelle hat einen Verfasser mit einer Sicht. Darum fragst du nach Wer, Für wen und Warum und vergleichst.
+- Erklärung: Hinter jeder Quelle stehen Menschen mit ihrer eigenen Sicht. Deshalb fragst du: Wer? Für wen? Warum? Und du vergleichst.
 - Link: [../?via=tutor#quelle-darstellung-wahr](../?via=tutor#quelle-darstellung-wahr)
