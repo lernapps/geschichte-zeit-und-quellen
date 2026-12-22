@@ -3,26 +3,30 @@ title:
   de: Vergangenheit, Gegenwart und Zukunft
   en: Past, present and future
 description:
-  de: Vergangenheit, Gegenwart und Zukunft unterscheiden und einen Lebensstrahl anlegen.
-  en: Tell past, present and future apart and make a timeline of a life.
+  de: Vergangenheit, Gegenwart und Zukunft unterscheiden und einen Zeitstrahl über ein Leben lesen.
+  en: Tell past, present and future apart and read a timeline of a life.
 competencies: [was-ist-geschichte]
 blocks:
   - type: section
     id: einstieg
     title:
-      de: Mias Lebensstrahl
-      en: Mia's life timeline
+      de: Mias Zeitstrahl
+      en: Mia's timeline
     blocks:
       - type: text
         text:
           de: |
             **Leitfrage: Wie kann ich ordnen, wann etwas war?**
 
-            Mia ist eine erfundene Schülerin. Sie wurde 2015 geboren. Im Jahr 2021 kam sie in die Schule. Der Strahl zeigt ihre Jahre von 2015 bis heute. Jedes Kästchen ist ein Jahr.
+            Mia ist eine erfundene Schülerin. Sie wurde 2015 geboren und kam 2021 in die Schule.
+
+            Wann ist was in Mias Leben passiert? Das zeigt ein **Zeitstrahl**. Auf ihm stehen die Zeiten der Reihe nach: links das Frühere, rechts das Spätere. Mias Zeitstrahl reicht von 2015 bis heute, und jedes Kästchen ist ein Jahr.
           en: |
             **Key question: How can I put things in order of when they happened?**
 
-            Mia is an invented pupil. She was born in 2015. In 2021 she started school. The line shows her years from 2015 until today. Each box is one year.
+            Mia is an invented pupil. She was born in 2015 and started school in 2021.
+
+            When did things happen in Mia's life? A **timeline** shows that. It puts times in order: earlier on the left, later on the right. Mia's timeline goes from 2015 until today, and each box is one year.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -59,13 +63,13 @@ blocks:
       - type: text
         text:
           de: |
-            Alles, was schon geschehen ist, gehört zur **Vergangenheit**. Das kann vor einer Sekunde sein oder vor tausend Jahren. Was gerade passiert, ist die **Gegenwart**. Was noch kommt, ist die **Zukunft**.
+            Wann etwas geschieht, kannst du mit drei Wörtern sagen. Alles, was schon geschehen ist, gehört zur **Vergangenheit**. Das kann eine Sekunde her sein oder tausend Jahre. Was gerade geschieht, ist die **Gegenwart**. Was noch kommt, ist die **Zukunft**.
 
-            Mias Schulanfang ist heute Vergangenheit. Dass sie in zehn Jahren groß ist, liegt in der Zukunft.
+            Ein Beispiel: Mias Schulanfang ist heute Vergangenheit, weil er schon geschehen ist. Dass Mia in zehn Jahren erwachsen ist, liegt dagegen in der Zukunft.
           en: |
-            Everything that has already happened belongs to the **past**. That can be a second ago or a thousand years ago. What is happening right now is the **present**. What is still to come is the **future**.
+            You can say when something happens with three words. Everything that has already happened belongs to the **past**. That can be one second ago or a thousand years ago. What is happening right now is the **present**. What is still to come is the **future**.
 
-            Mia's first school day is in the past today. That she will be grown up in ten years lies in the future.
+            An example: Mia's first school day is in the past today, because it has already happened. That Mia will be an adult in ten years, however, lies in the future.
       - type: definition
         term: { de: Vergangenheit, en: Past }
         explanation:
@@ -84,8 +88,8 @@ blocks:
       - type: single-choice
         id: vergangenheit-zeiten
         text:
-          de: "Mia liest heute das Tagebuch ihrer Uroma. Die Uroma schrieb den Eintrag 1950. Wo liegt der Tag, an dem die Uroma schrieb, aus Mias Sicht?"
-          en: "Today Mia reads her great-grandmother's diary. The great-grandmother wrote the entry in 1950. Where does the day lie on which she wrote, from Mia's point of view?"
+          de: "Mia liest heute das Tagebuch ihrer Uroma. Die Uroma schrieb den Eintrag 1950. Wo liegt für Mia der Tag, an dem die Uroma schrieb?"
+          en: "Today Mia reads her great-grandmother's diary. The great-grandmother wrote the entry in 1950. For Mia, where does the day lie on which her great-grandmother wrote?"
         options:
           - text:
               {
@@ -134,9 +138,13 @@ blocks:
       - type: text
         text:
           de: |
-            Das Fach **Geschichte** beschäftigt sich mit der Vergangenheit. Es fragt: Was ist damals geschehen? Warum? Und was hat das mit uns heute zu tun? Auf dem **Zeitstrahl** steht links das Frühere und rechts das Spätere. Ganz rechts ist heute.
+            Mit der Vergangenheit beschäftigt sich das Fach **Geschichte**. Es fragt: Was ist damals geschehen? Warum ist es geschehen? Und was hat es mit uns heute zu tun?
+
+            Damit du dabei den Überblick behältst, hilft dir der Zeitstrahl. Ganz rechts auf ihm ist heute, alles links davon ist Vergangenheit.
           en: |
-            The subject **history** is about the past. It asks: What happened back then? Why? And what has it to do with us today? On a **timeline** the earlier things stand on the left and the later things on the right. Today is at the far right.
+            The subject **history** deals with the past. It asks: What happened back then? Why did it happen? And what has it got to do with us today?
+
+            The timeline helps you to keep track. Today is at its far right, and everything to the left of today is the past.
       - type: definition
         term: { de: Geschichte, en: History }
         explanation:
@@ -145,7 +153,7 @@ blocks:
       - type: definition
         term: { de: Zeitstrahl, en: Timeline }
         explanation:
-          de: Ein Strahl, auf dem Ereignisse in der Reihenfolge stehen, in der sie geschehen sind. Links ist früher, rechts später.
+          de: Eine Linie, auf der Ereignisse in der Reihenfolge stehen, in der sie geschehen sind. Links ist früher, rechts später.
           en: A line on which events stand in the order in which they happened. Earlier is on the left, later on the right.
   - type: section
     id: uebung
@@ -156,8 +164,8 @@ blocks:
       - type: number
         id: vergangenheit-abstand
         text:
-          de: "Auf Mias Strahl steht ein Kästchen für jedes Jahr. Sie wurde 2015 geboren und kam 2021 in die Schule. Wie viele Jahre liegen dazwischen?"
-          en: "On Mia's line there is one box for each year. She was born in 2015 and started school in 2021. How many years lie between?"
+          de: "Auf Mias Zeitstrahl steht ein Kästchen für jedes Jahr. Sie wurde 2015 geboren und kam 2021 in die Schule. Wie viele Jahre liegen dazwischen?"
+          en: "On Mia's timeline there is one box for each year. She was born in 2015 and started school in 2021. How many years lie between these two years?"
         answer: 6
         tolerance: 0
         unit: { de: Jahre, en: years }
@@ -169,8 +177,8 @@ blocks:
                 en: "You counted both boxes, 2015 and 2021. You count the steps from one box to the next.",
               }
         explanation:
-          de: "Der Abstand ist die spätere Zahl minus die frühere: 2021 − 2015 = 6. Auf dem Strahl sind das sechs Schritte nach rechts."
-          en: "The gap is the later year minus the earlier year: 2021 − 2015 = 6. On the line that is six steps to the right."
+          de: "Der Abstand ist die spätere Zahl minus die frühere: 2021 − 2015 = 6. Auf dem Zeitstrahl sind das sechs Schritte nach rechts."
+          en: "The gap is the later year minus the earlier year: 2021 − 2015 = 6. On the timeline that is six steps to the right."
       - type: single-choice
         id: vergangenheit-geschichte
         text:
@@ -185,8 +193,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Geschichte fragt nach dem Damals und nach der Verbindung zu heute.",
-                en: "History asks about back then and about the link to today.",
+                de: "Das Fach Geschichte fragt, was damals war und was das mit heute zu tun hat.",
+                en: "History asks what happened back then and what it has to do with today.",
               }
           - text:
               {
@@ -207,8 +215,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Vieles wissen wir aus Dingen und Erzählungen, nicht nur aus Büchern.",
-                en: "We know a lot from things and stories, not only from books.",
+                de: "Vieles wissen wir nicht aus Büchern, sondern aus alten Dingen und Erzählungen.",
+                en: "We know many things not from books but from old objects and stories.",
               }
           - text:
               {
@@ -218,9 +226,9 @@ blocks:
             correct: false
             info:
               {
-                de: "Die Vergangenheit beginnt schon gestern. Auch die letzten Jahre sind Geschichte.",
-                en: "The past begins yesterday. The last few years are history too.",
+                de: "Auch gestern ist schon Vergangenheit. Deshalb gehören auch die letzten Jahre zur Geschichte.",
+                en: "Even yesterday is already the past. So the last few years are part of history too.",
               }
         explanation:
-          de: "Geschichte beschäftigt sich mit allem, was Menschen in der Vergangenheit getan und erlebt haben, und mit seinen Folgen."
-          en: "History deals with everything people did and experienced in the past, and with its consequences."
+          de: "Das Fach Geschichte beschäftigt sich mit allem, was Menschen in der Vergangenheit getan und erlebt haben, und mit den Folgen bis heute."
+          en: "History deals with everything people did and experienced in the past, and with what followed from it up to today."

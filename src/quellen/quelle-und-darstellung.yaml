@@ -16,9 +16,9 @@ blocks:
       - type: text
         text:
           de: |
-            Hier stehen zwei Texte über Gaius Julius Caesar, einen römischen Feldherrn. Text A hat seine Herkunft darunter, Text B in Klammern davor.
+            Sagen uns alle Texte über früher dasselbe? Vergleiche zwei Texte über Gaius Julius Caesar, einen römischen Feldherrn, also einen Anführer von Soldaten. Achte darauf, wer jeden Text wann geschrieben hat. Bei Text A steht das darunter, bei Text B in Klammern davor.
           en: |
-            Here are two texts about Gaius Julius Caesar, a Roman general. Text A has its origin underneath, Text B in brackets before.
+            Do all texts about the past tell us the same kind of thing? Compare two texts about Gaius Julius Caesar, a Roman general, that is, a leader of soldiers. Look at who wrote each text and when. For Text A this is written underneath, for Text B in brackets before it.
       - type: quote
         text:
           de: "Ganz Gallien ist in drei Teile geteilt."
@@ -38,8 +38,8 @@ blocks:
       - type: single-choice
         id: quelle-welcher
         text:
-          de: "Du willst wissen, wie Caesar um 50 v. Chr. über seinen Krieg dachte. Welchen Text nimmst du und warum?"
-          en: "You want to know how Caesar thought about his war about 50 BC. Which text do you take and why?"
+          de: "Du willst wissen, wie Caesar selbst um 50 v. Chr. über seinen Krieg dachte. Welchen Text nimmst du und warum?"
+          en: "You want to know how Caesar himself thought about his war about 50 BC. Which text do you take and why?"
         options:
           - text:
               {
@@ -49,8 +49,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Eine Quelle stammt aus der Zeit selbst. So kommst du an Caesars eigene Sicht.",
-                en: "A source comes from the time itself. That is how you get to Caesar's own point of view.",
+                de: "Caesar schrieb den Satz selbst und damals. Deshalb zeigt er dir, wie Caesar die Dinge sah.",
+                en: "Caesar wrote the sentence himself, at that time. That is why it shows you how Caesar saw things.",
               }
           - text:
               {
@@ -60,8 +60,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Text B wurde rund 2000 Jahre später geschrieben und gibt nicht Caesars Sicht wieder.",
-                en: "Text B was written about 2000 years later and does not give Caesar's point of view.",
+                de: "Text B wurde rund 2000 Jahre später geschrieben. Deshalb zeigt er nicht, wie Caesar selbst die Dinge sah.",
+                en: "Text B was written about 2000 years later. So it does not show how Caesar himself saw things.",
               }
           - text:
               {
@@ -71,8 +71,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Entscheidend ist, wann und von wem ein Text stammt, nicht nur sein Thema.",
-                en: "What counts is when and by whom a text was made, not only its topic.",
+                de: "Das Thema allein reicht nicht. Es kommt auch darauf an, wer den Text wann geschrieben hat.",
+                en: "The topic alone is not enough. It also matters who wrote the text and when.",
               }
           - text:
               {
@@ -82,12 +82,12 @@ blocks:
             correct: false
             info:
               {
-                de: "Alte Texte sind gerade die Quellen der Geschichte. Man prüft sie mit der Quellenlupe.",
-                en: "Old texts are exactly the sources of history. You check them with the source lens.",
+                de: "Alte Texte sind wichtige Quellen. Man muss sie aber prüfen, zum Beispiel: Wer schrieb sie und warum?",
+                en: "Old texts are important sources. But you have to check them, for example: Who wrote them and why?",
               }
         explanation:
-          de: "Text A ist eine Quelle, denn er stammt aus der Zeit. Text B ist eine Darstellung, denn er wurde später darüber geschrieben."
-          en: "Text A is a source, because it comes from the time. Text B is an account, because it was written about it later."
+          de: "Text A ist eine Quelle, weil er aus Caesars Zeit stammt. Text B ist eine Darstellung: Jemand hat ihn viel später über diese Zeit geschrieben."
+          en: "Text A is a source, because it comes from Caesar's time. Text B is an account: somebody wrote it about that time much later."
   - type: section
     id: erklaerung
     title:
@@ -97,13 +97,17 @@ blocks:
       - type: text
         text:
           de: |
-            Eine **Quelle** stammt aus der Zeit, über die wir etwas erfahren wollen. Eine **Darstellung** wurde später geschrieben und erzählt über die Zeit, zum Beispiel ein Schulbuch, ein Film oder ein Text im Museum. Darstellungen stützen sich auf Quellen.
+            Eine **Quelle** stammt aus der Zeit, über die wir etwas erfahren wollen. Eine **Darstellung** entstand erst später und erzählt über diese Zeit, zum Beispiel ein Schulbuch, ein Film oder ein Text im Museum. Wer eine Darstellung macht, war meist nicht dabei. Deshalb stützt sie sich auf Quellen.
 
-            Bei jeder Quelle stellst du dir die Fragen der **Quellenlupe**. Du schreibst die Antworten auf ein Kärtchen. Hier das Kärtchen zu Caesars Satz:
+            Auch eine Quelle kann einseitig sein, weil ein Mensch mit eigenen Zielen sie gemacht hat. Deshalb stellst du an jede Quelle die Fragen der **Quellenlupe** und schreibst die Antworten auf ein Kärtchen.
+
+            Was wissen wir über Caesars Satz? Das Kärtchen beantwortet die Fragen.
           en: |
-            A **source** comes from the time we want to learn about. An **account** was written later and tells about the time, for example a textbook, a film or a text in a museum. Accounts are based on sources.
+            A **source** comes from the time we want to learn about. An **account** was made later and tells about that time, for example a textbook, a film or a text in a museum. The people who make an account were usually not there. That is why an account is based on sources.
 
-            For every source you ask the questions of the **source lens**. You write the answers on a card. Here is the card for Caesar's sentence:
+            A source can be one-sided too, because a person with their own aims made it. So you ask the questions of the **source lens** about every source and write the answers on a card.
+
+            What do we know about Caesar's sentence? The card answers the questions.
       - type: table
         caption:
           de: Quellenkärtchen zu Caesars Satz
@@ -129,13 +133,13 @@ blocks:
             - { de: "Für Leserinnen und Leser in Rom", en: "For readers in Rome" }
           - - { de: "Warum?", en: "Why?" }
             - {
-                de: "Caesar wollte wahrscheinlich seine Taten bekannt machen und in Rom gut dastehen.",
-                en: "Caesar probably wanted to make his deeds known and to look good in Rome.",
+                de: "Caesar wollte wahrscheinlich, dass man in Rom von seinen Taten erfährt und gut über ihn denkt.",
+                en: "Caesar probably wanted people in Rome to hear about his deeds and to think well of him.",
               }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional source?" }
             - {
-                de: "Tradition: absichtlich geschrieben (mehr dazu auf der nächsten Seite)",
-                en: "Intentional: written on purpose (more on the next page)",
+                de: "Tradition, also mit Absicht für andere und für später geschrieben (mehr dazu auf der nächsten Seite)",
+                en: "Intentional source: written on purpose for others and for later (more on the next page)",
               }
       - type: definition
         term: { de: Darstellung, en: Account (secondary source) }
@@ -156,34 +160,37 @@ blocks:
       - type: multiple-choice
         id: quelle-sortieren
         text:
-          de: "Du erforschst das Leben in einer Stadt im Jahr 1930. Was davon ist eine Quelle? Wähle alle."
-          en: "You are studying life in a town in 1930. Which of these is a source? Choose all."
+          de: "Du erforschst, wie man 1930 in einer Stadt lebte. Was davon ist eine Quelle für diese Zeit? Wähle alle."
+          en: "You are studying how people lived in a town in 1930. Which of these is a source for that time? Choose all."
         options:
           - text: { de: Ein Foto vom Markt aus dem Jahr 1930, en: A photo of the market from 1930 }
             correct: true
-            info: { de: "Es stammt aus der Zeit selbst.", en: "It comes from the time itself." }
+            info: { de: "Das Foto stammt aus der Zeit selbst.", en: "The photo comes from the time itself." }
           - text: { de: "Ein Brief, den ein Händler 1930 schrieb", en: "A letter that a trader wrote in 1930" }
             correct: true
-            info: { de: "Auch er stammt aus der Zeit.", en: "It also comes from the time." }
+            info: { de: "Auch der Brief stammt aus der Zeit.", en: "The letter also comes from the time." }
           - text: { de: Ein Geschichtsbuch von 2020 über die Stadt, en: A history book from 2020 about the town }
             correct: false
             info:
               {
-                de: "Es wurde später geschrieben. Das ist eine Darstellung.",
-                en: "It was written later. That is an account.",
+                de: "Das Buch entstand viel später. Deshalb ist es eine Darstellung.",
+                en: "The book was written much later. So it is an account.",
               }
           - text: { de: Ein Film von 2015 über das Leben damals, en: A film from 2015 about life back then }
             correct: false
             info:
-              { de: "Er wurde später gedreht. Das ist eine Darstellung.", en: "It was made later. That is an account." }
+              {
+                de: "Der Film entstand viel später. Deshalb ist er eine Darstellung.",
+                en: "The film was made much later. So it is an account.",
+              }
         explanation:
-          de: "Die Frage ist immer: Wann ist es entstanden? Aus der Zeit selbst: Quelle. Später darüber: Darstellung."
-          en: "The question is always: When was it made? From the time itself: source. Later about it: account."
+          de: "Frage dich immer: Wann ist es entstanden? Stammt es aus der Zeit selbst, ist es eine Quelle. Berichtet es später darüber, ist es eine Darstellung."
+          en: "Always ask: When was it made? If it comes from the time itself, it is a source. If it tells about that time later, it is an account."
       - type: single-choice
         id: quelle-darstellung-wahr
         text:
-          de: "Ein erfundener Stadtschreiber berichtet 1600, der Rat der Stadt habe nie einen Fehler gemacht. Wie gehst du mit dieser Quelle um?"
-          en: "An invented town clerk reports in 1600 that the town council never made a mistake. How do you deal with this source?"
+          de: "Ein erfundener Stadtschreiber arbeitet für den Rat, der die Stadt regiert. 1600 schreibt er, der Rat habe nie einen Fehler gemacht. Wie gehst du mit dieser Quelle um?"
+          en: "An invented town clerk works for the council that runs the town. In 1600 he writes that the council never made a mistake. How do you deal with this source?"
         options:
           - text:
               {
@@ -193,8 +200,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Die Quellenlupe hilft: Wer? Für wen? Warum? Dann vergleichst du mit anderen Quellen.",
-                en: "The source lens helps: Who? For whom? Why? Then you compare with other sources.",
+                de: "Vielleicht wollte er dem Rat gefallen. Deshalb fragst du: Wer? Für wen? Warum? Dann vergleichst du mit anderen Quellen.",
+                en: "Perhaps he wanted to please the council. So you ask: Who? For whom? Why? Then you compare with other sources.",
               }
           - text:
               {
@@ -204,8 +211,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Auch wer dabei war, sieht aus seiner Sicht und will etwas erreichen.",
-                en: "Even somebody who was there sees from their point of view and wants something.",
+                de: "Auch wer dabei war, sieht nur aus seiner Sicht. Oft will er mit seinem Text etwas erreichen.",
+                en: "Even somebody who was there sees things from their own point of view. Often they want to achieve something with their text.",
               }
           - text:
               {
@@ -226,9 +233,9 @@ blocks:
             correct: false
             info:
               {
-                de: "Er schrieb 1600 über seine eigene Zeit. Das macht den Text zur Quelle für diese Zeit.",
-                en: "He wrote in 1600 about his own time. That makes the text a source for that time.",
+                de: "Er schrieb 1600 über seine eigene Zeit. Deshalb ist sein Text eine Quelle für diese Zeit.",
+                en: "He wrote in 1600 about his own time. That is why his text is a source for that time.",
               }
         explanation:
-          de: "Jede Quelle hat einen Verfasser mit einer Sicht. Darum fragst du nach Wer, Für wen und Warum und vergleichst."
-          en: "Every source has an author with a point of view. That is why you ask Who, For whom and Why and compare."
+          de: "Hinter jeder Quelle stehen Menschen mit ihrer eigenen Sicht. Deshalb fragst du: Wer? Für wen? Warum? Und du vergleichst."
+          en: "Behind every source there are people with their own point of view. That is why you ask: Who? For whom? Why? And you compare."

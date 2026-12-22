@@ -16,9 +16,13 @@ blocks:
       - type: text
         text:
           de: |
-            Die Geschichte der Menschen ist sehr lang. Darum teilen Historikerinnen und Historiker sie in Abschnitte ein. Ein solcher Abschnitt heißt **Epoche**. Hier siehst du die vier Epochen, die du in diesem Werkzeugkasten brauchst. Der hervorgehobene Balken zeigt die Antike.
+            Die Geschichte der Menschen ist sehr lang. Damit sie den Überblick behalten, teilen Historikerinnen und Historiker, also Menschen, die Geschichte erforschen, sie in Abschnitte ein. Ein solcher Abschnitt heißt **Epoche**.
+
+            Welche vier Epochen brauchst du in diesem Werkzeugkasten, und wo liegt die Antike, die Zeit der alten Griechen und Römer? Das zeigt der Zeitstrahl, eine Linie, auf der links das Frühere und rechts das Spätere steht. Der Balken darunter markiert die Antike. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
           en: |
-            The history of people is very long. That is why historians divide it into sections. Such a section is called a **period** (or *epoch*). Here you see the four periods you need in this toolbox. The marked bar shows Ancient times.
+            The history of people is very long. To keep track of it, historians, the people who study history, divide it into sections. Such a section is called a **period** (or *epoch*).
+
+            Which four periods do you need in this toolbox, and where are Ancient times, the time of the old Greeks and Romans? The timeline shows that: a line with earlier things on the left and later things on the right. The bar below it marks Ancient times. **BC** means before Christ, that is before the birth of Christ.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -46,19 +50,19 @@ blocks:
       - type: single-choice
         id: epochen-antike
         text:
-          de: "Ein Buch ordnet das Jahr 476 der Antike zu, ein anderes dem Mittelalter. Wie erklärst du das?"
-          en: "One book puts the year 476 into Ancient times, another into the Middle Ages. How do you explain that?"
+          de: "Eine Epoche ist ein großer Abschnitt der Geschichte. Ein Buch zählt das Jahr 476 zur Epoche Antike, ein anderes zum Mittelalter. Wie erklärst du das?"
+          en: "A period is a big section of history. One book puts the year 476 into the period of Ancient times, another into the Middle Ages. How do you explain that?"
         options:
           - text:
               {
-                de: "Das Jahr liegt an der Grenze, und Bücher setzen die Grenze ungefähr.",
-                en: "The year lies at the limit, and books set the limit roughly.",
+                de: "Das Jahr liegt nahe an der Grenze, und die ist nur ungefähr.",
+                en: "The year lies close to the limit, and the limit is only rough.",
               }
             correct: true
             info:
               {
-                de: "Epochengrenzen sind Ordnungsvorschläge. Rund um 500 setzen Bücher sie unterschiedlich.",
-                en: "Period limits are suggestions for ordering. Around AD 500 books set them differently.",
+                de: "Die Grenzen zwischen Epochen sind nur Vorschläge, um Ordnung zu schaffen. Deshalb setzen Bücher die Grenze rund um das Jahr 500 verschieden.",
+                en: "The limits between periods are only suggestions for putting things in order. So books set the limit around AD 500 differently.",
               }
           - text:
               {
@@ -79,8 +83,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Jahre werden nicht verschoben. Die Epochen sind es, die man verschieden einteilt.",
-                en: "Years are not moved. It is the periods that are divided differently.",
+                de: "Jahre werden nicht verschoben. Verschieden ist nur, wie man die Epochen einteilt.",
+                en: "Years are not moved. What differs is only how people divide the periods.",
               }
           - text:
               {
@@ -90,12 +94,12 @@ blocks:
             correct: false
             info:
               {
-                de: "Den Zeitstrahl zeichnen wir heute. Das Jahr selbst ist klar.",
-                en: "We draw the timeline today. The year itself is clear.",
+                de: "Den Zeitstrahl zeichnen wir heute. Unklar ist nicht das Jahr, sondern nur, zu welcher Epoche man es zählt.",
+                en: "We draw the timeline today. The year is clear; only the period you count it in is not.",
               }
         explanation:
-          de: "Die Grenze zwischen Antike und Mittelalter liegt um 500. Ob 476 noch Antike oder schon Mittelalter ist, ist eine Frage der Einteilung."
-          en: "The limit between Ancient times and the Middle Ages lies around AD 500. Whether 476 is still Ancient times or already the Middle Ages is a question of how you divide."
+          de: "Die Grenze zwischen Antike und Mittelalter liegt um das Jahr 500. Ob 476 noch zur Antike oder schon zum Mittelalter gehört, hängt davon ab, wie man einteilt."
+          en: "The limit between Ancient times and the Middle Ages lies around AD 500. Whether 476 still belongs to Ancient times or already to the Middle Ages depends on how you divide."
   - type: section
     id: erklaerung
     title:
@@ -104,12 +108,12 @@ blocks:
     blocks:
       - type: table
         caption:
-          de: Die vier Epochen, ungefähr
-          en: The four periods, roughly
+          de: Wann begann und endete jede der vier Epochen ungefähr, und woran macht man die Grenze fest?
+          en: When did each of the four periods roughly begin and end, and what marks its limit?
         header:
           - { de: Epoche, en: Period }
           - { de: Zeit, en: Time }
-          - { de: Grenze, en: Limit }
+          - { de: Grenze am Ende, en: Limit at the end }
         rows:
           - - { de: Urgeschichte, en: Prehistory }
             - { de: bis etwa 3000 v. Chr., en: until about 3000 BC }
@@ -129,14 +133,18 @@ blocks:
       - type: text
         text:
           de: |
-            Die Grenzen sind **ungefähr**. Es gibt kein Jahr, in dem plötzlich alle Menschen im Mittelalter statt in der Antike lebten. Auch Bücher und Länder setzen die Grenzen manchmal etwas anders. Die Einteilung stammt aus der europäischen Geschichte. Epochen sind eine Ordnung, die Menschen später erfunden haben.
+            Die Grenzen zwischen den Epochen sind nur **ungefähr**. Denn das Leben änderte sich nicht an einem Tag: Es gibt kein Jahr, in dem plötzlich alle Menschen im Mittelalter statt in der Antike lebten. Deshalb setzen Bücher und Länder die Grenzen manchmal etwas anders.
+
+            Die Epochen sind eine Ordnung, die Menschen erst später erfunden haben, um den Überblick zu behalten. Diese Einteilung stammt aus der europäischen Geschichte.
           en: |
-            The limits are **rough**. There is no year in which all people suddenly lived in the Middle Ages instead of Ancient times. Books and countries also draw the limits a little differently. The division comes from European history. Periods are an order that people thought up later.
+            The limits between the periods are only **rough**. Life did not change in one day: there is no year in which all people suddenly lived in the Middle Ages instead of Ancient times. That is why books and countries sometimes draw the limits a little differently.
+
+            Periods are an order that people only thought up later, to keep track. This way of dividing comes from European history.
       - type: definition
         term: { de: Epoche, en: Period (epoch) }
         explanation:
-          de: Ein großer Abschnitt der Geschichte mit einem Namen, zum Beispiel Mittelalter.
-          en: A big section of history with a name, for example the Middle Ages.
+          de: Ein großer Abschnitt der Geschichte mit einem eigenen Namen, zum Beispiel das Mittelalter.
+          en: A big section of history with its own name, for example the Middle Ages.
       - type: definition
         term: { de: Urgeschichte, en: Prehistory }
         explanation:
@@ -158,8 +166,8 @@ blocks:
       - type: definition
         term: { de: Antike, en: Ancient times }
         explanation:
-          de: Die Zeit der alten Hochkulturen, der Griechen und der Römer.
-          en: The time of the old high cultures, the Greeks and the Romans.
+          de: Die Zeit der ersten großen Reiche mit Städten und Schrift, später auch der Griechen und der Römer.
+          en: The time of the first big states with towns and writing, and later of the Greeks and the Romans.
       - type: definition
         term: { de: Mittelalter, en: Middle Ages }
         explanation:
@@ -183,7 +191,11 @@ blocks:
           en: "Match each event to its period."
         pairs:
           - {
-              left: { de: "Die Pest erreicht Europa um 1350", en: "The plague reaches Europe about 1350" },
+              left:
+                {
+                  de: "Die Pest, eine gefährliche Seuche, erreicht Europa um 1350",
+                  en: "The plague, a dangerous disease, reaches Europe about 1350",
+                },
               right: { de: Mittelalter, en: Middle Ages },
             }
           - {
@@ -203,8 +215,8 @@ blocks:
               right: { de: Urgeschichte, en: Prehistory },
             }
         explanation:
-          de: "Die Pest um 1350 liegt vor der Grenze um 1500, also im Mittelalter. 1989 ist nach 1500: Neuzeit. 2600 v. Chr. liegt nach 3000 v. Chr.: Antike. Vor 20 000 Jahren gab es noch keine Schrift."
-          en: "The plague about 1350 lies before the limit around 1500, so in the Middle Ages. 1989 is after 1500: Modern times. 2600 BC is after 3000 BC: Ancient times. 20 000 years ago there was no writing yet."
+          de: "Die Pest um 1350 kam vor der Grenze um 1500, also im Mittelalter. 1989 liegt nach 1500 und gehört deshalb zur Neuzeit. 2600 v. Chr. ist später als 3000 v. Chr. und gehört deshalb zur Antike. Vor 20 000 Jahren gab es noch keine Schrift, deshalb ist das Urgeschichte."
+          en: "The plague about 1350 came before the limit around 1500, so it belongs to the Middle Ages. 1989 is after 1500, so it belongs to Modern times. 2600 BC is later than 3000 BC, so it belongs to Ancient times. 20 000 years ago there was no writing yet, so that is Prehistory."
   - type: section
     id: urteil
     title:
@@ -214,9 +226,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Wie kann ich ordnen, wann etwas war?** Du hast jetzt Werkzeuge dafür. Welche helfen dir, und warum?
+            **Leitfrage: Wie kann ich ordnen, wann etwas war?** Du kennst jetzt Werkzeuge dafür. Welche helfen dir, und warum?
           en: |
-            **Key question: How can I put things in order of when they happened?** Now you have tools for it. Which ones help you, and why?
+            **Key question: How can I put things in order of when they happened?** Now you know tools for this. Which ones help you, and why?
       - type: multiple-choice
         id: urteil-zeit-belege
         text:
@@ -227,15 +239,15 @@ blocks:
             correct: true
             info:
               {
-                de: "Sie sagen genau, wann etwas war, und lassen dich Abstände rechnen.",
-                en: "They say exactly when something was and let you work out gaps.",
+                de: "Sie sagen genau, wann etwas war. Deshalb kannst du mit ihnen Abstände ausrechnen.",
+                en: "They say exactly when something was. So you can use them to work out gaps.",
               }
           - text: { de: Jahrhunderte, en: Centuries }
             correct: true
             info:
               {
-                de: "Sie fassen 100 Jahre zusammen, wenn du das Jahr nicht genau weißt.",
-                en: "They group 100 years together when you do not know the exact year.",
+                de: "Ein Jahrhundert fasst 100 Jahre zusammen. Das hilft, wenn du das Jahr nicht genau weißt.",
+                en: "A century groups 100 years together. That helps when you do not know the exact year.",
               }
           - text: { de: Der Zeitstrahl, en: The timeline }
             correct: true
@@ -244,8 +256,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Sie geben große Abschnitte, in die du Ereignisse einsortierst.",
-                en: "They give big sections into which you sort events.",
+                de: "Sie sind große Abschnitte, in die du Ereignisse einsortieren kannst.",
+                en: "They are big sections into which you can sort events.",
               }
           - text:
               {
@@ -255,12 +267,12 @@ blocks:
             correct: false
             info:
               {
-                de: "Ein Buch erzählt oft nicht in der Reihenfolge der Zeit. Entscheidend sind die Jahre.",
-                en: "A book often does not tell events in the order of time. What counts are the years.",
+                de: "Ein Buch erzählt oft nicht in der Reihenfolge der Zeit. Deshalb musst du auf die Jahre achten.",
+                en: "A book often does not tell events in the order of time. So you have to look at the years.",
               }
         explanation:
-          de: "Jahreszahlen, Jahrhunderte, Zeitstrahl und Epochen ordnen Ereignisse. Die Erzählreihenfolge eines Buchs gehört nicht dazu."
-          en: "Years, centuries, timeline and periods put events in order. The order a book tells things in does not belong to them."
+          de: "Mit Jahreszahlen, Jahrhunderten, Zeitstrahl und Epochen kannst du Ereignisse ordnen. Die Reihenfolge, in der ein Buch erzählt, hilft dabei nicht sicher."
+          en: "With years, centuries, the timeline and periods you can put events in order. The order in which a book tells things is not a safe help."
       - type: single-choice
         id: urteil-zeit-art
         text:
@@ -275,8 +287,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Es gibt kein Datum, an dem sich das Leben plötzlich änderte.",
-                en: "There is no date on which life suddenly changed.",
+                de: "Es gibt keinen Tag, an dem sich das Leben aller Menschen plötzlich änderte.",
+                en: "There is no day on which everybody's life suddenly changed.",
               }
           - text:
               {
@@ -286,8 +298,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Ein rundes Jahr wie 500 ist eine Näherung und keine Rechnung.",
-                en: "A round year like 500 is an approximation, not a calculation.",
+                de: "Ein rundes Jahr wie 500 ist nur ungefähr gemeint und nicht berechnet.",
+                en: "A round year like 500 is only meant roughly; nobody worked it out.",
               }
           - text:
               {
@@ -297,12 +309,12 @@ blocks:
             correct: false
             info:
               {
-                de: "Epochen sind ein Ordnungsvorschlag, kein Naturgesetz.",
+                de: "Epochen sind nur ein Vorschlag, um Ordnung zu schaffen, und kein Naturgesetz.",
                 en: "Periods are a way of ordering, not a law of nature.",
               }
         explanation:
-          de: "Die Jahre 500 und 1500 sind runde Näherungen. Sie helfen beim Ordnen, mehr nicht."
-          en: "The years 500 and 1500 are round approximations. They help with ordering, nothing more."
+          de: "Die Jahre 500 und 1500 sind runde, ungefähre Zahlen. Sie sollen dir nur beim Ordnen helfen."
+          en: "The years 500 and 1500 are round, rough numbers. They are only there to help you put things in order."
   - type: section
     id: heute
     title:
@@ -312,6 +324,6 @@ blocks:
       - type: text
         text:
           de: |
-            Zeitleisten begegnen dir überall: im Kalender, im Stundenplan, auf Fotos, die nach Datum sortiert sind. Wenn du nächstes Mal ein Datum liest, frag dich: Wo liegt das auf dem Strahl, und was war davor?
+            Dinge nach der Zeit zu ordnen, begegnet dir überall: im Kalender, im Stundenplan oder bei Fotos, die nach Datum sortiert sind. Wenn du das nächste Mal ein Datum liest, frag dich: Wo liegt es auf dem Zeitstrahl, und was war davor?
           en: |
-            Timelines are everywhere: in a calendar, in a school timetable, in photos sorted by date. Next time you read a date, ask yourself: Where is that on the line, and what came before?
+            You meet things put in order of time everywhere: in a calendar, in a school timetable or in photos sorted by date. Next time you read a date, ask yourself: Where is it on the timeline, and what came before?

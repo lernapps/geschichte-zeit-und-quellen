@@ -16,39 +16,53 @@ blocks:
       - type: text
         text:
           de: |
-            Mias Oma hat einen alten Einkaufszettel in einem Buch gefunden. Mia und ihre Oma sind erfunden. Der Zettel war nie für später gedacht. Er ist nur übrig geblieben. In der Familie liegt aber auch eine Chronik, die der Urgroßvater für seine Enkel geschrieben hat. Was ist der Unterschied?
+            Mias Oma hat in einem Buch einen alten Einkaufszettel gefunden. Mia und ihre Familie sind erfunden. Den Zettel hatte jemand geschrieben, um beim Einkaufen nichts zu vergessen. An später dachte dabei niemand. Er ist nur zufällig übrig geblieben.
+
+            In der Familie gibt es auch eine Chronik, also einen Bericht über die Ereignisse vieler Jahre. Der Urgroßvater hat sie geschrieben, damit seine Enkel erfahren, was er erlebt hat. Beides sind **Quellen**, weil wir daraus etwas über früher erfahren. Was ist der Unterschied?
           en: |
-            Mia's gran found an old shopping list in a book. Mia and her gran are invented. The list was never meant for later. It just survived. In the family there is also a chronicle that the great-grandfather wrote for his grandchildren. What is the difference?
+            Mia's gran found an old shopping list in a book. Mia and her family are invented. Somebody wrote the list so as not to forget anything when shopping. Nobody was thinking about later times. The list just happened to survive.
+
+            The family also has a chronicle, a report of what happened over many years. The great-grandfather wrote it so that his grandchildren would learn what he had lived through. Both are **sources**, because we learn something about the past from them. What is the difference?
   - type: section
     id: erklaerung
     title:
       de: Überrest und Tradition
-      en: Überrest and Tradition
+      en: Unintentional and intentional sources
     blocks:
       - type: text
         text:
           de: |
-            Ein **Überrest** ist eine Quelle, die zufällig erhalten ist: ein Einkaufszettel, eine Scherbe, ein Knochen im Abfall. Niemand wollte damit etwas für später sagen.
+            Ein **Überrest** ist eine Quelle, die zufällig erhalten ist, zum Beispiel ein Einkaufszettel, eine Scherbe oder ein Knochen im Abfall. Niemand wollte damit den Menschen später etwas sagen.
 
-            Eine **Tradition** (auch **Überlieferung**) ist eine Quelle, die jemand **mit Absicht** für spätere Zeiten gemacht hat: eine Chronik, eine Inschrift auf einem Denkmal, ein Lebensbericht.
+            Eine **Tradition** (auch **Überlieferung**) ist eine Quelle, die jemand **mit Absicht** für spätere Zeiten gemacht hat, zum Beispiel eine Chronik, eine Inschrift auf einem Denkmal oder ein Bericht über das eigene Leben.
 
-            Beide sind wertvoll. Ein Überrest ist oft weniger auf Wirkung angelegt, weil er nichts beweisen will. Eine Tradition sagt dir, was jemand die Nachwelt wissen lassen wollte. Darum fragst du bei ihr besonders: **Warum** wurde das geschrieben?
+            Beide Arten sind wertvoll. Wer einen Überrest hinterließ, wollte die Menschen später nicht beeindrucken. Deshalb ist ein Überrest oft weniger geschönt.
+
+            Eine Tradition zeigt dir, was jemand die Nachwelt, also die Menschen später, wissen lassen wollte. Vielleicht wollte der Verfasser gut dastehen und hat manches weggelassen. Deshalb fragst du bei ihr besonders: **Warum** wurde sie gemacht?
           en: |
-            An **Überrest** (unintentional source) is a source that survived by chance: a shopping list, a pot shard, a bone in a rubbish heap. Nobody wanted to say something to later times with it.
+            An **unintentional source** is a source that survived by chance, for example a shopping list, a piece of a broken pot or a bone in a rubbish heap. Nobody wanted to tell later people anything with it.
 
-            A **Tradition** (intentional source, also called a handed-down source) is a source that somebody made **on purpose** for later times: a chronicle, an inscription on a monument, an account of a life.
+            An **intentional source** is a source that somebody made **on purpose** for later times, for example a chronicle, an inscription on a monument or the story of their own life.
 
-            Both are valuable. An Überrest is often less made for effect, because it does not want to prove anything. A Tradition tells you what somebody wanted future people to know. That is why you ask especially: **Why** was this written?
+            Both types are valuable. The person who left an unintentional source behind did not want to impress later people. That is why such a source is often less polished to look good.
+
+            An intentional source shows you what somebody wanted future people to know. Perhaps the writer wanted to look good and left some things out. So with these sources you ask above all: **Why** was it made?
       - type: definition
-        term: { de: Überrest, en: Überrest (unintentional source) }
+        term: { de: Überrest, en: Unintentional source }
         explanation:
           de: Eine Quelle, die zufällig erhalten ist und nicht für die Nachwelt gemacht wurde.
           en: A source that survived by chance and was not made for the future.
       - type: definition
-        term: { de: Tradition (Überlieferung), en: Tradition (intentional source) }
+        term: { de: Tradition (Überlieferung), en: Intentional source }
         explanation:
           de: Eine Quelle, die jemand mit Absicht für spätere Zeiten gemacht hat.
           en: A source that somebody made on purpose for later times.
+      - type: text
+        text:
+          de: |
+            Ist eine Scherbe ein Überrest oder eine Tradition? Das klärt ein Kärtchen mit den Fragen der **Quellenlupe**. So heißen die Fragen, die du an jede Quelle stellst: Was? Wer? Wann? Für wen? Warum?
+          en: |
+            Is a pot shard an unintentional or an intentional source? A card with the questions of the **source lens** shows it. These are the questions you ask of every source: What? Who? When? For whom? Why?
       - type: table
         caption:
           de: Quellenkärtchen zu einer Scherbe (erfundenes Beispiel)
@@ -59,17 +73,17 @@ blocks:
         rowHeaders: true
         rows:
           - - { de: "Was?", en: "What?" }
-            - { de: "Scherbe eines Tontopfs aus der Übungsgrabung", en: "Shard of a clay pot from the practice dig" }
+            - { de: "Scherbe eines Tontopfs aus einer Übungsgrabung", en: "Shard of a clay pot from a practice dig" }
           - - { de: "Wer?", en: "Who?" }
-            - { de: "unbekannt, ein Töpfer", en: "unknown, a potter" }
+            - { de: "ein Töpfer, Name unbekannt", en: "a potter, name unknown" }
           - - { de: "Wann?", en: "When?" }
-            - { de: "unbekannt, muss bestimmt werden", en: "unknown, has to be worked out" }
+            - { de: "noch unbekannt, muss man herausfinden", en: "not known yet, has to be worked out" }
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für den Haushalt, der den Topf benutzte", en: "For the household that used the pot" }
           - - { de: "Warum?", en: "Why?" }
             - { de: "Zum Kochen und Aufbewahren", en: "For cooking and storing" }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional?" }
-            - { de: "Überrest: nie für die Nachwelt gemacht", en: "Unintentional: never made for the future" }
+          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional source?" }
+            - { de: "Überrest: nie für die Nachwelt gemacht", en: "Unintentional source: never made for later times" }
   - type: section
     id: uebung
     title:
@@ -79,57 +93,57 @@ blocks:
       - type: multiple-choice
         id: ueberrest-auswahl
         text:
-          de: "Welche dieser Quellen sind Überreste? Wähle alle."
-          en: "Which of these sources are Überreste (unintentional)? Choose all."
+          de: "Welche dieser Quellen sind Überreste, also nur zufällig erhalten? Wähle alle."
+          en: "Which of these are unintentional sources? Choose all."
         options:
           - text: { de: Eine Scherbe aus einem Müllhaufen, en: A shard from a rubbish heap }
             correct: true
             info:
               {
-                de: "Wer Müll wegwirft, denkt nicht an die Nachwelt.",
-                en: "Whoever throws away rubbish does not think of the future.",
+                de: "Wer Müll wegwirft, will damit niemandem später etwas sagen.",
+                en: "People who throw away rubbish do not want to tell later people anything with it.",
               }
           - text: { de: Ein Einkaufszettel in einem alten Buch, en: A shopping list in an old book }
             correct: true
             info:
               {
-                de: "Er war für den Einkauf gedacht, nicht für später.",
-                en: "It was meant for shopping, not for later.",
+                de: "Er sollte beim Einkaufen helfen. An später dachte dabei niemand.",
+                en: "It was meant to help with the shopping. Nobody was thinking about later.",
               }
           - text:
               { de: "Die Chronik einer Stadt, die ein Mönch schrieb", en: "A chronicle of a town that a monk wrote" }
             correct: false
             info:
               {
-                de: "Eine Chronik wird geschrieben, damit spätere Leser sie lesen. Das ist eine Tradition.",
-                en: "A chronicle is written so that later readers read it. That is a Tradition.",
+                de: "Der Mönch schrieb, damit man auch später von den Ereignissen weiß. Deshalb ist die Chronik eine Tradition.",
+                en: "The monk wrote so that people would still know about the events later. So the chronicle is an intentional source.",
               }
           - text: { de: Eine Inschrift auf einem Siegesdenkmal, en: An inscription on a victory monument }
             correct: false
             info:
               {
-                de: "Sie soll an einen Sieg erinnern. Das ist eine Tradition.",
-                en: "It is meant to remember a victory. That is a Tradition.",
+                de: "Die Inschrift soll auch später noch an den Sieg erinnern. Deshalb ist sie eine Tradition.",
+                en: "The inscription is meant to remind people of the victory, even later. So it is an intentional source.",
               }
         explanation:
           de: "Frage dich: Hat jemand das mit Absicht für spätere Zeiten gemacht? Wenn nein, ist es ein Überrest."
-          en: "Ask yourself: Did somebody make this on purpose for later times? If not, it is an Überrest."
+          en: "Ask yourself: Did somebody make this on purpose for later times? If not, it is an unintentional source."
       - type: single-choice
         id: ueberrest-tradition-wahr
         text:
-          de: "Eine Inschrift lobt einen König als den größten Sieger aller Zeiten. Wie liest du sie als Tradition?"
-          en: "An inscription praises a king as the greatest winner of all time. How do you read it as a Tradition?"
+          de: "Eine Inschrift auf einem Denkmal lobt einen König als den größten Sieger aller Zeiten. Wie gehst du mit ihr um?"
+          en: "An inscription on a monument praises a king as the greatest winner of all time. How do you deal with it?"
         options:
           - text:
               {
-                de: "Sie zeigt, wie der König gesehen werden wollte. Ich prüfe sie mit anderen Quellen.",
-                en: "It shows how the king wanted to be seen. I check it against other sources.",
+                de: "Sie zeigt, wie der König wirken sollte. Ich prüfe das nach.",
+                en: "It shows how the king was meant to look. I check that.",
               }
             correct: true
             info:
               {
-                de: "Eine Tradition entsteht mit Absicht. Darum fragst du, was sie erreichen soll.",
-                en: "A Tradition is made with a purpose. So you ask what it is meant to achieve.",
+                de: "Die Inschrift ist eine Tradition: Sie zeigt, wie man den König sehen sollte. Ob das stimmt, musst du prüfen.",
+                en: "The inscription is an intentional source: it shows how people were meant to see the king. You have to check if that is true.",
               }
           - text:
               {
@@ -139,57 +153,57 @@ blocks:
             correct: false
             info:
               {
-                de: "Stein hält lange, sagt aber nichts über Wahrheit.",
-                en: "Stone lasts long, but says nothing about truth.",
+                de: "Stein hält lange. Deshalb muss noch nicht wahr sein, was darauf steht.",
+                en: "Stone lasts a long time. That does not mean that what is written on it is true.",
               }
           - text: { de: "Sie ist wertlos, denn sie übertreibt.", en: "It is worthless, because it exaggerates." }
             correct: false
             info:
               {
-                de: "Auch Übertreibung verrät etwas: Sie zeigt, was der Auftraggeber wollte.",
-                en: "Even exaggeration tells something: it shows what the client wanted.",
+                de: "Auch eine Übertreibung verrät etwas: Sie zeigt, was der Auftraggeber wollte, also wer die Inschrift bestellt hat.",
+                en: "Even an exaggeration tells us something: it shows what the person who ordered the inscription wanted.",
               }
           - text:
               {
-                de: "Sie ist ein Überrest, denn sie ist heute noch zufällig da.",
-                en: "It is an Überrest, because it happens to still be there today.",
+                de: "Sie ist ein Überrest, denn sie ist heute noch da.",
+                en: "It is an unintentional source, because it is still there today.",
               }
             correct: false
             info:
               {
-                de: "Sie wurde mit Absicht für spätere Zeiten gemacht. Das macht sie zur Tradition.",
-                en: "It was made on purpose for later times. That makes it a Tradition.",
+                de: "Sie wurde mit Absicht für spätere Zeiten gemacht. Deshalb ist sie eine Tradition.",
+                en: "It was made on purpose for later times. That is why it is an intentional source.",
               }
         explanation:
-          de: "Eine Tradition erzählt, was jemand die Nachwelt wissen lassen wollte. Sie braucht den prüfenden Blick."
-          en: "A Tradition tells what somebody wanted future people to know. It needs a checking eye."
+          de: "Eine Tradition zeigt, was jemand die Nachwelt wissen lassen wollte. Deshalb musst du sie prüfen."
+          en: "An intentional source shows what somebody wanted future people to know. That is why you have to check it."
       - type: single-choice
         id: ueberrest-heft
         text:
-          de: "Mia findet das Hausaufgabenheft ihrer Oma. Es sollte nie für später aufgehoben werden. Welche Aussage stimmt?"
-          en: "Mia finds her gran's homework book. It was never meant to be kept for later. Which statement is right?"
+          de: "Mia findet das alte Hausaufgabenheft ihrer Oma. Oma wollte damit nur ihre Aufgaben merken, nicht später davon erzählen. Welche Aussage stimmt?"
+          en: "Mia finds her gran's old homework diary. Gran only wanted to remember her tasks, not to tell later people about them. Which statement is right?"
         options:
           - text:
               {
-                de: "Es ist ein Überrest: nie für die Nachwelt gedacht, aber es erzählt von früher.",
-                en: "It is an Überrest: never meant for the future, but it tells about the past.",
+                de: "Es ist ein Überrest, denn es blieb zufällig erhalten.",
+                en: "It is an unintentional source, because it survived by chance.",
               }
             correct: true
             info:
               {
-                de: "Ein Überrest ist zufällig erhalten. Genau das trifft auf das Heft zu.",
-                en: "An Überrest survived by chance. That is exactly true of the book.",
+                de: "Das Heft war nie für die Nachwelt gedacht. Trotzdem erzählt es von früher.",
+                en: "The diary was never meant for later people. It still tells us about the past.",
               }
           - text:
               {
-                de: "Es ist eine Tradition, denn es ist bis heute erhalten.",
-                en: "It is a Tradition, because it has survived until today.",
+                de: "Es ist eine Tradition, denn es ist heute noch da.",
+                en: "It is an intentional source, because it is still there today.",
               }
             correct: false
             info:
               {
-                de: "Erhalten ist es zufällig. Eine Tradition wird dafür gemacht.",
-                en: "It survived by chance. A Tradition is made for it.",
+                de: "Das Heft ist nur zufällig noch da. Eine Tradition macht man mit Absicht für später.",
+                en: "The diary is only there by chance. An intentional source is made on purpose for later.",
               }
           - text:
               {
@@ -199,20 +213,20 @@ blocks:
             correct: false
             info:
               {
-                de: "Gerade Überreste sind wichtige Quellen, weil sie nichts beweisen wollen.",
-                en: "Überreste are important sources precisely because they do not want to prove anything.",
+                de: "Auch Überreste sind wichtige Quellen. Sie sind wertvoll, weil sie die Menschen später nicht beeindrucken wollen.",
+                en: "Unintentional sources are important too. They are valuable because they were not made to impress later people.",
               }
           - text:
               {
-                de: "Es ist eine Tradition, denn ein Mensch hat es geschrieben.",
-                en: "It is a Tradition, because a person wrote it.",
+                de: "Es ist eine Tradition, denn Oma hat es geschrieben.",
+                en: "It is an intentional source, because Gran wrote it.",
               }
             correct: false
             info:
               {
-                de: "Auch Überreste stammen von Menschen. Entscheidend ist die Absicht für später.",
-                en: "Überreste also come from people. What counts is the purpose for later.",
+                de: "Auch Überreste stammen von Menschen. Es kommt darauf an, ob jemand etwas mit Absicht für später gemacht hat.",
+                en: "Unintentional sources also come from people. What counts is whether somebody made something on purpose for later.",
               }
         explanation:
-          de: "Frage dich immer: Wurde es mit Absicht für spätere Zeiten gemacht? Beim Heft nicht."
-          en: "Always ask: Was it made on purpose for later times? Not so with the book."
+          de: "Frage dich immer: Wurde es mit Absicht für spätere Zeiten gemacht? Beim Heft war das nicht so."
+          en: "Always ask: Was it made on purpose for later times? The diary was not."

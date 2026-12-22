@@ -1,24 +1,28 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title:
-  de: Die Zeitleiste
-  en: The timeline
+  de: Reihenfolge und Abstand auf dem Zeitstrahl
+  en: Order and gaps on the timeline
 description:
-  de: Ereignisse auf einer Zeitleiste ordnen und Abstände erkennen.
+  de: Ereignisse auf einem Zeitstrahl ordnen und Abstände erkennen.
   en: Put events in order on a timeline and see the gaps between them.
 competencies: [zeitleiste]
 blocks:
   - type: section
     id: einstieg
     title:
-      de: Vier Ereignisse auf einem Strahl
-      en: Four events on one line
+      de: Vier Ereignisse auf einem Zeitstrahl
+      en: Four events on one timeline
     blocks:
       - type: text
         text:
           de: |
-            Auf dem großen Strahl stehen vier Ereignisse aus ganz verschiedenen Zeiten. Die kleinen Rauten ◆ unter dem Strahl zeigen, wo sie liegen. Die Namen stehen in der Liste darunter. Welches war zuerst, welches zuletzt?
+            Wann waren vier Ereignisse aus ganz verschiedenen Zeiten? Das zeigt der große Zeitstrahl, eine Linie, auf der links das Frühere und rechts das Spätere steht. Sein oberer Balken zeigt die Epochen, also die großen Abschnitte der Geschichte.
+
+            Darunter liegt ein Ausschnitt. Dort steht für jedes Ereignis eine Nummer. Die Liste darunter sagt, welches Ereignis zu welcher Nummer gehört. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
           en: |
-            On the big line stand four events from very different times. The small diamonds ◆ under the line show where they lie. The names are in the list below. Which came first, which came last?
+            When did four events from very different times happen? The big timeline shows that: a line with earlier things on the left and later things on the right. Its top bar shows the periods, the big sections of history.
+
+            Below it there is a close-up. There each event has a number. The list underneath tells you which event belongs to which number. **BC** means before Christ, that is before the birth of Christ.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -27,14 +31,17 @@ blocks:
           ereignisse:
             - {
                 name:
-                  { de: Bau der Cheops-Pyramide (um 2600 v. Chr.), en: Building of the Great Pyramid (about 2600 BC) },
+                  { de: Bau der Cheops-Pyramide (Jahr ungefähr), en: Building of the Great Pyramid (year approximate) },
                 jahr: -2600,
               }
             - { name: { de: Karl der Große wird Kaiser, en: Charlemagne becomes emperor }, jahr: 800 }
-            - { name: { de: Gutenbergs Buchdruck (um 1450), en: Gutenberg's printing press (about 1450) }, jahr: 1450 }
+            - {
+                name: { de: Gutenbergs Buchdruck (Jahr ungefähr), en: Gutenberg's printing press (year approximate) },
+                jahr: 1450,
+              }
             - { name: { de: Fall der Berliner Mauer, en: Fall of the Berlin Wall }, jahr: 1989 }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: the big timeline" }
             ausschnitt: { de: Ausschnitt, en: Close-up }
             kaestchen: { de: "", en: "" }
             satz:
@@ -75,18 +82,22 @@ blocks:
       - type: text
         text:
           de: |
-            Eine **Zeitleiste** zeigt zwei Dinge: die **Reihenfolge** (was war früher, was später) und den **Abstand** (wie viele Jahre dazwischen liegen). Den Abstand rechnest du aus den Jahreszahlen: spätere Zahl minus frühere Zahl. Von 800 bis 1450 sind es 1450 − 800 = 650 Jahre.
+            Ein Zeitstrahl, auch **Zeitleiste** genannt, zeigt zwei Dinge. Er zeigt die **Reihenfolge**, also was früher und was später war. Und er zeigt den **Abstand**, also wie viele Jahre dazwischen liegen.
 
-            Auf einer genauen Zeitleiste bedeutet gleicher Abstand gleich viel Zeit. Der große Strahl oben ist dagegen **gestaucht**, also zusammengedrückt: Die Urgeschichte war in Wirklichkeit viel länger, als der Strahl zeigt. Das Zeichen ≈ im Balken zeigt diese Lücke.
+            Den Abstand kannst du aus den Jahreszahlen ausrechnen. Liegen beide Jahre nach Christi Geburt, rechnest du spätere Zahl minus frühere Zahl. Von 800 bis 1450 sind es also 1450 − 800 = 650 Jahre.
+
+            Auf einem genauen Zeitstrahl bedeutet eine gleich lange Strecke gleich viel Zeit. Der obere Balken im großen Zeitstrahl ist dagegen **gestaucht**, also zusammengedrückt. Die Urgeschichte, die Zeit vor der Schrift, war nämlich viel länger, als der Balken zeigt. Das Zeichen ≈ im Balken sagt dir: Hier fehlt ein großes Stück.
           en: |
-            A **timeline** shows two things: the **order** (what was earlier, what was later) and the **gap** (how many years lie between). You work out the gap from the years: later year minus earlier year. From 800 to 1450 it is 1450 − 800 = 650 years.
+            A **timeline** shows two things. It shows the **order**, which means what was earlier and what was later. And it shows the **gap**, which means how many years lie between.
 
-            On an exact timeline the same gap means the same time. The big line above is **squashed** instead: prehistory was really much longer than the line shows. The sign ≈ in the bar shows this gap.
+            You can work out the gap from the years. If both years are after the birth of Christ, you take the earlier year away from the later year. So from 800 to 1450 it is 1450 − 800 = 650 years.
+
+            On an exact timeline the same length means the same amount of time. The top bar of the big timeline, however, is **squashed**. Prehistory, the time before writing, was really much longer than the bar shows. The sign ≈ in the bar tells you that a big piece is missing here.
       - type: definition
-        term: { de: Zeitleiste, en: Timeline }
+        term: { de: Zeitleiste, en: Timeline (order and gaps) }
         explanation:
-          de: Eine Darstellung, die Ereignisse in der Reihenfolge ihrer Zeit zeigt, mit ihren Abständen.
-          en: A picture that shows events in the order of their time, with the gaps between them.
+          de: Ein anderes Wort für Zeitstrahl. Er zeigt, in welcher Reihenfolge Ereignisse waren und wie viel Zeit dazwischen liegt.
+          en: The timeline shows in which order events happened and how much time lies between them.
   - type: section
     id: uebung
     title:
@@ -105,16 +116,16 @@ blocks:
           - answer: 2250
             message:
               {
-                de: "Du hast 800 und 1450 zusammengezählt. Den Abstand rechnest du mit Minus: spätere minus frühere Zahl.",
-                en: "You added 800 and 1450. You work out the gap with minus: later year minus earlier year.",
+                de: "Du hast 800 und 1450 zusammengezählt. Für den Abstand musst du aber abziehen: spätere Zahl minus frühere Zahl.",
+                en: "You added 800 and 1450. But for the gap you have to subtract: later year minus earlier year.",
               }
         explanation:
-          de: "Beide Jahre sind n. Chr.: 1450 − 800 = 650."
-          en: "Both years are AD: 1450 − 800 = 650."
+          de: "Beide Jahre liegen nach Christi Geburt (n. Chr.). Deshalb rechnest du 1450 − 800 = 650."
+          en: "Both years are after the birth of Christ (AD). So you work out 1450 − 800 = 650."
       - type: single-choice
         id: zeitleiste-lesen
         text:
-          de: "Auf einer genauen Zeitleiste liegen die Ereignisse A und B 2 cm auseinander, B und C 4 cm. Was stimmt?"
+          de: "Auf einem genauen Zeitstrahl liegen die Ereignisse A und B 2 cm auseinander, B und C 4 cm. Was stimmt?"
           en: "On an exact timeline the events A and B lie 2 cm apart, B and C 4 cm. What is right?"
         options:
           - text:
@@ -125,8 +136,8 @@ blocks:
             correct: true
             info:
               {
-                de: "Bei einer genauen Zeitleiste ist der Abstand ein Maß für die Zeit.",
-                en: "On an exact timeline the gap is a measure of the time.",
+                de: "Auf einem genauen Zeitstrahl zeigt die Länge der Strecke, wie viel Zeit vergangen ist.",
+                en: "On an exact timeline the length of the gap shows how much time has passed.",
               }
           - text:
               {
@@ -136,7 +147,7 @@ blocks:
             correct: false
             info:
               {
-                de: "Der größere Abstand bedeutet mehr Zeit, nicht weniger.",
+                de: "Ein größerer Abstand bedeutet mehr Zeit, nicht weniger.",
                 en: "The bigger gap means more time, not less.",
               }
           - text:
@@ -147,8 +158,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Es zählt die Länge des Abstands, nicht die Zahl der Ereignisse.",
-                en: "What counts is the length of the gap, not the number of events.",
+                de: "Es kommt darauf an, wie lang der Abstand ist, nicht wie viele Ereignisse ihn begrenzen.",
+                en: "What counts is how long the gap is, not how many events mark it.",
               }
           - text:
               {
@@ -158,9 +169,9 @@ blocks:
             correct: false
             info:
               {
-                de: "Das Verhältnis der Zeiten kannst du schon am Verhältnis der Abstände sehen.",
-                en: "You can see the ratio of the times from the ratio of the gaps.",
+                de: "Auch ohne Jahreszahlen kannst du vergleichen: Die längere Strecke bedeutet mehr Zeit.",
+                en: "You can compare even without years: the longer gap means more time.",
               }
         explanation:
-          de: "Bei gleichmäßiger Einteilung gilt: doppelter Abstand heißt doppelt so viel Zeit."
-          en: "With an even scale it holds: twice the gap means twice the time."
+          de: "Auf einem genauen Zeitstrahl ist jeder Zentimeter gleich viel Zeit. Deshalb bedeutet der doppelte Abstand doppelt so viel Zeit."
+          en: "On an exact timeline every centimetre stands for the same time. So twice the gap means twice the time."

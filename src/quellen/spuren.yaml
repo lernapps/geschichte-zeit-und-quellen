@@ -18,11 +18,15 @@ blocks:
           de: |
             **Leitfrage: Woher wissen wir etwas über die Vergangenheit?**
 
-            Die Vergangenheit ist vorbei. Aber sie hat **Spuren** hinterlassen, die heute noch da sind. Der Strahl zeigt drei Beispiele aus Deutschland, die du besuchen kannst.
+            Die Vergangenheit ist vorbei, niemand kann dorthin zurück. Trotzdem kannst du etwas über sie erfahren, weil sie **Spuren** hinterlassen hat, die heute noch da sind.
+
+            Aus welchen Zeiten stammen Spuren, die du heute besuchen kannst? Der Zeitstrahl zeigt drei Beispiele aus Deutschland.
           en: |
             **Key question: How do we know about the past?**
 
-            The past is over. But it has left **traces** that are still there today. The line shows three examples from Germany that you can visit.
+            The past is over, and nobody can go back there. But you can still learn about it, because it has left **traces** that are still there today.
+
+            Which times do the traces come from that you can visit today? The timeline shows three examples from Germany.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -69,22 +73,22 @@ blocks:
             correct: true
             info:
               {
-                de: "Es wurde gebaut, um an etwas zu erinnern, und steht noch.",
-                en: "It was built to remember something, and it is still there.",
+                de: "Menschen haben es gebaut, weil sie an etwas erinnern wollten. Es steht noch heute.",
+                en: "People built it because they wanted to remember something. It is still there today.",
               }
           - text: { de: Ein Straßenname wie „Gerberstraße“, en: A street name like "Tanners Street" }
             correct: true
             info:
               {
-                de: "Der Name erinnert an Gerber, die dort früher arbeiteten.",
-                en: "The name reminds us of tanners who worked there long ago.",
+                de: "Der Name erinnert an die Gerber, die dort früher arbeiteten. Gerber machten aus Tierhäuten Leder.",
+                en: "The name reminds us of the tanners who worked there long ago. Tanners turned animal skins into leather.",
               }
           - text: { de: Ein altes Stadttor, en: An old town gate }
             correct: true
             info:
               {
-                de: "Es erzählt, dass die Stadt früher von einer Mauer geschützt wurde.",
-                en: "It tells us that the town used to be protected by a wall.",
+                de: "Durch das Tor kam man in die Stadt. Es zeigt, dass früher eine Mauer die Stadt schützte.",
+                en: "People came into the town through this gate. It shows that a wall used to protect the town.",
               }
           - text:
               {
@@ -94,8 +98,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Der Nachbau ist neu gebaut. Er zeigt, wie man sich früher etwas vorstellte, ist aber selbst nichts Übriggebliebenes.",
-                en: "The copy was built new. It shows how people imagine the past, but it is not itself something left over.",
+                de: "Der Nachbau ist neu. Er zeigt, wie man sich heute eine Burg von früher vorstellt. Er ist aber nicht aus früherer Zeit übrig.",
+                en: "The copy is new. It shows how people today imagine a castle of the past. But it is not left over from an earlier time.",
               }
         explanation:
           de: "Eine Spur ist etwas, das aus früherer Zeit übrig ist und heute noch da ist."
@@ -109,9 +113,13 @@ blocks:
       - type: text
         text:
           de: |
-            Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zum Beispiel ein altes Gebäude, ein Straßenname oder ein Denkmal. Spuren geben Hinweise, aber sie erzählen nicht alles. Du musst fragen: Wer hat das gebaut oder benannt? Wann? Warum?
+            Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zum Beispiel ein altes Gebäude, ein Straßenname oder ein Denkmal. 
+
+            Eine Spur gibt dir Hinweise, aber sie erzählt nicht alles. Deshalb musst du fragen: Wer hat das gebaut oder benannt? Wann? Und warum?
           en: |
-            A **trace of the past** is something left over from an earlier time, for example an old building, a street name or a monument. Traces give hints, but they do not tell everything. You have to ask: Who built or named it? When? Why?
+            A **trace of the past** is something left over from an earlier time, for example an old building, a street name or a monument. 
+
+            A trace gives you hints, but it does not tell you everything. So you have to ask: Who built or named it? When? And why?
       - type: definition
         term: { de: Spur der Vergangenheit, en: Trace of the past }
         explanation:
@@ -126,24 +134,20 @@ blocks:
       - type: matching
         id: spuren-deuten
         text:
-          de: "Was erzählt die Spur? Ordne zu."
-          en: "What does the trace tell? Match."
+          de: "Was erzählt dir jede Spur über früher? Ordne zu."
+          en: "What does each trace tell you about the past? Match."
         pairs:
           - {
               left: { de: "Der Straßenname „Gerberstraße“", en: 'The street name "Tanners Street"' },
               right:
                 {
-                  de: "Dort arbeiteten früher Gerber, die Leder herstellten.",
+                  de: "Dort arbeiteten früher Gerber, die aus Tierhäuten Leder machten.",
                   en: "Tanners who made leather used to work there.",
                 },
             }
           - {
               left: { de: "Ein altes Stadttor", en: "An old town gate" },
-              right:
-                {
-                  de: "Die Stadt war früher mit einer Mauer geschützt.",
-                  en: "The town used to be protected by a wall.",
-                },
+              right: { de: "Früher schützte eine Mauer die Stadt.", en: "A wall used to protect the town." },
             }
           - {
               left: { de: "Ein Denkmal auf dem Marktplatz", en: "A monument in the market square" },
@@ -156,8 +160,8 @@ blocks:
         distractors:
           - { de: "Dort wurde früher Getreide gelagert.", en: "Grain used to be stored there." }
         explanation:
-          de: "Spuren geben Hinweise auf früher. Der Name, das Tor und das Denkmal erzählen jeweils etwas anderes."
-          en: "Traces give hints about the past. The name, the gate and the monument each tell something different."
+          de: "Jede Spur gibt einen anderen Hinweis: Der Name erzählt von einem Beruf, das Tor vom Schutz der Stadt, das Denkmal vom Erinnern."
+          en: "Each trace gives a different hint: the name tells about a job, the gate about protecting the town, the monument about remembering."
       - type: single-choice
         id: spuren-immer-alt
         text:
@@ -166,14 +170,14 @@ blocks:
         options:
           - text:
               {
-                de: "Ja, es ist aus früherer Zeit übrig, auch wenn es keine Jahrhunderte alt ist.",
-                en: "Yes, it is left over from an earlier time, even if it is not centuries old.",
+                de: "Ja, denn es ist aus früherer Zeit übrig.",
+                en: "Yes, because it is left over from an earlier time.",
               }
             correct: true
             info:
               {
-                de: "Entscheidend ist, dass es aus früherer Zeit stammt, nicht wie alt es ist.",
-                en: "What counts is that it comes from an earlier time, not how old it is.",
+                de: "Es kommt darauf an, dass etwas aus früherer Zeit stammt. Es muss dafür nicht Jahrhunderte alt sein.",
+                en: "What counts is that something comes from an earlier time. It does not have to be centuries old.",
               }
           - text:
               {
@@ -194,8 +198,8 @@ blocks:
             correct: false
             info:
               {
-                de: "Dass es heute steht, macht es zur Spur: Es erzählt von der Zeit, in der es gebaut wurde.",
-                en: "The fact that it stands today makes it a trace: it tells about the time it was built.",
+                de: "Es steht heute noch, stammt aber von früher. Deshalb ist es eine Spur: Es erzählt von der Zeit, in der man es baute.",
+                en: "It is still standing today, but it comes from the past. That is why it is a trace: it tells about the time when people built it.",
               }
           - text:
               {
