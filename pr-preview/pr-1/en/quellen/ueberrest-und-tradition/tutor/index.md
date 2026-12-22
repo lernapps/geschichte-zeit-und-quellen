@@ -65,10 +65,10 @@ Is a pot shard an unintentional or an intentional source? A card with the questi
 
 Source card for a pot shard (invented example):
 - Question | Answer
-- What? | Shard of a clay pot from a practice dig
+- What? | Shard of a clay pot, found in a garden
 - Who? | a potter, name unknown
 - When? | not known yet, has to be worked out
-- For whom? | For the household that used the pot
+- For whom? | For the people who cooked with it back then
 - Why? | For cooking and storing
 - Unintentional or intentional source? | Unintentional source: never made for later times
 
@@ -85,11 +85,11 @@ Source card for a pot shard (invented example):
 - Task: Which of these are unintentional sources? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A shard from a rubbish heap – People who throw away rubbish do not want to tell later people anything with it.
-  - ✓ A shopping list in an old book – It was meant to help with the shopping. Nobody was thinking about later.
-  - ✗ A chronicle of a town that a monk wrote – The monk wrote so that people would still know about the events later. So the chronicle is an intentional source.
-  - ✗ An inscription on a victory monument – The inscription is meant to remind people of the victory, even later. So it is an intentional source.
-- Solution: A shard from a rubbish heap; A shopping list in an old book
+  - ✗ A letter in a time capsule, written to great-grandchildren – A time capsule is meant to be opened much later. So the letter was made on purpose for later.
+  - ✓ The sole of a shoe that somebody lost on the way long ago – Nobody loses a sole in order to tell later people something.
+  - ✗ The memories of her life that a woman wrote for her grandchildren – The woman wanted her grandchildren to know about it later. So it is an intentional source.
+  - ✓ A bill from a baker that lay in an old drawer – The bill was only meant to show what had to be paid. It was left there by chance.
+- Solution: The sole of a shoe that somebody lost on the way long ago; A bill from a baker that lay in an old drawer
 - Explanation: Ask yourself: Did somebody make this on purpose for later times? If not, it is an unintentional source.
 - Link: [../?via=tutor#ueberrest-auswahl](../?via=tutor#ueberrest-auswahl)
 
@@ -98,21 +98,21 @@ Source card for a pot shard (invented example):
 - Task: An inscription on a monument praises a king as the greatest winner of all time. How do you deal with it?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ It is true, because only checked facts are carved in stone. – Stone lasts a long time. That does not mean that what is written on it is true.
+  - ✗ It does not help me: who exaggerates like this makes it all up. – Even an exaggeration tells us something: it shows what the person who ordered the inscription wanted.
+  - ✗ It is an unintentional source: it has survived by chance. – It was made on purpose for later times. That is why it is an intentional source.
   - ✓ It shows how the king was meant to look. I check that. – The inscription is an intentional source: it shows how people were meant to see the king. You have to check if that is true.
-  - ✗ It is true, because inscriptions are carved in stone. – Stone lasts a long time. That does not mean that what is written on it is true.
-  - ✗ It is worthless, because it exaggerates. – Even an exaggeration tells us something: it shows what the person who ordered the inscription wanted.
-  - ✗ It is an unintentional source, because it is still there today. – It was made on purpose for later times. That is why it is an intentional source.
 - Solution: It shows how the king was meant to look. I check that.
 - Explanation: An intentional source shows what somebody wanted future people to know. That is why you have to check it.
 - Link: [../?via=tutor#ueberrest-tradition-wahr](../?via=tutor#ueberrest-tradition-wahr)
 
 ### Exercise ueberrest-heft
 
-- Task: Mia finds her gran's old homework diary. Gran only wanted to remember her tasks, not to tell later people about them. Which statement is right?
+- Task: Mia finds her gran's old homework diary. Gran only wanted to remember her tasks. Which statement is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ It is an unintentional source, because it survived by chance. – The diary was never meant for later people. It still tells us about the past.
   - ✗ It is an intentional source, because it is still there today. – The diary is only there by chance. An intentional source is made on purpose for later.
+  - ✓ It is an unintentional source, because it survived by chance. – The diary was never meant for later people. It still tells us about the past.
   - ✗ It is not a source, because nobody wanted to keep it. – Unintentional sources are important too. They are valuable because they were not made to impress later people.
   - ✗ It is an intentional source, because Gran wrote it. – Unintentional sources also come from people. What counts is whether somebody made something on purpose for later.
 - Solution: It is an unintentional source, because it survived by chance.

@@ -81,22 +81,22 @@ Centuries and their years:
 
 ### Exercise jahrhunderte-1517
 
-- Task: The year 1517 lies in which century?
+- Task: The year 1648 lies in which century?
 - Answer format: type a number (th century)
-- Solution: 16 th century
-- Explanation: 15 + 1 = 16. The years 1501 to 1600 belong to the 16th century.
+- Solution: 17 th century
+- Explanation: 16 + 1 = 17. The years 1601 to 1700 belong to the 17th century.
 - Typical mistakes and what the app says:
-  - 15: You only took the first two digits. But the 15th century already ended in 1500. So add 1.
+  - 16: You only took the first two digits. But the 16th century already ended in 1600. So add 1.
 - Link: [../?via=tutor#jahrhunderte-1517](../?via=tutor#jahrhunderte-1517)
 
 ### Exercise jahrhunderte-476
 
-- Task: The Western Roman Empire, the western part of the Roman Empire, ended in 476. In which century does the year 476 lie?
+- Task: In which century does the year 632 lie?
 - Answer format: type a number (th century)
-- Solution: 5 th century
-- Explanation: 4 + 1 = 5. The years 401 to 500 belong to the 5th century.
+- Solution: 7 th century
+- Explanation: 6 + 1 = 7. The years 601 to 700 belong to the 7th century.
 - Typical mistakes and what the app says:
-  - 4: You only took the first digit. Now add 1.
+  - 6: You only took the first digit. Now add 1.
 - Link: [../?via=tutor#jahrhunderte-476](../?via=tutor#jahrhunderte-476)
 
 ### Exercise jahrhunderte-zuordnen
@@ -109,12 +109,12 @@ Centuries and their years:
 
 ### Exercise jahrhunderte-jahrtausend
 
-- Task: A millennium is 1000 years. Which millennium does the year 1789 belong to?
+- Task: A millennium is 1000 years. Which millennium does the year 2024 belong to?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ The 1st millennium – The 1st millennium is the years 1 to 1000.
-  - ✓ The 2nd millennium – The 2nd millennium is the years 1001 to 2000. 1789 is within this time.
-  - ✗ The 3rd millennium – The 3rd millennium only begins with the year 2001.
-- Solution: The 2nd millennium
-- Explanation: The rule for millennia is like the rule for centuries. Take the year without its last three digits and add 1: 1 + 1 = 2.
+  - ✗ The 2nd millennium – The 2nd millennium ends with the year 2000.
+  - ✓ The 3rd millennium – The 3rd millennium is the years 2001 to 3000. 2024 is within this time.
+- Solution: The 3rd millennium
+- Explanation: The rule for millennia is like the rule for centuries. Take the year without its last three digits and add 1: 2 + 1 = 3.
 - Link: [../?via=tutor#jahrhunderte-jahrtausend](../?via=tutor#jahrhunderte-jahrtausend)

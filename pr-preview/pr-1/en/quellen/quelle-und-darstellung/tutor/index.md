@@ -82,14 +82,14 @@ Source card for Caesar's sentence:
 
 ### Exercise quelle-welcher
 
-- Task: You want to know how Caesar himself thought about his war about 50 BC. Which text do you take and why?
+- Task: You want to know how somebody who was there at the time described Gaul. Which text do you take and why?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Text A, because it was made in Caesar's time and comes from him. – Caesar wrote the sentence himself, at that time. That is why it shows you how Caesar saw things.
-  - ✗ Text B, because it is more exact, as it names more years and names. – Text B was written about 2000 years later. So it does not show how Caesar himself saw things.
-  - ✗ Both the same, because both speak about Caesar and Gaul. – The topic alone is not enough. It also matters who wrote the text and when.
-  - ✗ Neither, because old texts show only guesses. – Old texts are important sources. But you have to check them, for example: Who wrote them and why?
-- Solution: Text A, because it was made in Caesar's time and comes from him.
+  - ✗ Text B, because it is more exact and gives more years and names. – Text B was written about 2000 years later. So its writer never saw ancient Gaul.
+  - ✓ Text A, because its writer lived then and knew the land. – Caesar wrote the sentence himself, at that time. He was in Gaul. That is why it shows how he saw the land.
+  - ✗ Both the same, because both speak about Caesar and about Gaul. – The topic alone is not enough. It also matters who wrote the text and when.
+  - ✗ Neither of them, because such old texts contain only guesses. – Old texts are important sources. But you have to check them, for example: Who wrote them and why?
+- Solution: Text A, because its writer lived then and knew the land.
 - Explanation: Text A is a source, because it comes from Caesar's time. Text B is an account: somebody wrote it about that time much later.
 - Link: [../?via=tutor#quelle-welcher](../?via=tutor#quelle-welcher)
 
@@ -98,10 +98,10 @@ Source card for Caesar's sentence:
 - Task: You are studying how people lived in a town in 1930. Which of these is a source for that time? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ A photo of the market from 1930 – The photo comes from the time itself.
-  - ✓ A letter that a trader wrote in 1930 – The letter also comes from the time.
   - ✗ A history book from 2020 about the town – The book was written much later. So it is an account.
+  - ✓ A photo of the market from 1930 – The photo comes from the time itself.
   - ✗ A film from 2015 about life back then – The film was made much later. So it is an account.
+  - ✓ A letter that a trader wrote in 1930 – The letter also comes from the time.
 - Solution: A photo of the market from 1930; A letter that a trader wrote in 1930
 - Explanation: Always ask: When was it made? If it comes from the time itself, it is a source. If it tells about that time later, it is an account.
 - Link: [../?via=tutor#quelle-sortieren](../?via=tutor#quelle-sortieren)
@@ -111,10 +111,10 @@ Source card for Caesar's sentence:
 - Task: An invented town clerk works for the council that runs the town. In 1600 he writes that the council never made a mistake. How do you deal with this source?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
+  - ✗ I believe it, because he lived then and saw it all himself. – Even somebody who was there sees things from their own point of view. Often they want to achieve something with their text.
+  - ✗ I do not believe it, because such old sources are mostly fakes. – Age alone says nothing about whether something is true.
   - ✓ I ask for whom and why he wrote, and look for more sources. – Perhaps he wanted to please the council. So you ask: Who? For whom? Why? Then you compare with other sources.
-  - ✗ I believe it, because he lived then and saw it. – Even somebody who was there sees things from their own point of view. Often they want to achieve something with their text.
-  - ✗ I do not believe it, because the source is very old. – Age alone says nothing about whether something is true.
-  - ✗ I take it as an account, because it is a report. – He wrote in 1600 about his own time. That is why his text is a source for that time.
+  - ✗ I take it as an account, because he reports on the council in it. – He wrote in 1600 about his own time. That is why his text is a source for that time.
 - Solution: I ask for whom and why he wrote, and look for more sources.
 - Explanation: Behind every source there are people with their own point of view. That is why you ask: Who? For whom? Why? And you compare.
 - Link: [../?via=tutor#quelle-darstellung-wahr](../?via=tutor#quelle-darstellung-wahr)

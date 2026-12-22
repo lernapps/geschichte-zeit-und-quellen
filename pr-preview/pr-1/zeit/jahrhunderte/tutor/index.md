@@ -81,22 +81,22 @@ Jahrhunderte und ihre Jahre:
 
 ### Aufgabe jahrhunderte-1517
 
-- Aufgabe: Das Jahr 1517 liegt im wie vielten Jahrhundert?
+- Aufgabe: Das Jahr 1648 liegt im wie vielten Jahrhundert?
 - Antwortformat: eine Zahl eintippen (. Jahrhundert)
-- Lösung: 16 . Jahrhundert
-- Erklärung: 15 + 1 = 16. Die Jahre 1501 bis 1600 gehören zum 16. Jahrhundert.
+- Lösung: 17 . Jahrhundert
+- Erklärung: 16 + 1 = 17. Die Jahre 1601 bis 1700 gehören zum 17. Jahrhundert.
 - Typische Fehler und was die App sagt:
-  - 15: Du hast nur die ersten zwei Ziffern genommen. Das 15. Jahrhundert endet aber schon im Jahr 1500. Zähle deshalb 1 dazu.
+  - 16: Du hast nur die ersten zwei Ziffern genommen. Das 16. Jahrhundert endet aber schon im Jahr 1600. Zähle deshalb 1 dazu.
 - Link: [../?via=tutor#jahrhunderte-1517](../?via=tutor#jahrhunderte-1517)
 
 ### Aufgabe jahrhunderte-476
 
-- Aufgabe: Im Jahr 476 endete das Weströmische Reich, also der westliche Teil des Römischen Reichs. In welchem Jahrhundert liegt das Jahr 476?
+- Aufgabe: In welchem Jahrhundert liegt das Jahr 632?
 - Antwortformat: eine Zahl eintippen (. Jahrhundert)
-- Lösung: 5 . Jahrhundert
-- Erklärung: 4 + 1 = 5. Die Jahre 401 bis 500 gehören zum 5. Jahrhundert.
+- Lösung: 7 . Jahrhundert
+- Erklärung: 6 + 1 = 7. Die Jahre 601 bis 700 gehören zum 7. Jahrhundert.
 - Typische Fehler und was die App sagt:
-  - 4: Du hast nur die erste Ziffer genommen. Zähle noch 1 dazu.
+  - 6: Du hast nur die erste Ziffer genommen. Zähle noch 1 dazu.
 - Link: [../?via=tutor#jahrhunderte-476](../?via=tutor#jahrhunderte-476)
 
 ### Aufgabe jahrhunderte-zuordnen
@@ -109,12 +109,12 @@ Jahrhunderte und ihre Jahre:
 
 ### Aufgabe jahrhunderte-jahrtausend
 
-- Aufgabe: Ein Jahrtausend sind 1000 Jahre. Zu welchem Jahrtausend gehört das Jahr 1789?
+- Aufgabe: Ein Jahrtausend sind 1000 Jahre. Zu welchem Jahrtausend gehört das Jahr 2024?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Zum 1. Jahrtausend – Das 1. Jahrtausend sind die Jahre 1 bis 1000.
-  - ✓ Zum 2. Jahrtausend – Das 2. Jahrtausend sind die Jahre 1001 bis 2000. 1789 liegt in diesem Zeitraum.
-  - ✗ Zum 3. Jahrtausend – Das 3. Jahrtausend beginnt erst mit dem Jahr 2001.
-- Lösung: Zum 2. Jahrtausend
-- Erklärung: Für Jahrtausende gilt eine ähnliche Regel wie für Jahrhunderte. Nimm die Jahreszahl ohne die letzten drei Ziffern und zähle 1 dazu: 1 + 1 = 2.
+  - ✗ Zum 2. Jahrtausend – Das 2. Jahrtausend endet mit dem Jahr 2000.
+  - ✓ Zum 3. Jahrtausend – Das 3. Jahrtausend sind die Jahre 2001 bis 3000. 2024 liegt in diesem Zeitraum.
+- Lösung: Zum 3. Jahrtausend
+- Erklärung: Für Jahrtausende gilt eine ähnliche Regel wie für Jahrhunderte. Nimm die Jahreszahl ohne die letzten drei Ziffern und zähle 1 dazu: 2 + 1 = 3.
 - Link: [../?via=tutor#jahrhunderte-jahrtausend](../?via=tutor#jahrhunderte-jahrtausend)

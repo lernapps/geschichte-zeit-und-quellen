@@ -43,7 +43,9 @@ Schriftliche, bildliche, gegenständliche und mündliche Quellen unterscheiden.
 
 ### Die Schatzkiste
 
-Mias Familie hat eine Kiste mit alten Dingen aufgehoben. Mia und ihre Familie sind erfunden. Aus diesen Dingen kannst du erfahren, wie die Familie früher lebte. Alles, woraus wir etwas über die Vergangenheit erfahren, heißt **Quelle**.
+Die Spuren von der letzten Seite nennt man **Quellen**, wenn wir sie befragen, um etwas über früher zu erfahren.
+
+Mias Familie hat eine Kiste mit alten Dingen aufgehoben. Mia und ihre Familie sind erfunden. Aus diesen Dingen kannst du erfahren, wie die Familie früher lebte.
 
 Was liegt in der Kiste? Das Bild zeigt fünf Dinge.
 
@@ -54,11 +56,11 @@ Bild: Fünf Dinge liegen auf einem Tisch: 1 ein Foto, 2 ein Brief, 3 eine Tasche
 Wie können Quellen uns etwas sagen? Sie tun es auf verschiedene Weise, zum Beispiel mit Wörtern oder mit Bildern. Deshalb sortieren Historiker, also Menschen, die Geschichte erforschen, die Quellen in vier Arten:
 
 - **Schriftliche Quellen** (Textquellen): Briefe, Tagebücher, Urkunden, Zeitungen.
-- **Bildliche Quellen**: Fotos, Gemälde, Zeichnungen, Filme.
+- **Bildliche Quellen**: Fotos, Gemälde, Zeichnungen, Filme aus der Zeit.
 - **Gegenständliche Quellen** (Sachquellen): Werkzeuge, Kleidung, Gebäude, Münzen.
 - **Mündliche Quellen**: Erzählungen von Menschen, die etwas erlebt haben, oder Lieder und Geschichten, die weitergegeben wurden.
 
-- **Quelle**: Alles, woraus wir etwas über die Vergangenheit erfahren können.
+- **Quelle**: Etwas aus der Zeit, über die wir etwas erfahren wollen.
 
 - **Schriftliche Quelle**: Eine Quelle in Textform, zum Beispiel ein Brief.
 
@@ -82,7 +84,7 @@ Wie können Quellen uns etwas sagen? Sie tun es auf verschiedene Weise, zum Beis
 
 - Aufgabe: Zu welcher Art von Quelle gehört jedes Ding aus Mias Schatzkiste?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ein Foto der Urgroßeltern – bildliche Quelle; Ein Brief von Mias Oma – schriftliche Quelle; Die Taschenuhr des Urgroßvaters – gegenständliche Quelle; Omas Erzählung vom Dorffest – mündliche Quelle
+- Lösung: Ein Foto der Urgroßeltern – bildliche Quelle; Ein Brief von Mias Oma – schriftliche Quelle für eine Person; Die Taschenuhr des Urgroßvaters – gegenständliche Quelle; Omas Erzählung vom Dorffest – mündliche Quelle; Der Ausschnitt über das Dorffest – schriftliche Quelle für viele Leser
 - Erklärung: Frage dich: Wie sagt uns die Quelle etwas? Als Bild, als Text, als Gegenstand oder als Erzählung?
 - Link: [../?via=tutor#quellenarten-sortieren](../?via=tutor#quellenarten-sortieren)
 
@@ -92,18 +94,18 @@ Wie können Quellen uns etwas sagen? Sie tun es auf verschiedene Weise, zum Beis
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Eine schriftliche Quelle – Auf einem Faustkeil steht kein Text.
-  - ✓ Eine gegenständliche Quelle – Der Faustkeil ist ein Gegenstand aus früherer Zeit.
   - ✗ Eine mündliche Quelle – Ein Faustkeil ist keine Erzählung. Er ist ein Ding, das man anfassen kann.
+  - ✓ Eine gegenständliche Quelle – Der Faustkeil ist ein Gegenstand aus früherer Zeit.
 - Lösung: Eine gegenständliche Quelle
 - Erklärung: Werkzeuge, Waffen und Schmuck sind gegenständliche Quellen.
 - Link: [../?via=tutor#quellenarten-eine](../?via=tutor#quellenarten-eine)
 
 ### Aufgabe quellenarten-schule
 
-- Aufgabe: Zu welcher Art von Quelle gehört jedes Beispiel aus dem Schulalltag?
+- Aufgabe: Manche Dinge sagen auf mehrere Arten etwas. Als welche Art von Quelle befragst du sie hier?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Ein Zeugnis auf Papier – schriftliche Quelle; Ein Klassenfoto – bildliche Quelle; Eine alte Schulbank – gegenständliche Quelle; Die Erinnerung einer Lehrerin an ihre erste Klasse – mündliche Quelle
-- Erklärung: Das Zeugnis spricht durch Text, das Klassenfoto durch ein Bild. Die Schulbank ist ein Gegenstand, die Erinnerung wird erzählt.
+- Lösung: Ein Grabstein: Du liest den eingemeißelten Namen – schriftliche Quelle; Eine Münze: Du wiegst sie und prüfst das Metall – gegenständliche Quelle; Eine Münze: Du schaust dir den Kopf des Königs an – bildliche Quelle; Ein altes Lied: Deine Tante singt es dir vor – mündliche Quelle
+- Erklärung: Es kommt darauf an, was du befragst: die Wörter, das Bild, den Gegenstand selbst oder das, was jemand erzählt oder singt.
 - Link: [../?via=tutor#quellenarten-schule](../?via=tutor#quellenarten-schule)
 
 ### Aufgabe quellenarten-mehrere
@@ -111,10 +113,10 @@ Wie können Quellen uns etwas sagen? Sie tun es auf verschiedene Weise, zum Beis
 - Aufgabe: Mias Oma erzählt auf einer Kassette, wie das Dorffest früher war. Welche Art Quelle ist das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Die Erzählung ist mündlich, die Kassette ein Gegenstand. – Oma erzählt, also ist es eine mündliche Quelle. Die Kassette bewahrt die Erzählung auf. Sie selbst ist ein Ding.
   - ✗ Es ist eine schriftliche Quelle, weil die Aufnahme gespeichert wurde. – Aufgenommen heißt nicht aufgeschrieben. Hier spricht jemand.
   - ✗ Es ist eine bildliche Quelle, weil man die Aufnahme abspielt. – Es gibt kein Bild. Man hört nur die Stimme.
   - ✗ Es ist keine Quelle, weil niemand etwas aufgeschrieben hat. – Quellen müssen nicht geschrieben sein. Auch Erzählungen sind Quellen.
+  - ✓ Die Erzählung ist mündlich, die Kassette ein Gegenstand. – Oma erzählt, also ist es eine mündliche Quelle. Die Kassette bewahrt die Erzählung auf. Sie selbst ist ein Ding.
 - Lösung: Die Erzählung ist mündlich, die Kassette ein Gegenstand.
 - Erklärung: Es kommt darauf an, wie die Quelle uns etwas sagt. Eine Erzählung bleibt deshalb mündlich, auch wenn jemand sie aufnimmt.
 - Link: [../?via=tutor#quellenarten-mehrere](../?via=tutor#quellenarten-mehrere)

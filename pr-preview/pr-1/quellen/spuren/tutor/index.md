@@ -73,9 +73,9 @@ Eine Spur gibt dir Hinweise, aber sie erzählt nicht alles. Deshalb musst du fra
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Denkmal auf dem Marktplatz – Menschen haben es gebaut, weil sie an etwas erinnern wollten. Es steht noch heute.
+  - ✗ Der Nachbau einer Ritterburg in einem Freizeitpark – Der Nachbau ist neu. Er zeigt, wie man sich heute eine Burg von früher vorstellt. Er ist aber nicht aus früherer Zeit übrig.
   - ✓ Ein Straßenname wie „Gerberstraße“ – Der Name erinnert an die Gerber, die dort früher arbeiteten. Gerber machten aus Tierhäuten Leder.
   - ✓ Ein altes Stadttor – Durch das Tor kam man in die Stadt. Es zeigt, dass früher eine Mauer die Stadt schützte.
-  - ✗ Der Nachbau einer Ritterburg in einem Freizeitpark – Der Nachbau ist neu. Er zeigt, wie man sich heute eine Burg von früher vorstellt. Er ist aber nicht aus früherer Zeit übrig.
 - Lösung: Ein Denkmal auf dem Marktplatz; Ein Straßenname wie „Gerberstraße“; Ein altes Stadttor
 - Erklärung: Eine Spur ist etwas, das aus früherer Zeit übrig ist und heute noch da ist.
 - Link: [../?via=tutor#spuren-finden](../?via=tutor#spuren-finden)
@@ -84,8 +84,8 @@ Eine Spur gibt dir Hinweise, aber sie erzählt nicht alles. Deshalb musst du fra
 
 - Aufgabe: Was erzählt dir jede Spur über früher? Ordne zu.
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Der Straßenname „Gerberstraße“ – Dort arbeiteten früher Gerber, die aus Tierhäuten Leder machten.; Ein altes Stadttor – Früher schützte eine Mauer die Stadt.; Ein Denkmal auf dem Marktplatz – Menschen wollten an eine Person oder ein Ereignis erinnern.
-- Erklärung: Jede Spur gibt einen anderen Hinweis: Der Name erzählt von einem Beruf, das Tor vom Schutz der Stadt, das Denkmal vom Erinnern.
+- Lösung: Tief abgetretene Stufen in einem alten Haus – Hier sind lange Zeit viele Menschen gegangen.; Ein Eisenring außen an einer alten Hauswand – Hier hat man früher oft Tiere angebunden.; Ein zugemauertes Fenster in einer Hauswand – Hier hat jemand das Haus später umgebaut.
+- Erklärung: Jede Spur gibt einen Hinweis: Stufen nutzen sich durch viele Schritte ab, an Ringen band man Tiere an, und ein zugemauertes Fenster zeigt einen Umbau. Ganz sicher wird es erst, wenn du weiter nachforschst.
 - Link: [../?via=tutor#spuren-deuten](../?via=tutor#spuren-deuten)
 
 ### Aufgabe spuren-immer-alt
@@ -93,10 +93,10 @@ Eine Spur gibt dir Hinweise, aber sie erzählt nicht alles. Deshalb musst du fra
 - Aufgabe: Ein Haus wurde 1950 gebaut und steht noch. Ist es eine Spur der Vergangenheit?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ja, denn es ist aus früherer Zeit übrig. – Es kommt darauf an, dass etwas aus früherer Zeit stammt. Es muss dafür nicht Jahrhunderte alt sein.
-  - ✗ Nein, Spuren sind nur Dinge aus der Zeit vor Christi Geburt. – Es gibt Spuren aus jeder Zeit, auch aus der Zeit nach Christi Geburt.
-  - ✗ Nein, es steht noch und gehört darum zur Gegenwart. – Es steht heute noch, stammt aber von früher. Deshalb ist es eine Spur: Es erzählt von der Zeit, in der man es baute.
-  - ✗ Nein, ein Haus ist nur eine Spur, wenn es ein Museum ist. – Jedes Haus aus früherer Zeit kann eine Spur sein, nicht nur Museen.
-- Lösung: Ja, denn es ist aus früherer Zeit übrig.
+  - ✗ Ja, aber nur, wenn darin etwas Wichtiges passiert ist. – Auch ein ganz gewöhnliches Haus erzählt von früher, zum Beispiel wie man damals baute und wohnte.
+  - ✗ Nein, denn es steht noch und gehört darum zur Gegenwart. – Es steht heute noch, stammt aber von früher. Deshalb ist es eine Spur: Es erzählt von der Zeit, in der man es baute.
+  - ✓ Ja, denn es stammt aus früherer Zeit und ist noch da. – Es kommt darauf an, dass etwas aus früherer Zeit stammt. Es muss dafür nicht Jahrhunderte alt sein.
+  - ✗ Nein, denn manche Menschen haben 1950 selbst miterlebt. – Auch was noch jemand selbst erlebt hat, ist vergangen. Deshalb kann das Haus eine Spur sein.
+- Lösung: Ja, denn es stammt aus früherer Zeit und ist noch da.
 - Erklärung: Eine Spur ist etwas Übriggebliebenes aus früherer Zeit, auch aus der Zeit deiner Großeltern.
 - Link: [../?via=tutor#spuren-immer-alt](../?via=tutor#spuren-immer-alt)

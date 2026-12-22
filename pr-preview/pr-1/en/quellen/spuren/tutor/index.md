@@ -73,9 +73,9 @@ A trace gives you hints, but it does not tell you everything. So you have to ask
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✓ A monument in the market square – People built it because they wanted to remember something. It is still there today.
+  - ✗ A copy of a knight's castle in a theme park – The copy is new. It shows how people today imagine a castle of the past. But it is not left over from an earlier time.
   - ✓ A street name like "Tanners Street" – The name reminds us of the tanners who worked there long ago. Tanners turned animal skins into leather.
   - ✓ An old town gate – People came into the town through this gate. It shows that a wall used to protect the town.
-  - ✗ A copy of a knight's castle in a theme park – The copy is new. It shows how people today imagine a castle of the past. But it is not left over from an earlier time.
 - Solution: A monument in the market square; A street name like "Tanners Street"; An old town gate
 - Explanation: A trace is something left over from an earlier time that is still there today.
 - Link: [../?via=tutor#spuren-finden](../?via=tutor#spuren-finden)
@@ -84,8 +84,8 @@ A trace gives you hints, but it does not tell you everything. So you have to ask
 
 - Task: What does each trace tell you about the past? Match.
 - Answer format: match each item on the left with one on the right
-- Solution: The street name "Tanners Street" – Tanners who made leather used to work there.; An old town gate – A wall used to protect the town.; A monument in the market square – People wanted to remember a person or an event.
-- Explanation: Each trace gives a different hint: the name tells about a job, the gate about protecting the town, the monument about remembering.
+- Solution: Deeply worn steps in an old house – Many people walked here for a long time.; An iron ring on the outside of an old wall – People often tied up animals here.; A bricked-up window in a house wall – Somebody changed the house here later.
+- Explanation: Each trace gives a hint: steps wear down from many feet, animals were tied to rings, and a bricked-up window shows that the house was changed. You only know for sure when you find out more.
 - Link: [../?via=tutor#spuren-deuten](../?via=tutor#spuren-deuten)
 
 ### Exercise spuren-immer-alt
@@ -93,10 +93,10 @@ A trace gives you hints, but it does not tell you everything. So you have to ask
 - Task: A house was built in 1950 and is still standing. Is it a trace of the past?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Yes, because it is left over from an earlier time. – What counts is that something comes from an earlier time. It does not have to be centuries old.
-  - ✗ No, traces are only things from the time before the birth of Christ. – There are traces from every time, also from after the birth of Christ.
+  - ✗ Yes, but only if something important happened in it. – A very ordinary house tells about the past too, for example how people built and lived then.
   - ✗ No, it is still standing and so it belongs to the present. – It is still standing today, but it comes from the past. That is why it is a trace: it tells about the time when people built it.
-  - ✗ No, a house is only a trace if it is a museum. – Any house from an earlier time can be a trace, not only museums.
-- Solution: Yes, because it is left over from an earlier time.
+  - ✓ Yes, it comes from an earlier time and is still there. – What counts is that something comes from an earlier time. It does not have to be centuries old.
+  - ✗ No, because some people still remember 1950 themselves. – Even what somebody still remembers is in the past. So the house can be a trace.
+- Solution: Yes, it comes from an earlier time and is still there.
 - Explanation: A trace is something left over from an earlier time, even from your grandparents' time.
 - Link: [../?via=tutor#spuren-immer-alt](../?via=tutor#spuren-immer-alt)

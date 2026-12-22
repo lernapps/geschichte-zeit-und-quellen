@@ -43,21 +43,21 @@ Erklären, wie Archäologinnen und Archäologen Funde ausgraben, datieren und de
 
 ### Die Übungsgrabung im Schulgarten
 
-Vieles aus früherer Zeit liegt in der Erde. Wie findet man heraus, was davon älter ist? Stell dir dazu eine Übungsgrabung im Schulgarten vor. Sie ist erfunden. Die Klasse gräbt ein Loch, weil sie nach alten Dingen sucht. Sie findet vier Dinge in vier Erdschichten.
+Vieles aus früherer Zeit liegt in der Erde. Wie findet man heraus, was davon älter ist? Stell dir dazu eine Übungsgrabung im Schulgarten vor. Sie ist erfunden. Die Klasse gräbt ein Loch, weil sie nach alten Dingen sucht. Sie findet vier Tonscherben in vier Erdschichten und nennt sie A, B, C und D.
 
-Wo lag welches Ding? Das Bild zeigt die Seitenwand der Grabung.
+Wo lag welche Scherbe? Das Bild zeigt die Seitenwand der Grabung.
 
-Bild: Seitenwand einer Grabung mit vier Erdschichten. In der obersten Schicht liegt 1 eine Plastikflasche, in der zweiten 2 eine Murmel, in der dritten 3 eine Münze und in der untersten 4 eine Tonscherbe. Bildunterschrift: Übungsgrabung im Schulgarten (erfunden) Beschriftungen: 1 Plastikflasche, 2 Murmel, 3 Münze, 4 Tonscherbe
+Bild: Seitenwand einer Grabung mit vier Erdschichten. In jeder liegt eine Tonscherbe: in der obersten Schicht Scherbe C, in der zweiten Scherbe A, in der dritten Scherbe D und in der untersten Scherbe B. Bildunterschrift: Übungsgrabung im Schulgarten (erfunden) Beschriftungen: A Scherbe A, B Scherbe B, C Scherbe C, D Scherbe D
 
 - Aufgabe `archaeologie-schichten` (unten)
 
 ### Ausgraben, datieren, deuten
 
-**Archäologinnen und Archäologen** erforschen die Vergangenheit mit **Funden**, also mit Dingen, die sie ausgraben. Damit ein Fund etwas erzählen kann, arbeiten sie in drei Schritten:
+**Archäologinnen und Archäologen** erforschen die Vergangenheit mit **Funden**, also mit Dingen, die sie ausgraben. Damit ein Fund etwas erzählen kann, arbeiten sie in drei Schritten. Vorher suchen sie eine Fundstelle aus und stecken sie ab: Sie markieren, wo sie graben.
 
 1. **Ausgraben:** Sie tragen die Erde vorsichtig Schicht für Schicht ab. Sie fotografieren, zeichnen und messen, wo jeder Fund liegt. Denn nach dem Ausgraben kann man das nicht mehr sehen.
-2. **Datieren:** Sie bestimmen das Alter. Dabei hilft die Lage: Tiefere Schichten sind älter, wenn niemand sie durchwühlt hat. Bei Holz oder Knochen misst man, wie viel von einem bestimmten Kohlenstoff noch da ist (**Radiokarbonmethode**). Sie reicht nur etwa 50 000 Jahre zurück und nennt kein genaues Jahr, sondern einen Zeitraum. Auch eine Münze hilft: Sie zeigt, dass der Fund nicht älter sein kann als ihre Prägung, also das Jahr, in dem man sie herstellte.
-3. **Deuten:** Sie erklären, was der Fund bedeutet. Dazu fragen sie, wozu er diente, wer ihn benutzte und was er über das Leben damals sagt.
+2. **Datieren:** Sie bestimmen das Alter. Dabei hilft die Lage: Tiefere Schichten sind älter, wenn niemand sie durchwühlt hat. Bei Holz oder Knochen misst man, wie viel von einem bestimmten Kohlenstoff noch da ist (**Radiokarbonmethode**). Sie reicht nur etwa 50 000 Jahre zurück und nennt kein genaues Jahr, sondern einen Zeitraum. Auch eine Münze hilft: Liegt sie in einer ungestörten Schicht, ist diese Schicht nicht vor der Zeit entstanden, in der die Münze geprägt, also hergestellt, wurde.
+3. **Deuten:** Sie erklären, was der Fund bedeutet. Dazu fragen sie, wozu er diente, wer ihn benutzte und was er über das Leben damals sagt. Am Ende veröffentlichen sie die Ergebnisse, damit andere sie lesen und prüfen können.
 
 - **Archäologie**: Die Wissenschaft, die Funde aus der Erde ausgräbt, datiert und deutet.
 
@@ -87,9 +87,9 @@ Wüsste jemand später, wer das gemacht hat und warum? Damit man es weiß, schre
 
 ### Aufgabe archaeologie-schichten
 
-- Aufgabe: Ordne die Funde aus der Grabung nach ihrem Alter, den ältesten zuerst. Niemand hat die Erdschichten durchwühlt.
+- Aufgabe: Ordne die Scherben aus der Grabung nach ihrem Alter, die älteste zuerst. Niemand hat die Erdschichten durchwühlt.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Die Tonscherbe, 2. Die Münze, 3. Die Murmel, 4. Die Plastikflasche
+- Lösung: 1. Scherbe B, 2. Scherbe D, 3. Scherbe A, 4. Scherbe C
 - Erklärung: Neue Erde legt sich über die alte. Deshalb ist älter, was weiter unten liegt. Das gilt aber nur, wenn niemand die Schichten durchwühlt hat.
 - Link: [../?via=tutor#archaeologie-schichten](../?via=tutor#archaeologie-schichten)
 
@@ -106,11 +106,12 @@ Wüsste jemand später, wer das gemacht hat und warum? Damit man es weiß, schre
 - Aufgabe: Wie kann man das Alter eines Fundes bestimmen? Wähle alle richtigen Wege.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Man schaut, in welcher Erdschicht er lag. – Tiefere Schichten sind älter, wenn sie ungestört sind.
-  - ✓ Bei Holz oder Knochen misst man den Kohlenstoff (Radiokarbonmethode). – Dieser Kohlenstoff wird mit der Zeit weniger. Deshalb kann man aus dem Rest das Alter berechnen.
-  - ✓ Man fragt, wann eine Münze geprägt wurde. – Liegt die Münze in der Schicht, kann die Schicht erst nach der Prägung entstanden sein.
-  - ✗ Man fragt den Fund, wie alt er ist. – Ein Fund kann nicht antworten. Man muss messen und vergleichen.
-- Lösung: Man schaut, in welcher Erdschicht er lag.; Bei Holz oder Knochen misst man den Kohlenstoff (Radiokarbonmethode).; Man fragt, wann eine Münze geprägt wurde.
+  - ✗ Man prüft, wie selten und wie wertvoll der Fund heute ist. – Auch etwas Neues kann selten und teuer sein. Der Wert verrät das Alter nicht.
+  - ✓ Man schaut, in welcher Erdschicht der Fund gelegen hat. – Tiefere Schichten sind älter, wenn sie ungestört sind.
+  - ✗ Man schaut, wie stark der Fund zerbrochen und verschmutzt ist. – Auch Neues geht kaputt und wird schmutzig. Manches Alte ist dagegen gut erhalten.
+  - ✓ Man prüft, wann eine Münze aus derselben Schicht geprägt wurde. – Ist die Schicht ungestört, ist sie nicht vor der Prägung der Münze entstanden.
+  - ✓ Man misst, wie viel Kohlenstoff in Holz oder Knochen blieb. – Ein bestimmter Kohlenstoff wird mit der Zeit weniger. Deshalb kann man aus dem Rest das Alter berechnen. Das heißt Radiokarbonmethode.
+- Lösung: Man schaut, in welcher Erdschicht der Fund gelegen hat.; Man prüft, wann eine Münze aus derselben Schicht geprägt wurde.; Man misst, wie viel Kohlenstoff in Holz oder Knochen blieb.
 - Erklärung: Beim Datieren helfen die Erdschichten, die Radiokarbonmethode und Münzen.
 - Link: [../?via=tutor#archaeologie-datieren](../?via=tutor#archaeologie-datieren)
 
@@ -119,11 +120,12 @@ Wüsste jemand später, wer das gemacht hat und warum? Damit man es weiß, schre
 - Aufgabe: Woher wissen wir etwas über die Vergangenheit? Wähle alle Begründungen, die stimmen.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Aus Quellen: Texten, Bildern, Gegenständen und Erzählungen – Texte, Bilder, Gegenstände und Erzählungen sind die vier Arten von Quellen.
-  - ✓ Aus Funden, die Archäologen ausgraben und datieren – Funde sind meist gegenständliche Quellen. Oft sind es Überreste, also zufällig erhalten.
-  - ✓ Aus Darstellungen, die sich auf Quellen stützen – Darstellungen entstehen später. Weil sie sich auf Quellen stützen, können wir auch aus ihnen lernen.
-  - ✗ Aus dem, was ein Text sagt, ohne zu fragen, wer ihn schrieb – Dann übersiehst du, dass der Verfasser seine eigene Sicht hatte und einen Grund zu schreiben.
-- Lösung: Aus Quellen: Texten, Bildern, Gegenständen und Erzählungen; Aus Funden, die Archäologen ausgraben und datieren; Aus Darstellungen, die sich auf Quellen stützen
+  - ✗ Aus Filmen über früher, in denen die Kostüme echt aussehen – Ein Film kann echt wirken und doch erfunden sein. Frage, auf welche Quellen er sich stützt.
+  - ✓ Aus Quellen, bei denen wir fragen, wer sie warum gemacht hat – Quellen sind Texte, Bilder, Gegenstände und Erzählungen. Die Quellenlupe hilft, sie zu prüfen.
+  - ✗ Aus Berichten von damals, weil Augenzeugen die Wahrheit kennen – Auch Augenzeugen sehen nur aus ihrer Sicht und können sich irren.
+  - ✓ Aus Funden, deren Lage in der Erde man beim Graben festhält – Die Lage hilft beim Datieren. Funde sind meist gegenständliche Quellen.
+  - ✓ Aus Darstellungen, die Quellen prüfen und miteinander vergleichen – Darstellungen entstehen später. Weil sie sich auf geprüfte Quellen stützen, können wir aus ihnen lernen.
+- Lösung: Aus Quellen, bei denen wir fragen, wer sie warum gemacht hat; Aus Funden, deren Lage in der Erde man beim Graben festhält; Aus Darstellungen, die Quellen prüfen und miteinander vergleichen
 - Erklärung: Wir wissen es aus Quellen und aus Darstellungen, die sich auf geprüfte Quellen stützen. Beim Prüfen hilft die Quellenlupe.
 - Link: [../?via=tutor#urteil-quellen-belege](../?via=tutor#urteil-quellen-belege)
 
@@ -132,9 +134,10 @@ Wüsste jemand später, wer das gemacht hat und warum? Damit man es weiß, schre
 - Aufgabe: Jemand findet einen Brief von 1920 und sagt: So haben alle Menschen damals gedacht. Wie beurteilst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zu allgemein: Ein Brief zeigt nur die Sicht eines Menschen. – Wer den Brief schrieb, hatte seine eigene Sicht. Was andere dachten, erfährst du erst aus weiteren Quellen.
-  - ✗ Richtig: Ein Brief aus der Zeit ist eine Quelle und zeigt, wie alle dachten. – Ein Mensch spricht nicht für alle.
-  - ✗ Falsch: Ein Brief ist keine Quelle, weil ihn nur eine Person schrieb. – Auch ein Brief von einem einzigen Menschen ist eine Quelle. Er zeigt aber nur dessen Sicht.
-- Lösung: Zu allgemein: Ein Brief zeigt nur die Sicht eines Menschen.
+  - ✗ Richtig: Wer damals lebte, weiß am besten, wie die Menschen dachten. – Ein Mensch kennt vor allem seine eigene Sicht. Andere dachten vielleicht anders.
+  - ✗ Richtig: Ein privater Brief ist ein Überrest und darum ohne eigene Sicht. – Auch in einem privaten Brief schreibt jemand aus seiner eigenen Sicht.
+  - ✓ Vorschnell: Der Brief zeigt zuerst einmal, wie sein Verfasser dachte. – Wer den Brief schrieb, hatte seine eigene Sicht. Was andere dachten, erfährst du erst aus weiteren Quellen.
+  - ✗ Falsch: Erst ein Schulbuch kann zeigen, wie die Menschen damals dachten. – Ein Schulbuch entsteht später und stützt sich selbst auf Quellen wie diesen Brief.
+- Lösung: Vorschnell: Der Brief zeigt zuerst einmal, wie sein Verfasser dachte.
 - Erklärung: Für ein gutes Urteil brauchst du mehrere Quellen, am besten verschiedene Arten. Frage bei jeder: Wer? Für wen? Warum?
 - Link: [../?via=tutor#urteil-quellen-art](../?via=tutor#urteil-quellen-art)

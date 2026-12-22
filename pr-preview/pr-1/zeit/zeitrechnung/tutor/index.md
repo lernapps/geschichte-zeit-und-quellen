@@ -59,6 +59,8 @@ Die Jahre **v. Chr.** zählt man von Christi Geburt aus rückwärts. Deshalb gil
 
 Rund um Christi Geburt folgen die Jahre so aufeinander: 3 v. Chr., 2 v. Chr., 1 v. Chr., 1 n. Chr., 2 n. Chr., 3 n. Chr. **Ein Jahr 0 gibt es nicht.** Auf 1 v. Chr. folgt gleich 1 n. Chr.
 
+Das Geburtsjahr von Jesus hat man erst viel später berechnet. Wahrscheinlich liegt diese Rechnung um ein paar Jahre daneben. Trotzdem zählt man bis heute so.
+
 - **v. Chr. (vor Christus)**: Ein Jahr vor Christi Geburt. Man zählt rückwärts, deshalb ist die größere Zahl früher.
 
 - **n. Chr. (nach Christus)**: Ein Jahr nach Christi Geburt. Man zählt vorwärts, deshalb ist die größere Zahl später.
@@ -87,7 +89,7 @@ Rund um Christi Geburt folgen die Jahre so aufeinander: 3 v. Chr., 2 v. Chr., 1 
 - Lösung: 62 Jahre
 - Erklärung: Beide Jahre liegen nach der Geburt von Jesus Christus. Deshalb rechnest du einfach: 2015 − 1953 = 62.
 - Typische Fehler und was die App sagt:
-  - 72: Du hast 2015 − 1943 gerechnet? Rechne 2015 − 1953: größere Zahl minus kleinere Zahl.
+  - 72: Du liegst um zehn Jahre daneben. Rechne noch einmal Schritt für Schritt: 2015 − 1953, also größere Zahl minus kleinere Zahl.
 - Link: [../?via=tutor#zeitrechnung-oma](../?via=tutor#zeitrechnung-oma)
 
 ### Aufgabe zeitrechnung-frueher
@@ -95,10 +97,10 @@ Rund um Christi Geburt folgen die Jahre so aufeinander: 3 v. Chr., 2 v. Chr., 1 
 - Aufgabe: Welche Reihe steht in der richtigen Reihenfolge, das Früheste zuerst?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ 200 v. Chr., 100 v. Chr., 1 n. Chr., 100 n. Chr. – Bei v. Chr. ist die größere Zahl früher. Nach diesen Jahren kommen die Jahre n. Chr., von der kleinen zur großen Zahl.
   - ✗ 100 v. Chr., 200 v. Chr., 1 n. Chr., 100 n. Chr. – Hier steht 100 v. Chr. vor 200 v. Chr. Vor Christus zählt man aber rückwärts, deshalb ist 200 v. Chr. früher.
   - ✗ 1 n. Chr., 100 n. Chr., 200 v. Chr., 100 v. Chr. – Die Jahre v. Chr. liegen alle vor den Jahren n. Chr.
   - ✗ 100 n. Chr., 1 n. Chr., 100 v. Chr., 200 v. Chr. – Diese Reihe beginnt mit dem Spätesten. Gefragt ist aber das Früheste zuerst.
+  - ✓ 200 v. Chr., 100 v. Chr., 1 n. Chr., 100 n. Chr. – Bei v. Chr. ist die größere Zahl früher. Nach diesen Jahren kommen die Jahre n. Chr., von der kleinen zur großen Zahl.
 - Lösung: 200 v. Chr., 100 v. Chr., 1 n. Chr., 100 n. Chr.
 - Erklärung: Erst kommen die Jahre v. Chr. mit der größten Zahl zuerst, dann 1 n. Chr. und die späteren Jahre.
 - Link: [../?via=tutor#zeitrechnung-frueher](../?via=tutor#zeitrechnung-frueher)
@@ -116,10 +118,14 @@ Rund um Christi Geburt folgen die Jahre so aufeinander: 3 v. Chr., 2 v. Chr., 1 
 
 ### Aufgabe zeitrechnung-vor-christus
 
-- Aufgabe: Die Römer erzählten später: Die Stadt Rom wurde 753 v. Chr. gegründet, und 509 v. Chr. begann die römische Republik. Wie viele Jahre liegen dazwischen?
+- Aufgabe: Eine erfundene Stadt baut eine Stadtmauer. Der Bau beginnt 620 v. Chr. und ist 585 v. Chr. fertig. Wie viele Jahre dauert der Bau?
 - Antwortformat: eine Zahl eintippen (Jahre)
-- Lösung: 244 Jahre
-- Erklärung: Beide Jahre sind v. Chr.: 753 − 509 = 244.
+- Lösung: 35 Jahre
+- Erklärung: Beide Jahre sind v. Chr. Deshalb rechnest du größere Zahl minus kleinere Zahl: 620 − 585 = 35.
+- Typische Fehler und was die App sagt:
+  - 1205: Du hast 620 und 585 zusammengezählt. Beide Jahre sind aber v. Chr.: Rechne größere Zahl minus kleinere Zahl.
+  - 1204: Du hast zusammengezählt und 1 abgezogen. Das gilt nur, wenn ein Jahr v. Chr. und eines n. Chr. liegt. Hier sind beide v. Chr.
+  - 34: Du hast noch 1 abgezogen. Das brauchst du nur, wenn du über Christi Geburt rechnest.
 - Link: [../?via=tutor#zeitrechnung-vor-christus](../?via=tutor#zeitrechnung-vor-christus)
 
 ### Aufgabe zeitrechnung-jahrnull
@@ -127,7 +133,7 @@ Rund um Christi Geburt folgen die Jahre so aufeinander: 3 v. Chr., 2 v. Chr., 1 
 - Aufgabe: Wie viele Jahre liegen zwischen dem Jahr 1 v. Chr. und dem Jahr 1 n. Chr.?
 - Antwortformat: eine Zahl eintippen (Jahr)
 - Lösung: 1 Jahr
-- Erklärung: 1 + 1 − 1 = 1. Auf 1 v. Chr. folgt direkt 1 n. Chr. Wenn du vergisst, 1 abzuziehen, kommst du von 753 v. Chr. bis 476 n. Chr. auf 1229 statt auf 1228 Jahre.
+- Erklärung: 1 + 1 − 1 = 1. Auf 1 v. Chr. folgt direkt 1 n. Chr.
 - Typische Fehler und was die App sagt:
   - 2: Du hast 1 + 1 gerechnet. Über Christi Geburt ziehst du danach 1 ab, weil es kein Jahr 0 gibt.
   - 0: Dann gäbe es ein Jahr 0 dazwischen. Auf 1 v. Chr. folgt aber direkt 1 n. Chr.

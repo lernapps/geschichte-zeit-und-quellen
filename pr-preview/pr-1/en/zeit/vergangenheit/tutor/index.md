@@ -84,9 +84,9 @@ The timeline helps you to keep track. Today is at its far right, and everything 
 - Task: Today Mia reads her great-grandmother's diary. The great-grandmother wrote the entry in 1950. For Mia, where does the day lie on which her great-grandmother wrote?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ In the past, because it has already happened. – What counts is when something happened, not when we read it.
   - ✗ In the present, because Mia is reading it now. – Mia reads now, but the writing happened in 1950. The present is only the moment in which something happens.
   - ✗ In the present, because the diary still exists. – The diary still exists, but the day of writing is behind us. The diary is a trace of it.
+  - ✓ In the past, because it has already happened. – What counts is when something happened, not when we read it.
   - ✗ In the future, because Mia does not know the content yet. – Whether somebody knows something does not change when it happened.
 - Solution: In the past, because it has already happened.
 - Explanation: The past is everything that has already happened, even if we only learn about it today.
@@ -107,10 +107,10 @@ The timeline helps you to keep track. Today is at its far right, and everything 
 - Task: What belongs to the subject history?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ What people did and left behind in the past and how it still has an effect today. – History asks what happened back then and what it has to do with today.
-  - ✗ Only the deeds of kings and emperors and the big wars. – The lives of ordinary people belong to it too, for example Mia's family.
-  - ✗ Only events that are in books with years. – We know many things not from books but from old objects and stories.
-  - ✗ Only things that are more than a hundred years back. – Even yesterday is already the past. So the last few years are part of history too.
-- Solution: What people did and left behind in the past and how it still has an effect today.
+  - ✗ What famous people did in the past and which wars they fought in. – The lives of ordinary people belong to it too, for example Mia's family.
+  - ✓ What people did and experienced in the past and how it still matters today. – History asks what happened back then and what it has to do with today.
+  - ✗ What people did in the past, as far as it is written down in old books. – We know many things not from books but from old objects and stories.
+  - ✗ What people did more than a hundred years ago, but not the time after that. – Even yesterday is already the past. So the last few years are part of history too.
+- Solution: What people did and experienced in the past and how it still matters today.
 - Explanation: History deals with everything people did and experienced in the past, and with what followed from it up to today.
 - Link: [../?via=tutor#vergangenheit-geschichte](../?via=tutor#vergangenheit-geschichte)

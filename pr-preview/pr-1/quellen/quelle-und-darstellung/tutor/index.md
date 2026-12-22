@@ -47,7 +47,7 @@ Sagen uns alle Texte über früher dasselbe? Vergleiche zwei Texte über Gaius J
 
 > Ganz Gallien ist in drei Teile geteilt.
 >
-> – Gaius Julius Caesar, Der Gallische Krieg, Buch 1, Kapitel 1, um 50 v. Chr.
+> – Gaius Julius Caesar, Der Gallische Krieg, Buch 1, Kapitel 1, um 50 vor Christus
 
 **Text B** (aus einem Schulbuch, 2026 geschrieben, eigener Text): Gaius Julius Caesar war ein römischer Feldherr und Politiker. Ungefähr von 58 bis 50 v. Chr. eroberte er Gallien. Das Land entspricht ungefähr dem heutigen Frankreich.
 
@@ -82,14 +82,14 @@ Quellenkärtchen zu Caesars Satz:
 
 ### Aufgabe quelle-welcher
 
-- Aufgabe: Du willst wissen, wie Caesar selbst um 50 v. Chr. über seinen Krieg dachte. Welchen Text nimmst du und warum?
+- Aufgabe: Du willst wissen, wie ein Mensch, der damals dabei war, Gallien beschrieb. Welchen Text nimmst du und warum?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Text A, denn er entstand zu Caesars Zeit und stammt von ihm. – Caesar schrieb den Satz selbst und damals. Deshalb zeigt er dir, wie Caesar die Dinge sah.
-  - ✗ Text B, denn er ist genauer, weil er mehr Jahre und Namen nennt. – Text B wurde rund 2000 Jahre später geschrieben. Deshalb zeigt er nicht, wie Caesar selbst die Dinge sah.
-  - ✗ Beide gleich, denn beide sprechen über Caesar und Gallien. – Das Thema allein reicht nicht. Es kommt auch darauf an, wer den Text wann geschrieben hat.
-  - ✗ Keinen, denn alte Texte zeigen nur Vermutungen. – Alte Texte sind wichtige Quellen. Man muss sie aber prüfen, zum Beispiel: Wer schrieb sie und warum?
-- Lösung: Text A, denn er entstand zu Caesars Zeit und stammt von ihm.
+  - ✗ Text B, denn er ist genauer und nennt mehr Jahre und Namen. – Text B wurde rund 2000 Jahre später geschrieben. Sein Verfasser hat das alte Gallien also nie gesehen.
+  - ✓ Text A, denn sein Verfasser lebte damals und kannte das Land. – Caesar schrieb den Satz selbst und damals. Er war in Gallien. Deshalb zeigt der Satz, wie er das Land sah.
+  - ✗ Beide gleich, denn beide sprechen über Caesar und über Gallien. – Das Thema allein reicht nicht. Es kommt auch darauf an, wer den Text wann geschrieben hat.
+  - ✗ Keinen von beiden, denn so alte Texte enthalten nur Vermutungen. – Alte Texte sind wichtige Quellen. Man muss sie aber prüfen, zum Beispiel: Wer schrieb sie und warum?
+- Lösung: Text A, denn sein Verfasser lebte damals und kannte das Land.
 - Erklärung: Text A ist eine Quelle, weil er aus Caesars Zeit stammt. Text B ist eine Darstellung: Jemand hat ihn viel später über diese Zeit geschrieben.
 - Link: [../?via=tutor#quelle-welcher](../?via=tutor#quelle-welcher)
 
@@ -98,10 +98,10 @@ Quellenkärtchen zu Caesars Satz:
 - Aufgabe: Du erforschst, wie man 1930 in einer Stadt lebte. Was davon ist eine Quelle für diese Zeit? Wähle alle.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Foto vom Markt aus dem Jahr 1930 – Das Foto stammt aus der Zeit selbst.
-  - ✓ Ein Brief, den ein Händler 1930 schrieb – Auch der Brief stammt aus der Zeit.
   - ✗ Ein Geschichtsbuch von 2020 über die Stadt – Das Buch entstand viel später. Deshalb ist es eine Darstellung.
+  - ✓ Ein Foto vom Markt aus dem Jahr 1930 – Das Foto stammt aus der Zeit selbst.
   - ✗ Ein Film von 2015 über das Leben damals – Der Film entstand viel später. Deshalb ist er eine Darstellung.
+  - ✓ Ein Brief, den ein Händler 1930 schrieb – Auch der Brief stammt aus der Zeit.
 - Lösung: Ein Foto vom Markt aus dem Jahr 1930; Ein Brief, den ein Händler 1930 schrieb
 - Erklärung: Frage dich immer: Wann ist es entstanden? Stammt es aus der Zeit selbst, ist es eine Quelle. Berichtet es später darüber, ist es eine Darstellung.
 - Link: [../?via=tutor#quelle-sortieren](../?via=tutor#quelle-sortieren)
@@ -111,10 +111,10 @@ Quellenkärtchen zu Caesars Satz:
 - Aufgabe: Ein erfundener Stadtschreiber arbeitet für den Rat, der die Stadt regiert. 1600 schreibt er, der Rat habe nie einen Fehler gemacht. Wie gehst du mit dieser Quelle um?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Ich glaube es, denn er hat damals gelebt und alles selbst gesehen. – Auch wer dabei war, sieht nur aus seiner Sicht. Oft will er mit seinem Text etwas erreichen.
+  - ✗ Ich glaube es nicht, denn so alte Quellen sind meistens gefälscht. – Alter allein sagt nichts darüber, ob etwas stimmt.
   - ✓ Ich frage, für wen und warum er schrieb, und suche weitere Quellen. – Vielleicht wollte er dem Rat gefallen. Deshalb fragst du: Wer? Für wen? Warum? Dann vergleichst du mit anderen Quellen.
-  - ✗ Ich glaube es, denn er hat damals gelebt und es gesehen. – Auch wer dabei war, sieht nur aus seiner Sicht. Oft will er mit seinem Text etwas erreichen.
-  - ✗ Ich glaube es nicht, denn die Quelle ist sehr alt. – Alter allein sagt nichts darüber, ob etwas stimmt.
-  - ✗ Ich nehme es als Darstellung, denn es ist ein Bericht. – Er schrieb 1600 über seine eigene Zeit. Deshalb ist sein Text eine Quelle für diese Zeit.
+  - ✗ Ich nehme es als Darstellung, denn er berichtet darin über den Rat. – Er schrieb 1600 über seine eigene Zeit. Deshalb ist sein Text eine Quelle für diese Zeit.
 - Lösung: Ich frage, für wen und warum er schrieb, und suche weitere Quellen.
 - Erklärung: Hinter jeder Quelle stehen Menschen mit ihrer eigenen Sicht. Deshalb fragst du: Wer? Für wen? Warum? Und du vergleichst.
 - Link: [../?via=tutor#quelle-darstellung-wahr](../?via=tutor#quelle-darstellung-wahr)

@@ -45,7 +45,7 @@ Urgeschichte, Antike, Mittelalter und Neuzeit ordnen und ungefähr datieren.
 
 Die Geschichte der Menschen ist sehr lang. Damit sie den Überblick behalten, teilen Historikerinnen und Historiker, also Menschen, die Geschichte erforschen, sie in Abschnitte ein. Ein solcher Abschnitt heißt **Epoche**.
 
-Welche vier Epochen brauchst du in diesem Werkzeugkasten, und wo liegt die Antike, die Zeit der alten Griechen und Römer? Das zeigt der Zeitstrahl, eine Linie, auf der links das Frühere und rechts das Spätere steht. Der Balken darunter markiert die Antike. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
+Wie heißen die vier großen Epochen? Der Zeitstrahl zeigt sie, eine Linie, auf der links das Frühere und rechts das Spätere steht. Als Beispiel ist die Antike markiert, die Zeit der alten Griechen und Römer. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
 
 Interaktiv: Zeitstrahl mit vier Epochen: Urgeschichte bis etwa 3000 v. Chr., Antike von etwa 3000 v. Chr. bis etwa 500, Mittelalter von etwa 500 bis etwa 1500, Neuzeit ab etwa 1500. Die Antike ist hervorgehoben.
 
@@ -57,7 +57,7 @@ Wann begann und endete jede der vier Epochen ungefähr, und woran macht man die 
 - Epoche | Zeit | Grenze am Ende
 - Urgeschichte | bis etwa 3000 v. Chr. | Erfindung der Schrift
 - Antike | etwa 3000 v. Chr. bis 500 | Ende des Weströmischen Reichs 476 (nach üblicher Zählung)
-- Mittelalter | etwa 500 bis 1500 | Zeit um 1500
+- Mittelalter | etwa 500 bis 1500 | Zum Beispiel Buchdruck (um 1450) und Kolumbus erreicht Amerika (1492)
 - Neuzeit | ab etwa 1500 bis heute | –
 
 Die Grenzen zwischen den Epochen sind nur **ungefähr**. Denn das Leben änderte sich nicht an einem Tag: Es gibt kein Jahr, in dem plötzlich alle Menschen im Mittelalter statt in der Antike lebten. Deshalb setzen Bücher und Länder die Grenzen manchmal etwas anders.
@@ -97,20 +97,20 @@ Dinge nach der Zeit zu ordnen, begegnet dir überall: im Kalender, im Stundenpla
 - Aufgabe: Eine Epoche ist ein großer Abschnitt der Geschichte. Ein Buch zählt das Jahr 476 zur Epoche Antike, ein anderes zum Mittelalter. Wie erklärst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das Jahr liegt nahe an der Grenze, und die ist nur ungefähr. – Die Grenzen zwischen Epochen sind nur Vorschläge, um Ordnung zu schaffen. Deshalb setzen Bücher die Grenze rund um das Jahr 500 verschieden.
-  - ✗ Eines der beiden Bücher hat sich bei der Jahreszahl verrechnet. – Es geht nicht um eine Rechnung, sondern um die Grenze zwischen zwei Abschnitten.
-  - ✗ Das Jahr wurde später verschoben, deshalb gilt es doppelt. – Jahre werden nicht verschoben. Verschieden ist nur, wie man die Epochen einteilt.
-  - ✗ Im Jahr 476 gab es noch keinen Zeitstrahl, deshalb ist es unklar. – Den Zeitstrahl zeichnen wir heute. Unklar ist nicht das Jahr, sondern nur, zu welcher Epoche man es zählt.
-- Lösung: Das Jahr liegt nahe an der Grenze, und die ist nur ungefähr.
+  - ✗ Jede Epoche hat ein festes Ende, und eines der beiden Bücher kennt es nicht. – Ein festes Ende hat eine Epoche nicht. Die Grenzen haben Menschen später gesetzt.
+  - ✗ Die Antike zählt man rückwärts, das Mittelalter dagegen wieder vorwärts. – Rückwärts zählt man nur die Jahre v. Chr. Mit den Epochen hat das nichts zu tun.
+  - ✗ Das neuere Buch hat recht, denn früher kannte man die Jahre noch nicht gut. – Beide Bücher meinen dasselbe Jahr. Sie ziehen nur die Grenze zwischen den Epochen verschieden.
+  - ✓ Das Jahr liegt nahe an der Grenze, und diese Grenze ist nur ungefähr. – Die Grenzen zwischen Epochen sind nur Vorschläge, um Ordnung zu schaffen. Deshalb setzen Bücher die Grenze rund um das Jahr 500 verschieden.
+- Lösung: Das Jahr liegt nahe an der Grenze, und diese Grenze ist nur ungefähr.
 - Erklärung: Die Grenze zwischen Antike und Mittelalter liegt um das Jahr 500. Ob 476 noch zur Antike oder schon zum Mittelalter gehört, hängt davon ab, wie man einteilt.
 - Link: [../?via=tutor#epochen-antike](../?via=tutor#epochen-antike)
 
 ### Aufgabe epochen-reihenfolge
 
-- Aufgabe: Bringe die Epochen in die richtige Reihenfolge, die früheste zuerst.
+- Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge, das früheste zuerst.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Urgeschichte, 2. Antike, 3. Mittelalter, 4. Neuzeit
-- Erklärung: Urgeschichte bis etwa 3000 v. Chr., Antike bis etwa 500, Mittelalter bis etwa 1500, danach Neuzeit.
+- Lösung: 1. Menschen leben ohne Schrift, 2. Die Römer bauen die Porta Nigra, 3. Der Bau des Kölner Doms beginnt, 4. Die Berliner Mauer fällt
+- Erklärung: Menschen ohne Schrift lebten in der Urgeschichte. Die Porta Nigra, ein Stadttor in Trier, bauten die Römer um 170, also in der Antike. Der Bau des Kölner Doms begann 1248 im Mittelalter. Die Mauer fiel 1989 in der Neuzeit.
 - Link: [../?via=tutor#epochen-reihenfolge](../?via=tutor#epochen-reihenfolge)
 
 ### Aufgabe epochen-zuordnen
@@ -123,26 +123,28 @@ Dinge nach der Zeit zu ordnen, begegnet dir überall: im Kalender, im Stundenpla
 
 ### Aufgabe urteil-zeit-belege
 
-- Aufgabe: Womit kannst du ordnen, wann etwas war? Wähle alle, die helfen.
+- Aufgabe: Womit kannst du ordnen, wann etwas war? Wähle aus, was hilft.
 - Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Jahreszahlen mit v. Chr. und n. Chr. – Sie sagen genau, wann etwas war. Deshalb kannst du mit ihnen Abstände ausrechnen.
-  - ✓ Jahrhunderte – Ein Jahrhundert fasst 100 Jahre zusammen. Das hilft, wenn du das Jahr nicht genau weißt.
-  - ✓ Der Zeitstrahl – Er zeigt Reihenfolge und Abstand auf einen Blick.
-  - ✓ Die Epochen – Sie sind große Abschnitte, in die du Ereignisse einsortieren kannst.
-  - ✗ Die Reihenfolge, in der ein Buch die Ereignisse erzählt – Ein Buch erzählt oft nicht in der Reihenfolge der Zeit. Deshalb musst du auf die Jahre achten.
-- Lösung: Jahreszahlen mit v. Chr. und n. Chr.; Jahrhunderte; Der Zeitstrahl; Die Epochen
-- Erklärung: Mit Jahreszahlen, Jahrhunderten, Zeitstrahl und Epochen kannst du Ereignisse ordnen. Die Reihenfolge, in der ein Buch erzählt, hilft dabei nicht sicher.
+  - ✓ Jahrhunderte, auch wenn das genaue Jahr fehlt – Ein Jahrhundert fasst 100 Jahre zusammen. Das hilft, wenn du das Jahr nicht kennst.
+  - ✗ Die Reihenfolge, in der ein Buch davon erzählt – Ein Buch erzählt oft nicht in der Reihenfolge der Zeit. Deshalb musst du auf die Jahre achten.
+  - ✓ Jahreszahlen mit dem Zusatz v. Chr. oder n. Chr. – Sie sagen, wann etwas war. Deshalb kannst du mit ihnen Abstände ausrechnen.
+  - ✓ Ein Zeitstrahl, auf dem die Ereignisse stehen – Er zeigt Reihenfolge und Abstand auf einen Blick.
+  - ✗ Die Größe der Jahreszahl, ohne auf v. Chr. zu achten – Bei Jahren v. Chr. ist die größere Zahl früher. Ohne den Zusatz gerät die Reihenfolge durcheinander.
+  - ✓ Die Epochen, in die du Ereignisse einsortierst – Sie sind große Abschnitte, in die du Ereignisse einordnen kannst.
+- Lösung: Jahrhunderte, auch wenn das genaue Jahr fehlt; Jahreszahlen mit dem Zusatz v. Chr. oder n. Chr.; Ein Zeitstrahl, auf dem die Ereignisse stehen; Die Epochen, in die du Ereignisse einsortierst
+- Erklärung: Mit Jahreszahlen, Jahrhunderten, Zeitstrahl und Epochen kannst du Ereignisse ordnen. Die Reihenfolge, in der ein Buch erzählt, und die bloße Größe der Zahl helfen nicht sicher.
 - Link: [../?via=tutor#urteil-zeit-belege](../?via=tutor#urteil-zeit-belege)
 
 ### Aufgabe urteil-zeit-art
 
-- Aufgabe: Jemand sagt: Das Mittelalter begann genau am 1. Januar 500. Wie beurteilst du das?
+- Aufgabe: Jemand sagt: Das Mittelalter begann am 1. Januar 500. Wie beurteilst du das?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Das stimmt nicht: Epochengrenzen sind ungefähr und von Menschen gesetzt. – Es gibt keinen Tag, an dem sich das Leben aller Menschen plötzlich änderte.
-  - ✗ Das stimmt: Wer ein Jahr nennt, hat es genau berechnet. – Ein rundes Jahr wie 500 ist nur ungefähr gemeint und nicht berechnet.
-  - ✗ Das stimmt: Epochen beginnen immer an einem festen Tag. – Epochen sind nur ein Vorschlag, um Ordnung zu schaffen, und kein Naturgesetz.
-- Lösung: Das stimmt nicht: Epochengrenzen sind ungefähr und von Menschen gesetzt.
+  - ✓ Das stimmt nicht, denn das Leben änderte sich erst nach und nach. – Die Menschen lebten am 2. Januar so wie am 31. Dezember. Die Grenze ist nur ungefähr und später gesetzt.
+  - ✗ Das stimmt, denn kurz vorher war das Weströmische Reich zu Ende. – Das Ende des Reichs 476 hilft beim Einteilen. Einen ersten Tag des Mittelalters legt es aber nicht fest.
+  - ✗ Das stimmt nicht, denn das Mittelalter begann erst um das Jahr 1500. – Um 1500 endet das Mittelalter. Es beginnt um das Jahr 500.
+  - ✗ Das stimmt, denn von diesem Tag an zählte man die Jahre ganz neu. – Die Jahre zählt man ab Christi Geburt. Im Jahr 500 begann keine neue Zählung.
+- Lösung: Das stimmt nicht, denn das Leben änderte sich erst nach und nach.
 - Erklärung: Die Jahre 500 und 1500 sind runde, ungefähre Zahlen. Sie sollen dir nur beim Ordnen helfen.
 - Link: [../?via=tutor#urteil-zeit-art](../?via=tutor#urteil-zeit-art)

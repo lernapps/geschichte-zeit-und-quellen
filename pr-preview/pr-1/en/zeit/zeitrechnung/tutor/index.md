@@ -59,6 +59,8 @@ Many countries count the years from the **birth of Christ**, that is, the birth 
 
 Around the birth of Christ the years follow each other like this: 3 BC, 2 BC, 1 BC, AD 1, AD 2, AD 3. **There is no year 0.** 1 BC is followed straight away by AD 1.
 
+The year in which Jesus was born was only worked out much later. It is probably wrong by a few years. Still, people count this way to this day.
+
 - **BC (before Christ)**: A year before the birth of Christ. You count backwards, so the bigger number is earlier.
 
 - **AD (anno Domini)**: A year after the birth of Christ. You count forwards, so the bigger number is later.
@@ -87,7 +89,7 @@ Around the birth of Christ the years follow each other like this: 3 BC, 2 BC, 1 
 - Solution: 62 years
 - Explanation: Both years are after the birth of Jesus Christ. So you just subtract: 2015 − 1953 = 62.
 - Typical mistakes and what the app says:
-  - 72: Did you work out 2015 − 1943? Work out 2015 − 1953: the bigger number minus the smaller one.
+  - 72: You are ten years out. Work it out again step by step: 2015 − 1953, the bigger number minus the smaller one.
 - Link: [../?via=tutor#zeitrechnung-oma](../?via=tutor#zeitrechnung-oma)
 
 ### Exercise zeitrechnung-frueher
@@ -95,10 +97,10 @@ Around the birth of Christ the years follow each other like this: 3 BC, 2 BC, 1 
 - Task: Which row is in the right order, the earliest first?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ 200 BC, 100 BC, AD 1, AD 100 – For BC the bigger number is earlier. After that come the AD years from small to big.
   - ✗ 100 BC, 200 BC, AD 1, AD 100 – Here 100 BC stands before 200 BC. But BC years count backwards, so 200 BC is earlier.
   - ✗ AD 1, AD 100, 200 BC, 100 BC – All the BC years lie before the AD years.
   - ✗ AD 100, AD 1, 100 BC, 200 BC – This row starts with the latest year. But the question asks for the earliest first.
+  - ✓ 200 BC, 100 BC, AD 1, AD 100 – For BC the bigger number is earlier. After that come the AD years from small to big.
 - Solution: 200 BC, 100 BC, AD 1, AD 100
 - Explanation: First come the BC years with the biggest number first, then AD 1 and the later years.
 - Link: [../?via=tutor#zeitrechnung-frueher](../?via=tutor#zeitrechnung-frueher)
@@ -116,10 +118,14 @@ Around the birth of Christ the years follow each other like this: 3 BC, 2 BC, 1 
 
 ### Exercise zeitrechnung-vor-christus
 
-- Task: The Romans later told this story: the city of Rome was founded in 753 BC, and the Roman Republic began in 509 BC. How many years lie between?
+- Task: An invented town builds a town wall. The work starts in 620 BC and is finished in 585 BC. How many years does the work take?
 - Answer format: type a number (years)
-- Solution: 244 years
-- Explanation: Both years are BC: 753 − 509 = 244.
+- Solution: 35 years
+- Explanation: Both years are BC. So you take the smaller number away from the bigger one: 620 − 585 = 35.
+- Typical mistakes and what the app says:
+  - 1205: You added 620 and 585. But both years are BC: take the smaller number away from the bigger one.
+  - 1204: You added and took away 1. That only applies if one year is BC and one is AD. Here both are BC.
+  - 34: You took away 1 as well. You only need that when you count across the birth of Christ.
 - Link: [../?via=tutor#zeitrechnung-vor-christus](../?via=tutor#zeitrechnung-vor-christus)
 
 ### Exercise zeitrechnung-jahrnull
@@ -127,7 +133,7 @@ Around the birth of Christ the years follow each other like this: 3 BC, 2 BC, 1 
 - Task: How many years lie between the year 1 BC and the year AD 1?
 - Answer format: type a number (year)
 - Solution: 1 year
-- Explanation: 1 + 1 − 1 = 1. 1 BC is followed directly by AD 1. If you forget to take away 1, you get 1229 instead of 1228 years from 753 BC to AD 476.
+- Explanation: 1 + 1 − 1 = 1. 1 BC is followed directly by AD 1.
 - Typical mistakes and what the app says:
   - 2: You worked out 1 + 1. Across the birth of Christ you then take away 1, because there is no year 0.
   - 0: Then there would be a year 0 between them. But 1 BC is followed directly by AD 1.

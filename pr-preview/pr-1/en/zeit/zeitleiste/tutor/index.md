@@ -45,7 +45,7 @@ Put events in order on a timeline and see the gaps between them.
 
 When did four events from very different times happen? The big timeline shows that: a line with earlier things on the left and later things on the right. Its top bar shows the periods, the big sections of history.
 
-Below it there is a close-up. There each event has a number. The list underneath tells you which event belongs to which number. **BC** means before Christ, that is before the birth of Christ.
+Below it there is an exact timeline. There each event has a number. The list underneath tells you which event belongs to which number. **BC** means before Christ, that is before the birth of Christ.
 
 Interactive: Timeline with the periods Prehistory, Ancient times, Middle Ages and Modern times. Marked: about 2600 BC building of the Great Pyramid, 800 Charlemagne becomes emperor, about 1450 Gutenberg's printing press, 1989 fall of the Berlin Wall.
 
@@ -59,7 +59,7 @@ You can work out the gap from the years. If both years are after the birth of Ch
 
 On an exact timeline the same length means the same amount of time. The top bar of the big timeline, however, is **squashed**. Prehistory, the time before writing, was really much longer than the bar shows. The sign ≈ in the bar tells you that a big piece is missing here.
 
-- **Timeline (order and gaps)**: The timeline shows in which order events happened and how much time lies between them.
+The other sections of the top bar are not to scale either: their length does not quite match how long they lasted. Ancient times, for example, lasted much longer than the Middle Ages. Only the lower timeline is exact.
 
 ### Practise
 
@@ -69,20 +69,26 @@ On an exact timeline the same length means the same amount of time. The top bar 
 
 ### Exercise zeitleiste-reihenfolge
 
-- Task: Put the events in the right order, the earliest first.
-- Answer format: put the items in the right order (the app shows them shuffled)
-- Solution: 1. The building of the Great Pyramid, 2. Charlemagne becomes emperor, 3. Gutenberg's printing press, 4. The fall of the Berlin Wall
-- Explanation: The pyramid was built about 2600 BC, Charlemagne became emperor in 800, Gutenberg printed about 1450 and the Wall fell in 1989.
+- Task: Compare the gaps on the exact timeline. Which sentence is right?
+- Answer format: choose one answer
+- Choices (✓ right, ✗ wrong, with the app's message):
+  - ✓ From the pyramid to Charlemagne, more time passed than from Charlemagne until today. – From about 2600 BC to 800 is around 3400 years; from 800 until today is only a good 1200.
+  - ✗ From the pyramid to Charlemagne, as much time passed as from Charlemagne until today. – In the list the events are evenly spaced. On the timeline the gaps are very different.
+  - ✗ From Charlemagne to printing, less time passed than from printing until today. – From 800 to 1450 is 650 years; from 1450 until today is just under 600.
+  - ✗ From printing to the fall of the Wall, more time passed than from Charlemagne to printing. – From printing to the fall of the Wall is around 540 years; from Charlemagne to printing is 650.
+- Solution: From the pyramid to Charlemagne, more time passed than from Charlemagne until today.
+- Explanation: On an exact timeline the length of a gap shows how much time has passed. The biggest gap is between the pyramid and Charlemagne.
 - Link: [../?via=tutor#zeitleiste-reihenfolge](../?via=tutor#zeitleiste-reihenfolge)
 
 ### Exercise zeitleiste-abstand
 
-- Task: Charlemagne became emperor in 800. Gutenberg printed about 1450. How many years lie between?
+- Task: Gutenberg printed about 1450. The Berlin Wall fell in 1989. About how many years lie between? Work with 1450.
 - Answer format: type a number (years)
-- Solution: 650 years
-- Explanation: Both years are after the birth of Christ (AD). So you work out 1450 − 800 = 650.
+- Solution: 539 years
+- Explanation: Both years are after the birth of Christ (AD). So you work out 1989 − 1450 = 539.
 - Typical mistakes and what the app says:
-  - 2250: You added 800 and 1450. But for the gap you have to subtract: later year minus earlier year.
+  - 3439: You added 1450 and 1989. But for the gap you have to subtract: later year minus earlier year.
+  - 650: That is the gap from 800 to 1450. Here you need the gap from 1450 to 1989.
 - Link: [../?via=tutor#zeitleiste-abstand](../?via=tutor#zeitleiste-abstand)
 
 ### Exercise zeitleiste-lesen
@@ -90,8 +96,8 @@ On an exact timeline the same length means the same amount of time. The top bar 
 - Task: On an exact timeline the events A and B lie 2 cm apart, B and C 4 cm. What is right?
 - Answer format: choose one answer
 - Choices (✓ right, ✗ wrong, with the app's message):
-  - ✓ Twice as much time passes between B and C as between A and B. – On an exact timeline the length of the gap shows how much time has passed.
   - ✗ Half as much time passes between B and C as between A and B. – The bigger gap means more time, not less.
+  - ✓ Twice as much time passes between B and C as between A and B. – On an exact timeline the length of the gap shows how much time has passed.
   - ✗ The same time passes in both gaps, because it is always two events. – What counts is how long the gap is, not how many events mark it.
   - ✗ You cannot say anything, because you do not know the years. – You can compare even without years: the longer gap means more time.
 - Solution: Twice as much time passes between B and C as between A and B.

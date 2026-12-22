@@ -45,7 +45,7 @@ Ereignisse auf einem Zeitstrahl ordnen und Abstände erkennen.
 
 Wann waren vier Ereignisse aus ganz verschiedenen Zeiten? Das zeigt der große Zeitstrahl, eine Linie, auf der links das Frühere und rechts das Spätere steht. Sein oberer Balken zeigt die Epochen, also die großen Abschnitte der Geschichte.
 
-Darunter liegt ein Ausschnitt. Dort steht für jedes Ereignis eine Nummer. Die Liste darunter sagt, welches Ereignis zu welcher Nummer gehört. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
+Darunter liegt ein genauer Zeitstrahl. Dort steht für jedes Ereignis eine Nummer. Die Liste darunter sagt, welches Ereignis zu welcher Nummer gehört. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
 
 Interaktiv: Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neuzeit. Eingetragen sind: um 2600 v. Chr. Bau der Cheops-Pyramide, 800 Karl der Große wird Kaiser, um 1450 Gutenbergs Buchdruck, 1989 Fall der Berliner Mauer.
 
@@ -53,13 +53,13 @@ Interaktiv: Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neu
 
 ### Reihenfolge und Abstand
 
-Ein Zeitstrahl, auch **Zeitleiste** genannt, zeigt zwei Dinge. Er zeigt die **Reihenfolge**, also was früher und was später war. Und er zeigt den **Abstand**, also wie viele Jahre dazwischen liegen.
+Ein Zeitstrahl zeigt zwei Dinge. Er zeigt die **Reihenfolge**, also was früher und was später war. Und er zeigt den **Abstand**, also wie viele Jahre dazwischen liegen.
 
 Den Abstand kannst du aus den Jahreszahlen ausrechnen. Liegen beide Jahre nach Christi Geburt, rechnest du spätere Zahl minus frühere Zahl. Von 800 bis 1450 sind es also 1450 − 800 = 650 Jahre.
 
 Auf einem genauen Zeitstrahl bedeutet eine gleich lange Strecke gleich viel Zeit. Der obere Balken im großen Zeitstrahl ist dagegen **gestaucht**, also zusammengedrückt. Die Urgeschichte, die Zeit vor der Schrift, war nämlich viel länger, als der Balken zeigt. Das Zeichen ≈ im Balken sagt dir: Hier fehlt ein großes Stück.
 
-- **Zeitleiste**: Ein anderes Wort für Zeitstrahl. Er zeigt, in welcher Reihenfolge Ereignisse waren und wie viel Zeit dazwischen liegt.
+Auch die anderen Abschnitte des oberen Balkens sind nicht maßstabsgetreu: Ihre Länge passt nicht genau zu ihrer Dauer. Die Antike dauerte zum Beispiel viel länger als das Mittelalter. Genau ist nur der untere Zeitstrahl.
 
 ### Üben
 
@@ -69,20 +69,26 @@ Auf einem genauen Zeitstrahl bedeutet eine gleich lange Strecke gleich viel Zeit
 
 ### Aufgabe zeitleiste-reihenfolge
 
-- Aufgabe: Bringe die Ereignisse in die richtige Reihenfolge, das Früheste zuerst.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Der Bau der Cheops-Pyramide, 2. Karl der Große wird Kaiser, 3. Gutenbergs Buchdruck, 4. Der Fall der Berliner Mauer
-- Erklärung: Die Pyramide entstand um 2600 v. Chr., Karl der Große wurde im Jahr 800 Kaiser, Gutenberg druckte um 1450 und die Mauer fiel 1989.
+- Aufgabe: Vergleiche die Abstände auf dem genauen Zeitstrahl. Welcher Satz stimmt?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Von der Pyramide bis zu Karl dem Großen verging mehr Zeit als von Karl bis heute. – Von etwa 2600 v. Chr. bis 800 sind es rund 3400 Jahre, von 800 bis heute nur gut 1200.
+  - ✗ Von der Pyramide bis zu Karl dem Großen verging so viel Zeit wie von Karl bis heute. – In der Liste stehen die Ereignisse gleich weit untereinander. Auf dem Zeitstrahl sind die Lücken aber sehr verschieden.
+  - ✗ Von Karl dem Großen bis zum Buchdruck verging weniger Zeit als vom Buchdruck bis heute. – Von 800 bis 1450 sind es 650 Jahre, von 1450 bis heute nur knapp 600.
+  - ✗ Vom Buchdruck bis zum Fall der Mauer verging mehr Zeit als von Karl bis zum Buchdruck. – Vom Buchdruck bis zum Mauerfall sind es rund 540 Jahre, von Karl bis zum Buchdruck 650.
+- Lösung: Von der Pyramide bis zu Karl dem Großen verging mehr Zeit als von Karl bis heute.
+- Erklärung: Auf einem genauen Zeitstrahl zeigt die Länge der Lücke, wie viel Zeit vergangen ist. Die größte Lücke liegt zwischen der Pyramide und Karl dem Großen.
 - Link: [../?via=tutor#zeitleiste-reihenfolge](../?via=tutor#zeitleiste-reihenfolge)
 
 ### Aufgabe zeitleiste-abstand
 
-- Aufgabe: Karl der Große wurde im Jahr 800 Kaiser. Gutenberg druckte um 1450. Wie viele Jahre liegen dazwischen?
+- Aufgabe: Gutenberg druckte um 1450. Die Berliner Mauer fiel 1989. Wie viele Jahre liegen ungefähr dazwischen? Rechne mit 1450.
 - Antwortformat: eine Zahl eintippen (Jahre)
-- Lösung: 650 Jahre
-- Erklärung: Beide Jahre liegen nach Christi Geburt (n. Chr.). Deshalb rechnest du 1450 − 800 = 650.
+- Lösung: 539 Jahre
+- Erklärung: Beide Jahre liegen nach Christi Geburt (n. Chr.). Deshalb rechnest du 1989 − 1450 = 539.
 - Typische Fehler und was die App sagt:
-  - 2250: Du hast 800 und 1450 zusammengezählt. Für den Abstand musst du aber abziehen: spätere Zahl minus frühere Zahl.
+  - 3439: Du hast 1450 und 1989 zusammengezählt. Für den Abstand musst du aber abziehen: spätere Zahl minus frühere Zahl.
+  - 650: Das ist der Abstand von 800 bis 1450. Gefragt ist hier der Abstand von 1450 bis 1989.
 - Link: [../?via=tutor#zeitleiste-abstand](../?via=tutor#zeitleiste-abstand)
 
 ### Aufgabe zeitleiste-lesen
@@ -90,8 +96,8 @@ Auf einem genauen Zeitstrahl bedeutet eine gleich lange Strecke gleich viel Zeit
 - Aufgabe: Auf einem genauen Zeitstrahl liegen die Ereignisse A und B 2 cm auseinander, B und C 4 cm. Was stimmt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Zwischen B und C vergeht doppelt so viel Zeit wie zwischen A und B. – Auf einem genauen Zeitstrahl zeigt die Länge der Strecke, wie viel Zeit vergangen ist.
   - ✗ Zwischen B und C vergeht halb so viel Zeit wie zwischen A und B. – Ein größerer Abstand bedeutet mehr Zeit, nicht weniger.
+  - ✓ Zwischen B und C vergeht doppelt so viel Zeit wie zwischen A und B. – Auf einem genauen Zeitstrahl zeigt die Länge der Strecke, wie viel Zeit vergangen ist.
   - ✗ Zwischen beiden Abständen vergeht gleich viel Zeit, weil es immer zwei Ereignisse sind. – Es kommt darauf an, wie lang der Abstand ist, nicht wie viele Ereignisse ihn begrenzen.
   - ✗ Man kann nichts sagen, weil man die Jahreszahlen nicht kennt. – Auch ohne Jahreszahlen kannst du vergleichen: Die längere Strecke bedeutet mehr Zeit.
 - Lösung: Zwischen B und C vergeht doppelt so viel Zeit wie zwischen A und B.

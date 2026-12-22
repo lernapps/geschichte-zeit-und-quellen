@@ -84,9 +84,9 @@ Damit du dabei den Überblick behältst, hilft dir der Zeitstrahl. Ganz rechts a
 - Aufgabe: Mia liest heute das Tagebuch ihrer Uroma. Die Uroma schrieb den Eintrag 1950. Wo liegt für Mia der Tag, an dem die Uroma schrieb?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ In der Vergangenheit, denn es ist schon geschehen. – Es kommt darauf an, wann etwas geschah, nicht wann wir es lesen.
   - ✗ In der Gegenwart, denn Mia liest es jetzt. – Mia liest jetzt, aber das Schreiben geschah 1950. Gegenwart ist nur der Augenblick, in dem etwas geschieht.
   - ✗ In der Gegenwart, denn das Tagebuch gibt es noch. – Das Tagebuch gibt es noch, der Tag des Schreibens liegt aber hinter uns. Das Tagebuch ist eine Spur davon.
+  - ✓ In der Vergangenheit, denn es ist schon geschehen. – Es kommt darauf an, wann etwas geschah, nicht wann wir es lesen.
   - ✗ In der Zukunft, denn Mia kennt den Inhalt noch nicht. – Ob jemand etwas kennt, ändert nichts daran, wann es geschah.
 - Lösung: In der Vergangenheit, denn es ist schon geschehen.
 - Erklärung: Vergangenheit ist alles, was schon geschehen ist, auch wenn wir erst heute davon erfahren.
@@ -107,10 +107,10 @@ Damit du dabei den Überblick behältst, hilft dir der Zeitstrahl. Ganz rechts a
 - Aufgabe: Was gehört zum Fach Geschichte?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Was Menschen früher getan und hinterlassen haben und wie es bis heute wirkt. – Das Fach Geschichte fragt, was damals war und was das mit heute zu tun hat.
-  - ✗ Nur die Taten von Königen und Kaisern und die großen Kriege. – Auch das Leben einfacher Menschen gehört dazu, zum Beispiel Mias Familie.
-  - ✗ Nur Ereignisse, die in Büchern mit Jahreszahlen stehen. – Vieles wissen wir nicht aus Büchern, sondern aus alten Dingen und Erzählungen.
-  - ✗ Nur Dinge, die mehr als hundert Jahre zurückliegen. – Auch gestern ist schon Vergangenheit. Deshalb gehören auch die letzten Jahre zur Geschichte.
-- Lösung: Was Menschen früher getan und hinterlassen haben und wie es bis heute wirkt.
+  - ✗ Was berühmte Menschen früher taten und welche Kriege sie geführt haben. – Auch das Leben einfacher Menschen gehört dazu, zum Beispiel Mias Familie.
+  - ✓ Was Menschen früher taten und erlebten und wie es noch heute nachwirkt. – Das Fach Geschichte fragt, was damals war und was das mit heute zu tun hat.
+  - ✗ Was Menschen früher taten, soweit es in alten Büchern aufgeschrieben ist. – Vieles wissen wir nicht aus Büchern, sondern aus alten Dingen und Erzählungen.
+  - ✗ Was Menschen vor mehr als hundert Jahren taten, aber nicht die Zeit danach. – Auch gestern ist schon Vergangenheit. Deshalb gehören auch die letzten Jahre zur Geschichte.
+- Lösung: Was Menschen früher taten und erlebten und wie es noch heute nachwirkt.
 - Erklärung: Das Fach Geschichte beschäftigt sich mit allem, was Menschen in der Vergangenheit getan und erlebt haben, und mit den Folgen bis heute.
 - Link: [../?via=tutor#vergangenheit-geschichte](../?via=tutor#vergangenheit-geschichte)
