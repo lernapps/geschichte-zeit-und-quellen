@@ -16,55 +16,55 @@ blocks:
       - type: text
         text:
           de: |
-            Vieles aus früherer Zeit liegt in der Erde. Wie findet man heraus, was davon älter ist? Stell dir dazu eine Übungsgrabung im Schulgarten vor. Sie ist erfunden. Die Klasse gräbt ein Loch, weil sie nach alten Dingen sucht. Sie findet vier Dinge in vier Erdschichten.
+            Vieles aus früherer Zeit liegt in der Erde. Wie findet man heraus, was davon älter ist? Stell dir dazu eine Übungsgrabung im Schulgarten vor. Sie ist erfunden. Die Klasse gräbt ein Loch, weil sie nach alten Dingen sucht. Sie findet vier Tonscherben in vier Erdschichten und nennt sie A, B, C und D.
 
-            Wo lag welches Ding? Das Bild zeigt die Seitenwand der Grabung.
+            Wo lag welche Scherbe? Das Bild zeigt die Seitenwand der Grabung.
           en: |
-            Many things from the past lie in the ground. How can you find out which of them are older? Imagine a practice dig in a school garden. It is invented. The class digs a hole because they are looking for old things. They find four things in four layers of soil.
+            Many things from the past lie in the ground. How can you find out which of them are older? Imagine a practice dig in a school garden. It is invented. The class digs a hole because they are looking for old things. They find four pottery shards in four layers of soil and call them A, B, C and D.
 
-            Where did each thing lie? The picture shows the side wall of the dig.
+            Where did each shard lie? The picture shows the side wall of the dig.
       - type: labelled-figure
         image: images/grabung.svg
         alt:
-          de: "Seitenwand einer Grabung mit vier Erdschichten. In der obersten Schicht liegt 1 eine Plastikflasche, in der zweiten 2 eine Murmel, in der dritten 3 eine Münze und in der untersten 4 eine Tonscherbe."
-          en: "Side wall of a dig with four layers of soil. In the top layer lies 1 a plastic bottle, in the second 2 a marble, in the third 3 a coin and in the lowest 4 a pottery shard."
+          de: "Seitenwand einer Grabung mit vier Erdschichten. In jeder liegt eine Tonscherbe: in der obersten Schicht Scherbe C, in der zweiten Scherbe A, in der dritten Scherbe D und in der untersten Scherbe B."
+          en: "Side wall of a dig with four layers of soil. There is a pottery shard in each: shard C in the top layer, shard A in the second, shard D in the third and shard B in the lowest."
         caption:
           de: Übungsgrabung im Schulgarten (erfunden)
           en: Practice dig in a school garden (invented)
         legend: true
         labels:
-          - { marker: "1", x: 31, y: 19, text: { de: Plastikflasche, en: Plastic bottle } }
-          - { marker: "2", x: 65, y: 42, text: { de: Murmel, en: Marble } }
-          - { marker: "3", x: 35, y: 65, text: { de: Münze, en: Coin } }
-          - { marker: "4", x: 73, y: 90, text: { de: Tonscherbe, en: Pottery shard } }
+          - { marker: "A", x: 66, y: 42, text: { de: "Scherbe A", en: "Shard A" } }
+          - { marker: "B", x: 52, y: 89, text: { de: "Scherbe B", en: "Shard B" } }
+          - { marker: "C", x: 31, y: 20, text: { de: "Scherbe C", en: "Shard C" } }
+          - { marker: "D", x: 35, y: 65, text: { de: "Scherbe D", en: "Shard D" } }
         source: { de: eigene Zeichnung, en: own drawing }
         author: Oliver Jägle
         licence: CC0-1.0
       - type: ordering
         id: archaeologie-schichten
         text:
-          de: "Ordne die Funde aus der Grabung nach ihrem Alter, den ältesten zuerst. Niemand hat die Erdschichten durchwühlt."
-          en: "Put the finds from the dig in order of age, the oldest first. Nobody has stirred up the layers of soil."
+          de: "Ordne die Scherben aus der Grabung nach ihrem Alter, die älteste zuerst. Niemand hat die Erdschichten durchwühlt."
+          en: "Put the shards from the dig in order of age, the oldest first. Nobody has stirred up the layers of soil."
         material:
           - type: labelled-figure
             image: images/grabung.svg
             alt:
-              de: "Seitenwand einer Grabung mit vier Erdschichten. In der obersten Schicht liegt 1 eine Plastikflasche, in der zweiten 2 eine Murmel, in der dritten 3 eine Münze und in der untersten 4 eine Tonscherbe."
-              en: "Side wall of a dig with four layers of soil. In the top layer lies 1 a plastic bottle, in the second 2 a marble, in the third 3 a coin and in the lowest 4 a pottery shard."
+              de: "Seitenwand einer Grabung mit vier Erdschichten. In jeder liegt eine Tonscherbe: in der obersten Schicht Scherbe C, in der zweiten Scherbe A, in der dritten Scherbe D und in der untersten Scherbe B."
+              en: "Side wall of a dig with four layers of soil. There is a pottery shard in each: shard C in the top layer, shard A in the second, shard D in the third and shard B in the lowest."
             legend: true
             labels:
-              - { marker: "1", x: 31, y: 19, text: { de: Plastikflasche, en: Plastic bottle } }
-              - { marker: "2", x: 65, y: 42, text: { de: Murmel, en: Marble } }
-              - { marker: "3", x: 35, y: 65, text: { de: Münze, en: Coin } }
-              - { marker: "4", x: 73, y: 90, text: { de: Tonscherbe, en: Pottery shard } }
+              - { marker: "A", x: 66, y: 42, text: { de: "Scherbe A", en: "Shard A" } }
+              - { marker: "B", x: 52, y: 89, text: { de: "Scherbe B", en: "Shard B" } }
+              - { marker: "C", x: 31, y: 20, text: { de: "Scherbe C", en: "Shard C" } }
+              - { marker: "D", x: 35, y: 65, text: { de: "Scherbe D", en: "Shard D" } }
             source: { de: eigene Zeichnung, en: own drawing }
             author: Oliver Jägle
             licence: CC0-1.0
         items:
-          - { de: Die Tonscherbe, en: The pottery shard }
-          - { de: Die Münze, en: The coin }
-          - { de: Die Murmel, en: The marble }
-          - { de: Die Plastikflasche, en: The plastic bottle }
+          - { de: "Scherbe B", en: "Shard B" }
+          - { de: "Scherbe D", en: "Shard D" }
+          - { de: "Scherbe A", en: "Shard A" }
+          - { de: "Scherbe C", en: "Shard C" }
         explanation:
           de: "Neue Erde legt sich über die alte. Deshalb ist älter, was weiter unten liegt. Das gilt aber nur, wenn niemand die Schichten durchwühlt hat."
           en: "New soil settles on top of old soil. So what lies further down is older. But this is only true if nobody has stirred up the layers."
@@ -77,17 +77,17 @@ blocks:
       - type: text
         text:
           de: |
-            **Archäologinnen und Archäologen** erforschen die Vergangenheit mit **Funden**, also mit Dingen, die sie ausgraben. Damit ein Fund etwas erzählen kann, arbeiten sie in drei Schritten:
+            **Archäologinnen und Archäologen** erforschen die Vergangenheit mit **Funden**, also mit Dingen, die sie ausgraben. Damit ein Fund etwas erzählen kann, arbeiten sie in drei Schritten. Vorher suchen sie eine Fundstelle aus und stecken sie ab: Sie markieren, wo sie graben.
 
             1. **Ausgraben:** Sie tragen die Erde vorsichtig Schicht für Schicht ab. Sie fotografieren, zeichnen und messen, wo jeder Fund liegt. Denn nach dem Ausgraben kann man das nicht mehr sehen.
-            2. **Datieren:** Sie bestimmen das Alter. Dabei hilft die Lage: Tiefere Schichten sind älter, wenn niemand sie durchwühlt hat. Bei Holz oder Knochen misst man, wie viel von einem bestimmten Kohlenstoff noch da ist (**Radiokarbonmethode**). Sie reicht nur etwa 50 000 Jahre zurück und nennt kein genaues Jahr, sondern einen Zeitraum. Auch eine Münze hilft: Sie zeigt, dass der Fund nicht älter sein kann als ihre Prägung, also das Jahr, in dem man sie herstellte.
-            3. **Deuten:** Sie erklären, was der Fund bedeutet. Dazu fragen sie, wozu er diente, wer ihn benutzte und was er über das Leben damals sagt.
+            2. **Datieren:** Sie bestimmen das Alter. Dabei hilft die Lage: Tiefere Schichten sind älter, wenn niemand sie durchwühlt hat. Bei Holz oder Knochen misst man, wie viel von einem bestimmten Kohlenstoff noch da ist (**Radiokarbonmethode**). Sie reicht nur etwa 50 000 Jahre zurück und nennt kein genaues Jahr, sondern einen Zeitraum. Auch eine Münze hilft: Liegt sie in einer ungestörten Schicht, ist diese Schicht nicht vor der Zeit entstanden, in der die Münze geprägt, also hergestellt, wurde.
+            3. **Deuten:** Sie erklären, was der Fund bedeutet. Dazu fragen sie, wozu er diente, wer ihn benutzte und was er über das Leben damals sagt. Am Ende veröffentlichen sie die Ergebnisse, damit andere sie lesen und prüfen können.
           en: |
-            **Archaeologists** study the past with **finds**, that is, things they dig up. So that a find can tell them something, they work in three steps:
+            **Archaeologists** study the past with **finds**, that is, things they dig up. So that a find can tell them something, they work in three steps. Before that, they choose a site and mark it out: they show where they will dig.
 
             1. **Digging:** They remove the soil carefully, layer by layer. They photograph, draw and measure where every find lies. This is because nobody can see that any more after the dig.
-            2. **Dating:** They work out the age. The position helps: deeper layers are older if nobody has stirred them up. For wood or bone you measure how much of a certain kind of carbon is left (**radiocarbon dating**). It only reaches back about 50 000 years and does not give an exact year but a time span. A coin helps too: it shows that the find cannot be older than when the coin was minted, that is, made.
-            3. **Interpreting:** They explain what the find means. To do this they ask what it was for, who used it and what it says about life back then.
+            2. **Dating:** They work out the age. The position helps: deeper layers are older if nobody has stirred them up. For wood or bone you measure how much of a certain kind of carbon is left (**radiocarbon dating**). It only reaches back about 50 000 years and does not give an exact year but a time span. A coin helps too: if it lies in an undisturbed layer, this layer did not form before the time when the coin was minted, that is, made.
+            3. **Interpreting:** They explain what the find means. To do this they ask what it was for, who used it and what it says about life back then. In the end they publish the results, so that others can read and check them.
       - type: definition
         term: { de: Archäologie, en: Archaeology }
         explanation:
@@ -129,7 +129,22 @@ blocks:
           de: "Wie kann man das Alter eines Fundes bestimmen? Wähle alle richtigen Wege."
           en: "How can you work out the age of a find? Choose all the right ways."
         options:
-          - text: { de: "Man schaut, in welcher Erdschicht er lag.", en: "You look at which layer of soil it lay in." }
+          - text:
+              {
+                de: "Man prüft, wie selten und wie wertvoll der Fund heute ist.",
+                en: "You check how rare and how valuable the find is today.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch etwas Neues kann selten und teuer sein. Der Wert verrät das Alter nicht.",
+                en: "Something new can be rare and expensive too. The value does not tell the age.",
+              }
+          - text:
+              {
+                de: "Man schaut, in welcher Erdschicht der Fund gelegen hat.",
+                en: "You look at which layer of soil the find lay in.",
+              }
             correct: true
             info:
               {
@@ -138,28 +153,36 @@ blocks:
               }
           - text:
               {
-                de: "Bei Holz oder Knochen misst man den Kohlenstoff (Radiokarbonmethode).",
-                en: "For wood or bone you measure the carbon (radiocarbon dating).",
+                de: "Man schaut, wie stark der Fund zerbrochen und verschmutzt ist.",
+                en: "You look at how badly the find is broken and how dirty it is.",
               }
-            correct: true
-            info:
-              {
-                de: "Dieser Kohlenstoff wird mit der Zeit weniger. Deshalb kann man aus dem Rest das Alter berechnen.",
-                en: "There is less and less of this carbon as time goes by. So you can calculate the age from what is left.",
-              }
-          - text: { de: "Man fragt, wann eine Münze geprägt wurde.", en: "You ask when a coin was minted." }
-            correct: true
-            info:
-              {
-                de: "Liegt die Münze in der Schicht, kann die Schicht erst nach der Prägung entstanden sein.",
-                en: "If the coin lies in the layer, the layer can only have formed after the coin was minted.",
-              }
-          - text: { de: "Man fragt den Fund, wie alt er ist.", en: "You ask the find how old it is." }
             correct: false
             info:
               {
-                de: "Ein Fund kann nicht antworten. Man muss messen und vergleichen.",
-                en: "A find cannot answer. You have to measure and compare.",
+                de: "Auch Neues geht kaputt und wird schmutzig. Manches Alte ist dagegen gut erhalten.",
+                en: "New things break and get dirty too. Some old things, though, are well preserved.",
+              }
+          - text:
+              {
+                de: "Man prüft, wann eine Münze aus derselben Schicht geprägt wurde.",
+                en: "You check when a coin from the same layer was minted.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ist die Schicht ungestört, ist sie nicht vor der Prägung der Münze entstanden.",
+                en: "If the layer is undisturbed, it did not form before the coin was minted.",
+              }
+          - text:
+              {
+                de: "Man misst, wie viel Kohlenstoff in Holz oder Knochen blieb.",
+                en: "You measure how much carbon is left in wood or bone.",
+              }
+            correct: true
+            info:
+              {
+                de: "Ein bestimmter Kohlenstoff wird mit der Zeit weniger. Deshalb kann man aus dem Rest das Alter berechnen. Das heißt Radiokarbonmethode.",
+                en: "There is less and less of a certain carbon as time goes by. So you can calculate the age from what is left. This is radiocarbon dating.",
               }
         explanation:
           de: "Beim Datieren helfen die Erdschichten, die Radiokarbonmethode und Münzen."
@@ -184,44 +207,58 @@ blocks:
         options:
           - text:
               {
-                de: "Aus Quellen: Texten, Bildern, Gegenständen und Erzählungen",
-                en: "From sources: texts, pictures, objects and stories",
-              }
-            correct: true
-            info:
-              {
-                de: "Texte, Bilder, Gegenstände und Erzählungen sind die vier Arten von Quellen.",
-                en: "Texts, pictures, objects and stories are the four types of sources.",
-              }
-          - text:
-              {
-                de: "Aus Funden, die Archäologen ausgraben und datieren",
-                en: "From finds that archaeologists dig up and date",
-              }
-            correct: true
-            info:
-              {
-                de: "Funde sind meist gegenständliche Quellen. Oft sind es Überreste, also zufällig erhalten.",
-                en: "Finds are mostly object sources. Often they are unintentional sources, which survived by chance.",
-              }
-          - text:
-              { de: "Aus Darstellungen, die sich auf Quellen stützen", en: "From accounts that are based on sources" }
-            correct: true
-            info:
-              {
-                de: "Darstellungen entstehen später. Weil sie sich auf Quellen stützen, können wir auch aus ihnen lernen.",
-                en: "Accounts are made later. Because they are based on sources, we can learn from them too.",
-              }
-          - text:
-              {
-                de: "Aus dem, was ein Text sagt, ohne zu fragen, wer ihn schrieb",
-                en: "From what a text says, without asking who wrote it",
+                de: "Aus Filmen über früher, in denen die Kostüme echt aussehen",
+                en: "From films about the past in which the costumes look real",
               }
             correct: false
             info:
               {
-                de: "Dann übersiehst du, dass der Verfasser seine eigene Sicht hatte und einen Grund zu schreiben.",
-                en: "Then you miss that the writer had their own point of view and a reason for writing.",
+                de: "Ein Film kann echt wirken und doch erfunden sein. Frage, auf welche Quellen er sich stützt.",
+                en: "A film can look real and still be made up. Ask which sources it is based on.",
+              }
+          - text:
+              {
+                de: "Aus Quellen, bei denen wir fragen, wer sie warum gemacht hat",
+                en: "From sources, where we ask who made them and why",
+              }
+            correct: true
+            info:
+              {
+                de: "Quellen sind Texte, Bilder, Gegenstände und Erzählungen. Die Quellenlupe hilft, sie zu prüfen.",
+                en: "Sources are texts, pictures, objects and stories. The source lens helps to check them.",
+              }
+          - text:
+              {
+                de: "Aus Berichten von damals, weil Augenzeugen die Wahrheit kennen",
+                en: "From reports from back then, because eyewitnesses know the truth",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch Augenzeugen sehen nur aus ihrer Sicht und können sich irren.",
+                en: "Eyewitnesses also see things from their own point of view and can be wrong.",
+              }
+          - text:
+              {
+                de: "Aus Funden, deren Lage in der Erde man beim Graben festhält",
+                en: "From finds whose position in the ground is noted during the dig",
+              }
+            correct: true
+            info:
+              {
+                de: "Die Lage hilft beim Datieren. Funde sind meist gegenständliche Quellen.",
+                en: "The position helps with dating. Finds are mostly object sources.",
+              }
+          - text:
+              {
+                de: "Aus Darstellungen, die Quellen prüfen und miteinander vergleichen",
+                en: "From accounts that check sources and compare them",
+              }
+            correct: true
+            info:
+              {
+                de: "Darstellungen entstehen später. Weil sie sich auf geprüfte Quellen stützen, können wir aus ihnen lernen.",
+                en: "Accounts are made later. Because they are based on checked sources, we can learn from them.",
               }
         explanation:
           de: "Wir wissen es aus Quellen und aus Darstellungen, die sich auf geprüfte Quellen stützen. Beim Prüfen hilft die Quellenlupe."
@@ -234,8 +271,30 @@ blocks:
         options:
           - text:
               {
-                de: "Zu allgemein: Ein Brief zeigt nur die Sicht eines Menschen.",
-                en: "Too general: a letter shows only one person's point of view.",
+                de: "Richtig: Wer damals lebte, weiß am besten, wie die Menschen dachten.",
+                en: "Right: whoever lived then knows best how people thought.",
+              }
+            correct: false
+            info:
+              {
+                de: "Ein Mensch kennt vor allem seine eigene Sicht. Andere dachten vielleicht anders.",
+                en: "A person mainly knows their own point of view. Others may have thought differently.",
+              }
+          - text:
+              {
+                de: "Richtig: Ein privater Brief ist ein Überrest und darum ohne eigene Sicht.",
+                en: "Right: a private letter is unintentional, so it has no point of view.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch in einem privaten Brief schreibt jemand aus seiner eigenen Sicht.",
+                en: "In a private letter, too, somebody writes from their own point of view.",
+              }
+          - text:
+              {
+                de: "Vorschnell: Der Brief zeigt zuerst einmal, wie sein Verfasser dachte.",
+                en: "Too quick: first of all, the letter shows how its writer thought.",
               }
             correct: true
             info:
@@ -245,21 +304,14 @@ blocks:
               }
           - text:
               {
-                de: "Richtig: Ein Brief aus der Zeit ist eine Quelle und zeigt, wie alle dachten.",
-                en: "Right: a letter from the time is a source and shows how everybody thought.",
-              }
-            correct: false
-            info: { de: "Ein Mensch spricht nicht für alle.", en: "One person does not speak for everybody." }
-          - text:
-              {
-                de: "Falsch: Ein Brief ist keine Quelle, weil ihn nur eine Person schrieb.",
-                en: "Wrong: a letter is not a source, because only one person wrote it.",
+                de: "Falsch: Erst ein Schulbuch kann zeigen, wie die Menschen damals dachten.",
+                en: "Wrong: only a textbook can show how people thought back then.",
               }
             correct: false
             info:
               {
-                de: "Auch ein Brief von einem einzigen Menschen ist eine Quelle. Er zeigt aber nur dessen Sicht.",
-                en: "A letter by just one person is a source too. But it only shows that person's point of view.",
+                de: "Ein Schulbuch entsteht später und stützt sich selbst auf Quellen wie diesen Brief.",
+                en: "A textbook is made later and is itself based on sources like this letter.",
               }
         explanation:
           de: "Für ein gutes Urteil brauchst du mehrere Quellen, am besten verschiedene Arten. Frage bei jeder: Wer? Für wen? Warum?"

@@ -26,7 +26,7 @@ blocks:
         origin:
           author: Gaius Julius Caesar
           work: { de: "Der Gallische Krieg, Buch 1, Kapitel 1", en: "The Gallic War, book 1, chapter 1" }
-          year: { de: um 50 v. Chr., en: about 50 BC }
+          year: { de: um 50 vor Christus, en: about 50 BC }
         source: { de: "eigene Übersetzung aus dem Lateinischen", en: "own translation from the Latin" }
         licence: CC0-1.0
       - type: text
@@ -38,35 +38,35 @@ blocks:
       - type: single-choice
         id: quelle-welcher
         text:
-          de: "Du willst wissen, wie Caesar selbst um 50 v. Chr. über seinen Krieg dachte. Welchen Text nimmst du und warum?"
-          en: "You want to know how Caesar himself thought about his war about 50 BC. Which text do you take and why?"
+          de: "Du willst wissen, wie ein Mensch, der damals dabei war, Gallien beschrieb. Welchen Text nimmst du und warum?"
+          en: "You want to know how somebody who was there at the time described Gaul. Which text do you take and why?"
         options:
           - text:
               {
-                de: "Text A, denn er entstand zu Caesars Zeit und stammt von ihm.",
-                en: "Text A, because it was made in Caesar's time and comes from him.",
-              }
-            correct: true
-            info:
-              {
-                de: "Caesar schrieb den Satz selbst und damals. Deshalb zeigt er dir, wie Caesar die Dinge sah.",
-                en: "Caesar wrote the sentence himself, at that time. That is why it shows you how Caesar saw things.",
-              }
-          - text:
-              {
-                de: "Text B, denn er ist genauer, weil er mehr Jahre und Namen nennt.",
-                en: "Text B, because it is more exact, as it names more years and names.",
+                de: "Text B, denn er ist genauer und nennt mehr Jahre und Namen.",
+                en: "Text B, because it is more exact and gives more years and names.",
               }
             correct: false
             info:
               {
-                de: "Text B wurde rund 2000 Jahre später geschrieben. Deshalb zeigt er nicht, wie Caesar selbst die Dinge sah.",
-                en: "Text B was written about 2000 years later. So it does not show how Caesar himself saw things.",
+                de: "Text B wurde rund 2000 Jahre später geschrieben. Sein Verfasser hat das alte Gallien also nie gesehen.",
+                en: "Text B was written about 2000 years later. So its writer never saw ancient Gaul.",
               }
           - text:
               {
-                de: "Beide gleich, denn beide sprechen über Caesar und Gallien.",
-                en: "Both the same, because both speak about Caesar and Gaul.",
+                de: "Text A, denn sein Verfasser lebte damals und kannte das Land.",
+                en: "Text A, because its writer lived then and knew the land.",
+              }
+            correct: true
+            info:
+              {
+                de: "Caesar schrieb den Satz selbst und damals. Er war in Gallien. Deshalb zeigt der Satz, wie er das Land sah.",
+                en: "Caesar wrote the sentence himself, at that time. He was in Gaul. That is why it shows how he saw the land.",
+              }
+          - text:
+              {
+                de: "Beide gleich, denn beide sprechen über Caesar und über Gallien.",
+                en: "Both the same, because both speak about Caesar and about Gaul.",
               }
             correct: false
             info:
@@ -76,8 +76,8 @@ blocks:
               }
           - text:
               {
-                de: "Keinen, denn alte Texte zeigen nur Vermutungen.",
-                en: "Neither, because old texts show only guesses.",
+                de: "Keinen von beiden, denn so alte Texte enthalten nur Vermutungen.",
+                en: "Neither of them, because such old texts contain only guesses.",
               }
             correct: false
             info:
@@ -163,12 +163,6 @@ blocks:
           de: "Du erforschst, wie man 1930 in einer Stadt lebte. Was davon ist eine Quelle für diese Zeit? Wähle alle."
           en: "You are studying how people lived in a town in 1930. Which of these is a source for that time? Choose all."
         options:
-          - text: { de: Ein Foto vom Markt aus dem Jahr 1930, en: A photo of the market from 1930 }
-            correct: true
-            info: { de: "Das Foto stammt aus der Zeit selbst.", en: "The photo comes from the time itself." }
-          - text: { de: "Ein Brief, den ein Händler 1930 schrieb", en: "A letter that a trader wrote in 1930" }
-            correct: true
-            info: { de: "Auch der Brief stammt aus der Zeit.", en: "The letter also comes from the time." }
           - text: { de: Ein Geschichtsbuch von 2020 über die Stadt, en: A history book from 2020 about the town }
             correct: false
             info:
@@ -176,6 +170,9 @@ blocks:
                 de: "Das Buch entstand viel später. Deshalb ist es eine Darstellung.",
                 en: "The book was written much later. So it is an account.",
               }
+          - text: { de: Ein Foto vom Markt aus dem Jahr 1930, en: A photo of the market from 1930 }
+            correct: true
+            info: { de: "Das Foto stammt aus der Zeit selbst.", en: "The photo comes from the time itself." }
           - text: { de: Ein Film von 2015 über das Leben damals, en: A film from 2015 about life back then }
             correct: false
             info:
@@ -183,6 +180,9 @@ blocks:
                 de: "Der Film entstand viel später. Deshalb ist er eine Darstellung.",
                 en: "The film was made much later. So it is an account.",
               }
+          - text: { de: "Ein Brief, den ein Händler 1930 schrieb", en: "A letter that a trader wrote in 1930" }
+            correct: true
+            info: { de: "Auch der Brief stammt aus der Zeit.", en: "The letter also comes from the time." }
         explanation:
           de: "Frage dich immer: Wann ist es entstanden? Stammt es aus der Zeit selbst, ist es eine Quelle. Berichtet es später darüber, ist es eine Darstellung."
           en: "Always ask: When was it made? If it comes from the time itself, it is a source. If it tells about that time later, it is an account."
@@ -192,6 +192,28 @@ blocks:
           de: "Ein erfundener Stadtschreiber arbeitet für den Rat, der die Stadt regiert. 1600 schreibt er, der Rat habe nie einen Fehler gemacht. Wie gehst du mit dieser Quelle um?"
           en: "An invented town clerk works for the council that runs the town. In 1600 he writes that the council never made a mistake. How do you deal with this source?"
         options:
+          - text:
+              {
+                de: "Ich glaube es, denn er hat damals gelebt und alles selbst gesehen.",
+                en: "I believe it, because he lived then and saw it all himself.",
+              }
+            correct: false
+            info:
+              {
+                de: "Auch wer dabei war, sieht nur aus seiner Sicht. Oft will er mit seinem Text etwas erreichen.",
+                en: "Even somebody who was there sees things from their own point of view. Often they want to achieve something with their text.",
+              }
+          - text:
+              {
+                de: "Ich glaube es nicht, denn so alte Quellen sind meistens gefälscht.",
+                en: "I do not believe it, because such old sources are mostly fakes.",
+              }
+            correct: false
+            info:
+              {
+                de: "Alter allein sagt nichts darüber, ob etwas stimmt.",
+                en: "Age alone says nothing about whether something is true.",
+              }
           - text:
               {
                 de: "Ich frage, für wen und warum er schrieb, und suche weitere Quellen.",
@@ -205,30 +227,8 @@ blocks:
               }
           - text:
               {
-                de: "Ich glaube es, denn er hat damals gelebt und es gesehen.",
-                en: "I believe it, because he lived then and saw it.",
-              }
-            correct: false
-            info:
-              {
-                de: "Auch wer dabei war, sieht nur aus seiner Sicht. Oft will er mit seinem Text etwas erreichen.",
-                en: "Even somebody who was there sees things from their own point of view. Often they want to achieve something with their text.",
-              }
-          - text:
-              {
-                de: "Ich glaube es nicht, denn die Quelle ist sehr alt.",
-                en: "I do not believe it, because the source is very old.",
-              }
-            correct: false
-            info:
-              {
-                de: "Alter allein sagt nichts darüber, ob etwas stimmt.",
-                en: "Age alone says nothing about whether something is true.",
-              }
-          - text:
-              {
-                de: "Ich nehme es als Darstellung, denn es ist ein Bericht.",
-                en: "I take it as an account, because it is a report.",
+                de: "Ich nehme es als Darstellung, denn er berichtet darin über den Rat.",
+                en: "I take it as an account, because he reports on the council in it.",
               }
             correct: false
             info:

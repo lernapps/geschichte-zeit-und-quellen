@@ -44,8 +44,8 @@ blocks:
                 jahr: 1791,
               }
           texte:
-            massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
-            ausschnitt: { de: Ausschnitt, en: Close-up }
+            massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: the big timeline" }
+            ausschnitt: { de: Genauer Zeitstrahl, en: Exact timeline }
             kaestchen: { de: "", en: "" }
             satz:
               de: "Zeitstrahl mit drei Spuren der Vergangenheit: die Porta Nigra um 170, der Kölner Dom ab 1248, das Brandenburger Tor 1791."
@@ -76,6 +76,17 @@ blocks:
                 de: "Menschen haben es gebaut, weil sie an etwas erinnern wollten. Es steht noch heute.",
                 en: "People built it because they wanted to remember something. It is still there today.",
               }
+          - text:
+              {
+                de: "Der Nachbau einer Ritterburg in einem Freizeitpark",
+                en: "A copy of a knight's castle in a theme park",
+              }
+            correct: false
+            info:
+              {
+                de: "Der Nachbau ist neu. Er zeigt, wie man sich heute eine Burg von früher vorstellt. Er ist aber nicht aus früherer Zeit übrig.",
+                en: "The copy is new. It shows how people today imagine a castle of the past. But it is not left over from an earlier time.",
+              }
           - text: { de: Ein Straßenname wie „Gerberstraße“, en: A street name like "Tanners Street" }
             correct: true
             info:
@@ -89,17 +100,6 @@ blocks:
               {
                 de: "Durch das Tor kam man in die Stadt. Es zeigt, dass früher eine Mauer die Stadt schützte.",
                 en: "People came into the town through this gate. It shows that a wall used to protect the town.",
-              }
-          - text:
-              {
-                de: "Der Nachbau einer Ritterburg in einem Freizeitpark",
-                en: "A copy of a knight's castle in a theme park",
-              }
-            correct: false
-            info:
-              {
-                de: "Der Nachbau ist neu. Er zeigt, wie man sich heute eine Burg von früher vorstellt. Er ist aber nicht aus früherer Zeit übrig.",
-                en: "The copy is new. It shows how people today imagine a castle of the past. But it is not left over from an earlier time.",
               }
         explanation:
           de: "Eine Spur ist etwas, das aus früherer Zeit übrig ist und heute noch da ist."
@@ -138,30 +138,25 @@ blocks:
           en: "What does each trace tell you about the past? Match."
         pairs:
           - {
-              left: { de: "Der Straßenname „Gerberstraße“", en: 'The street name "Tanners Street"' },
+              left: { de: "Tief abgetretene Stufen in einem alten Haus", en: "Deeply worn steps in an old house" },
               right:
-                {
-                  de: "Dort arbeiteten früher Gerber, die aus Tierhäuten Leder machten.",
-                  en: "Tanners who made leather used to work there.",
-                },
+                { de: "Hier sind lange Zeit viele Menschen gegangen.", en: "Many people walked here for a long time." },
             }
           - {
-              left: { de: "Ein altes Stadttor", en: "An old town gate" },
-              right: { de: "Früher schützte eine Mauer die Stadt.", en: "A wall used to protect the town." },
+              left:
+                { de: "Ein Eisenring außen an einer alten Hauswand", en: "An iron ring on the outside of an old wall" },
+              right: { de: "Hier hat man früher oft Tiere angebunden.", en: "People often tied up animals here." },
             }
           - {
-              left: { de: "Ein Denkmal auf dem Marktplatz", en: "A monument in the market square" },
-              right:
-                {
-                  de: "Menschen wollten an eine Person oder ein Ereignis erinnern.",
-                  en: "People wanted to remember a person or an event.",
-                },
+              left: { de: "Ein zugemauertes Fenster in einer Hauswand", en: "A bricked-up window in a house wall" },
+              right: { de: "Hier hat jemand das Haus später umgebaut.", en: "Somebody changed the house here later." },
             }
         distractors:
-          - { de: "Dort wurde früher Getreide gelagert.", en: "Grain used to be stored there." }
+          - { de: "Hier haben früher sehr reiche Leute gewohnt.", en: "Very rich people used to live here." }
+          - { de: "Hier hat es früher einmal heftig gebrannt.", en: "There was once a big fire here." }
         explanation:
-          de: "Jede Spur gibt einen anderen Hinweis: Der Name erzählt von einem Beruf, das Tor vom Schutz der Stadt, das Denkmal vom Erinnern."
-          en: "Each trace gives a different hint: the name tells about a job, the gate about protecting the town, the monument about remembering."
+          de: "Jede Spur gibt einen Hinweis: Stufen nutzen sich durch viele Schritte ab, an Ringen band man Tiere an, und ein zugemauertes Fenster zeigt einen Umbau. Ganz sicher wird es erst, wenn du weiter nachforschst."
+          en: "Each trace gives a hint: steps wear down from many feet, animals were tied to rings, and a bricked-up window shows that the house was changed. You only know for sure when you find out more."
       - type: single-choice
         id: spuren-immer-alt
         text:
@@ -170,29 +165,18 @@ blocks:
         options:
           - text:
               {
-                de: "Ja, denn es ist aus früherer Zeit übrig.",
-                en: "Yes, because it is left over from an earlier time.",
-              }
-            correct: true
-            info:
-              {
-                de: "Es kommt darauf an, dass etwas aus früherer Zeit stammt. Es muss dafür nicht Jahrhunderte alt sein.",
-                en: "What counts is that something comes from an earlier time. It does not have to be centuries old.",
-              }
-          - text:
-              {
-                de: "Nein, Spuren sind nur Dinge aus der Zeit vor Christi Geburt.",
-                en: "No, traces are only things from the time before the birth of Christ.",
+                de: "Ja, aber nur, wenn darin etwas Wichtiges passiert ist.",
+                en: "Yes, but only if something important happened in it.",
               }
             correct: false
             info:
               {
-                de: "Es gibt Spuren aus jeder Zeit, auch aus der Zeit nach Christi Geburt.",
-                en: "There are traces from every time, also from after the birth of Christ.",
+                de: "Auch ein ganz gewöhnliches Haus erzählt von früher, zum Beispiel wie man damals baute und wohnte.",
+                en: "A very ordinary house tells about the past too, for example how people built and lived then.",
               }
           - text:
               {
-                de: "Nein, es steht noch und gehört darum zur Gegenwart.",
+                de: "Nein, denn es steht noch und gehört darum zur Gegenwart.",
                 en: "No, it is still standing and so it belongs to the present.",
               }
             correct: false
@@ -203,14 +187,25 @@ blocks:
               }
           - text:
               {
-                de: "Nein, ein Haus ist nur eine Spur, wenn es ein Museum ist.",
-                en: "No, a house is only a trace if it is a museum.",
+                de: "Ja, denn es stammt aus früherer Zeit und ist noch da.",
+                en: "Yes, it comes from an earlier time and is still there.",
+              }
+            correct: true
+            info:
+              {
+                de: "Es kommt darauf an, dass etwas aus früherer Zeit stammt. Es muss dafür nicht Jahrhunderte alt sein.",
+                en: "What counts is that something comes from an earlier time. It does not have to be centuries old.",
+              }
+          - text:
+              {
+                de: "Nein, denn manche Menschen haben 1950 selbst miterlebt.",
+                en: "No, because some people still remember 1950 themselves.",
               }
             correct: false
             info:
               {
-                de: "Jedes Haus aus früherer Zeit kann eine Spur sein, nicht nur Museen.",
-                en: "Any house from an earlier time can be a trace, not only museums.",
+                de: "Auch was noch jemand selbst erlebt hat, ist vergangen. Deshalb kann das Haus eine Spur sein.",
+                en: "Even what somebody still remembers is in the past. So the house can be a trace.",
               }
         explanation:
           de: "Eine Spur ist etwas Übriggebliebenes aus früherer Zeit, auch aus der Zeit deiner Großeltern."

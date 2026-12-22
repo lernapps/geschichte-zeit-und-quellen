@@ -16,11 +16,15 @@ blocks:
       - type: text
         text:
           de: |
-            Mias Familie hat eine Kiste mit alten Dingen aufgehoben. Mia und ihre Familie sind erfunden. Aus diesen Dingen kannst du erfahren, wie die Familie früher lebte. Alles, woraus wir etwas über die Vergangenheit erfahren, heißt **Quelle**.
+            Die Spuren von der letzten Seite nennt man **Quellen**, wenn wir sie befragen, um etwas über früher zu erfahren.
+
+            Mias Familie hat eine Kiste mit alten Dingen aufgehoben. Mia und ihre Familie sind erfunden. Aus diesen Dingen kannst du erfahren, wie die Familie früher lebte.
 
             Was liegt in der Kiste? Das Bild zeigt fünf Dinge.
           en: |
-            Mia's family has kept a box of old things. Mia and her family are invented. From these things you can find out how the family lived in the past. Everything that tells us something about the past is called a **source**.
+            We call the traces from the last page **sources** when we question them to find out something about the past.
+
+            Mia's family has kept a box of old things. Mia and her family are invented. From these things you can find out how the family lived in the past.
 
             What is in the box? The picture shows five things.
       - type: labelled-figure
@@ -91,21 +95,21 @@ blocks:
             Wie können Quellen uns etwas sagen? Sie tun es auf verschiedene Weise, zum Beispiel mit Wörtern oder mit Bildern. Deshalb sortieren Historiker, also Menschen, die Geschichte erforschen, die Quellen in vier Arten:
 
             - **Schriftliche Quellen** (Textquellen): Briefe, Tagebücher, Urkunden, Zeitungen.
-            - **Bildliche Quellen**: Fotos, Gemälde, Zeichnungen, Filme.
+            - **Bildliche Quellen**: Fotos, Gemälde, Zeichnungen, Filme aus der Zeit.
             - **Gegenständliche Quellen** (Sachquellen): Werkzeuge, Kleidung, Gebäude, Münzen.
             - **Mündliche Quellen**: Erzählungen von Menschen, die etwas erlebt haben, oder Lieder und Geschichten, die weitergegeben wurden.
           en: |
             How can sources tell us something? They do it in different ways, for example with words or with pictures. That is why historians, people who study history, sort sources into four types:
 
             - **Written sources**: letters, diaries, documents, newspapers.
-            - **Pictorial sources**: photos, paintings, drawings, films.
+            - **Pictorial sources**: photos, paintings, drawings, films from the time.
             - **Object sources** (material sources): tools, clothes, buildings, coins.
             - **Spoken sources**: accounts by people who experienced something, or songs and stories that were passed on.
       - type: definition
         term: { de: Quelle, en: Source }
         explanation:
-          de: Alles, woraus wir etwas über die Vergangenheit erfahren können.
-          en: Everything we can learn something about the past from.
+          de: "Etwas aus der Zeit, über die wir etwas erfahren wollen."
+          en: Something from the time we want to learn about.
       - type: definition
         term: { de: Schriftliche Quelle, en: Written source }
         explanation:
@@ -144,7 +148,7 @@ blocks:
             }
           - {
               left: { de: "Ein Brief von Mias Oma", en: "A letter from Mia's gran" },
-              right: { de: schriftliche Quelle, en: written source },
+              right: { de: schriftliche Quelle für eine Person, en: written source for one person },
             }
           - {
               left: { de: "Die Taschenuhr des Urgroßvaters", en: "The great-grandfather's pocket watch" },
@@ -153,6 +157,10 @@ blocks:
           - {
               left: { de: "Omas Erzählung vom Dorffest", en: "Gran's story of the village fair" },
               right: { de: mündliche Quelle, en: spoken source },
+            }
+          - {
+              left: { de: "Der Ausschnitt über das Dorffest", en: "The cutting about the village fair" },
+              right: { de: schriftliche Quelle für viele Leser, en: written source for many readers },
             }
         explanation:
           de: "Frage dich: Wie sagt uns die Quelle etwas? Als Bild, als Text, als Gegenstand oder als Erzählung?"
@@ -166,13 +174,6 @@ blocks:
           - text: { de: Eine schriftliche Quelle, en: A written source }
             correct: false
             info: { de: "Auf einem Faustkeil steht kein Text.", en: "There is no writing on a hand axe." }
-          - text: { de: Eine gegenständliche Quelle, en: An object source }
-            correct: true
-            info:
-              {
-                de: "Der Faustkeil ist ein Gegenstand aus früherer Zeit.",
-                en: "The hand axe is an object from an earlier time.",
-              }
           - text: { de: Eine mündliche Quelle, en: A spoken source }
             correct: false
             info:
@@ -180,55 +181,60 @@ blocks:
                 de: "Ein Faustkeil ist keine Erzählung. Er ist ein Ding, das man anfassen kann.",
                 en: "A hand axe is not a story. It is a thing you can touch.",
               }
+          - text: { de: Eine gegenständliche Quelle, en: An object source }
+            correct: true
+            info:
+              {
+                de: "Der Faustkeil ist ein Gegenstand aus früherer Zeit.",
+                en: "The hand axe is an object from an earlier time.",
+              }
         explanation:
           de: "Werkzeuge, Waffen und Schmuck sind gegenständliche Quellen."
           en: "Tools, weapons and jewellery are object sources."
       - type: matching
         id: quellenarten-schule
         text:
-          de: "Zu welcher Art von Quelle gehört jedes Beispiel aus dem Schulalltag?"
-          en: "Which type of source does each example from school life belong to?"
+          de: "Manche Dinge sagen auf mehrere Arten etwas. Als welche Art von Quelle befragst du sie hier?"
+          en: "Some things tell us something in more than one way. As which type of source do you question them here?"
         pairs:
           - {
-              left: { de: "Ein Zeugnis auf Papier", en: "A school report on paper" },
-              right: { de: schriftliche Quelle, en: written source },
-            }
-          - {
-              left: { de: "Ein Klassenfoto", en: "A class photo" },
-              right: { de: bildliche Quelle, en: pictorial source },
-            }
-          - {
-              left: { de: "Eine alte Schulbank", en: "An old school desk" },
-              right: { de: gegenständliche Quelle, en: object source },
+              left:
+                {
+                  de: "Ein Grabstein: Du liest den eingemeißelten Namen",
+                  en: "A gravestone: you read the name carved on it",
+                },
+              right: { de: "schriftliche Quelle", en: "written source" },
             }
           - {
               left:
                 {
-                  de: "Die Erinnerung einer Lehrerin an ihre erste Klasse",
-                  en: "A teacher's memory of her first class",
+                  de: "Eine Münze: Du wiegst sie und prüfst das Metall",
+                  en: "A coin: you weigh it and test the metal",
                 },
-              right: { de: mündliche Quelle, en: spoken source },
+              right: { de: "gegenständliche Quelle", en: "object source" },
+            }
+          - {
+              left:
+                {
+                  de: "Eine Münze: Du schaust dir den Kopf des Königs an",
+                  en: "A coin: you look at the king's head on it",
+                },
+              right: { de: "bildliche Quelle", en: "pictorial source" },
+            }
+          - {
+              left:
+                { de: "Ein altes Lied: Deine Tante singt es dir vor", en: "An old song: your aunt sings it to you" },
+              right: { de: "mündliche Quelle", en: "spoken source" },
             }
         explanation:
-          de: "Das Zeugnis spricht durch Text, das Klassenfoto durch ein Bild. Die Schulbank ist ein Gegenstand, die Erinnerung wird erzählt."
-          en: "The school report speaks through text, the class photo through a picture. The desk is an object, the memory is told."
+          de: "Es kommt darauf an, was du befragst: die Wörter, das Bild, den Gegenstand selbst oder das, was jemand erzählt oder singt."
+          en: "It depends on what you question: the words, the picture, the object itself or what somebody tells or sings."
       - type: single-choice
         id: quellenarten-mehrere
         text:
           de: "Mias Oma erzählt auf einer Kassette, wie das Dorffest früher war. Welche Art Quelle ist das?"
           en: "On a cassette, Mia's gran tells how the village fair used to be. What type of source is that?"
         options:
-          - text:
-              {
-                de: "Die Erzählung ist mündlich, die Kassette ein Gegenstand.",
-                en: "The story is spoken, the cassette is an object.",
-              }
-            correct: true
-            info:
-              {
-                de: "Oma erzählt, also ist es eine mündliche Quelle. Die Kassette bewahrt die Erzählung auf. Sie selbst ist ein Ding.",
-                en: "Gran is telling a story, so it is a spoken source. The cassette keeps the story. The cassette itself is a thing.",
-              }
           - text:
               {
                 de: "Es ist eine schriftliche Quelle, weil die Aufnahme gespeichert wurde.",
@@ -258,6 +264,17 @@ blocks:
               {
                 de: "Quellen müssen nicht geschrieben sein. Auch Erzählungen sind Quellen.",
                 en: "Sources do not have to be written. Stories are sources too.",
+              }
+          - text:
+              {
+                de: "Die Erzählung ist mündlich, die Kassette ein Gegenstand.",
+                en: "The story is spoken, the cassette is an object.",
+              }
+            correct: true
+            info:
+              {
+                de: "Oma erzählt, also ist es eine mündliche Quelle. Die Kassette bewahrt die Erzählung auf. Sie selbst ist ein Ding.",
+                en: "Gran is telling a story, so it is a spoken source. The cassette keeps the story. The cassette itself is a thing.",
               }
         explanation:
           de: "Es kommt darauf an, wie die Quelle uns etwas sagt. Eine Erzählung bleibt deshalb mündlich, auch wenn jemand sie aufnimmt."

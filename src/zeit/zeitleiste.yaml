@@ -18,11 +18,11 @@ blocks:
           de: |
             Wann waren vier Ereignisse aus ganz verschiedenen Zeiten? Das zeigt der große Zeitstrahl, eine Linie, auf der links das Frühere und rechts das Spätere steht. Sein oberer Balken zeigt die Epochen, also die großen Abschnitte der Geschichte.
 
-            Darunter liegt ein Ausschnitt. Dort steht für jedes Ereignis eine Nummer. Die Liste darunter sagt, welches Ereignis zu welcher Nummer gehört. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
+            Darunter liegt ein genauer Zeitstrahl. Dort steht für jedes Ereignis eine Nummer. Die Liste darunter sagt, welches Ereignis zu welcher Nummer gehört. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
           en: |
             When did four events from very different times happen? The big timeline shows that: a line with earlier things on the left and later things on the right. Its top bar shows the periods, the big sections of history.
 
-            Below it there is a close-up. There each event has a number. The list underneath tells you which event belongs to which number. **BC** means before Christ, that is before the birth of Christ.
+            Below it there is an exact timeline. There each event has a number. The list underneath tells you which event belongs to which number. **BC** means before Christ, that is before the birth of Christ.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
@@ -42,7 +42,7 @@ blocks:
             - { name: { de: Fall der Berliner Mauer, en: Fall of the Berlin Wall }, jahr: 1989 }
           texte:
             massstab: { de: "Maßstab: großer Zeitstrahl", en: "Scale: the big timeline" }
-            ausschnitt: { de: Ausschnitt, en: Close-up }
+            ausschnitt: { de: Genauer Zeitstrahl, en: Exact timeline }
             kaestchen: { de: "", en: "" }
             satz:
               de: "Zeitstrahl mit vier Ereignissen: Pyramidenbau um 2600 v. Chr., Kaiserkrönung Karls des Großen 800, Gutenbergs Buchdruck um 1450, Fall der Berliner Mauer 1989."
@@ -60,19 +60,59 @@ blocks:
         nojs:
           de: "Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neuzeit. Eingetragen sind: um 2600 v. Chr. Bau der Cheops-Pyramide, 800 Karl der Große wird Kaiser, um 1450 Gutenbergs Buchdruck, 1989 Fall der Berliner Mauer."
           en: "Timeline with the periods Prehistory, Ancient times, Middle Ages and Modern times. Marked: about 2600 BC building of the Great Pyramid, 800 Charlemagne becomes emperor, about 1450 Gutenberg's printing press, 1989 fall of the Berlin Wall."
-      - type: ordering
+      - type: single-choice
         id: zeitleiste-reihenfolge
         text:
-          de: "Bringe die Ereignisse in die richtige Reihenfolge, das Früheste zuerst."
-          en: "Put the events in the right order, the earliest first."
-        items:
-          - { de: Der Bau der Cheops-Pyramide, en: The building of the Great Pyramid }
-          - { de: Karl der Große wird Kaiser, en: Charlemagne becomes emperor }
-          - { de: Gutenbergs Buchdruck, en: Gutenberg's printing press }
-          - { de: Der Fall der Berliner Mauer, en: The fall of the Berlin Wall }
+          de: "Vergleiche die Abstände auf dem genauen Zeitstrahl. Welcher Satz stimmt?"
+          en: "Compare the gaps on the exact timeline. Which sentence is right?"
+        options:
+          - text:
+              {
+                de: "Von der Pyramide bis zu Karl dem Großen verging mehr Zeit als von Karl bis heute.",
+                en: "From the pyramid to Charlemagne, more time passed than from Charlemagne until today.",
+              }
+            correct: true
+            info:
+              {
+                de: "Von etwa 2600 v. Chr. bis 800 sind es rund 3400 Jahre, von 800 bis heute nur gut 1200.",
+                en: "From about 2600 BC to 800 is around 3400 years; from 800 until today is only a good 1200.",
+              }
+          - text:
+              {
+                de: "Von der Pyramide bis zu Karl dem Großen verging so viel Zeit wie von Karl bis heute.",
+                en: "From the pyramid to Charlemagne, as much time passed as from Charlemagne until today.",
+              }
+            correct: false
+            info:
+              {
+                de: "In der Liste stehen die Ereignisse gleich weit untereinander. Auf dem Zeitstrahl sind die Lücken aber sehr verschieden.",
+                en: "In the list the events are evenly spaced. On the timeline the gaps are very different.",
+              }
+          - text:
+              {
+                de: "Von Karl dem Großen bis zum Buchdruck verging weniger Zeit als vom Buchdruck bis heute.",
+                en: "From Charlemagne to printing, less time passed than from printing until today.",
+              }
+            correct: false
+            info:
+              {
+                de: "Von 800 bis 1450 sind es 650 Jahre, von 1450 bis heute nur knapp 600.",
+                en: "From 800 to 1450 is 650 years; from 1450 until today is just under 600.",
+              }
+          - text:
+              {
+                de: "Vom Buchdruck bis zum Fall der Mauer verging mehr Zeit als von Karl bis zum Buchdruck.",
+                en: "From printing to the fall of the Wall, more time passed than from Charlemagne to printing.",
+              }
+            correct: false
+            info:
+              {
+                de: "Vom Buchdruck bis zum Mauerfall sind es rund 540 Jahre, von Karl bis zum Buchdruck 650.",
+                en: "From printing to the fall of the Wall is around 540 years; from Charlemagne to printing is 650.",
+              }
         explanation:
-          de: "Die Pyramide entstand um 2600 v. Chr., Karl der Große wurde im Jahr 800 Kaiser, Gutenberg druckte um 1450 und die Mauer fiel 1989."
-          en: "The pyramid was built about 2600 BC, Charlemagne became emperor in 800, Gutenberg printed about 1450 and the Wall fell in 1989."
+          de: "Auf einem genauen Zeitstrahl zeigt die Länge der Lücke, wie viel Zeit vergangen ist. Die größte Lücke liegt zwischen der Pyramide und Karl dem Großen."
+          en: "On an exact timeline the length of a gap shows how much time has passed. The biggest gap is between the pyramid and Charlemagne."
   - type: section
     id: erklaerung
     title:
@@ -82,22 +122,21 @@ blocks:
       - type: text
         text:
           de: |
-            Ein Zeitstrahl, auch **Zeitleiste** genannt, zeigt zwei Dinge. Er zeigt die **Reihenfolge**, also was früher und was später war. Und er zeigt den **Abstand**, also wie viele Jahre dazwischen liegen.
+            Ein Zeitstrahl zeigt zwei Dinge. Er zeigt die **Reihenfolge**, also was früher und was später war. Und er zeigt den **Abstand**, also wie viele Jahre dazwischen liegen.
 
             Den Abstand kannst du aus den Jahreszahlen ausrechnen. Liegen beide Jahre nach Christi Geburt, rechnest du spätere Zahl minus frühere Zahl. Von 800 bis 1450 sind es also 1450 − 800 = 650 Jahre.
 
             Auf einem genauen Zeitstrahl bedeutet eine gleich lange Strecke gleich viel Zeit. Der obere Balken im großen Zeitstrahl ist dagegen **gestaucht**, also zusammengedrückt. Die Urgeschichte, die Zeit vor der Schrift, war nämlich viel länger, als der Balken zeigt. Das Zeichen ≈ im Balken sagt dir: Hier fehlt ein großes Stück.
+
+            Auch die anderen Abschnitte des oberen Balkens sind nicht maßstabsgetreu: Ihre Länge passt nicht genau zu ihrer Dauer. Die Antike dauerte zum Beispiel viel länger als das Mittelalter. Genau ist nur der untere Zeitstrahl.
           en: |
             A **timeline** shows two things. It shows the **order**, which means what was earlier and what was later. And it shows the **gap**, which means how many years lie between.
 
             You can work out the gap from the years. If both years are after the birth of Christ, you take the earlier year away from the later year. So from 800 to 1450 it is 1450 − 800 = 650 years.
 
             On an exact timeline the same length means the same amount of time. The top bar of the big timeline, however, is **squashed**. Prehistory, the time before writing, was really much longer than the bar shows. The sign ≈ in the bar tells you that a big piece is missing here.
-      - type: definition
-        term: { de: Zeitleiste, en: Timeline (order and gaps) }
-        explanation:
-          de: Ein anderes Wort für Zeitstrahl. Er zeigt, in welcher Reihenfolge Ereignisse waren und wie viel Zeit dazwischen liegt.
-          en: The timeline shows in which order events happened and how much time lies between them.
+
+            The other sections of the top bar are not to scale either: their length does not quite match how long they lasted. Ancient times, for example, lasted much longer than the Middle Ages. Only the lower timeline is exact.
   - type: section
     id: uebung
     title:
@@ -107,38 +146,33 @@ blocks:
       - type: number
         id: zeitleiste-abstand
         text:
-          de: "Karl der Große wurde im Jahr 800 Kaiser. Gutenberg druckte um 1450. Wie viele Jahre liegen dazwischen?"
-          en: "Charlemagne became emperor in 800. Gutenberg printed about 1450. How many years lie between?"
-        answer: 650
+          de: "Gutenberg druckte um 1450. Die Berliner Mauer fiel 1989. Wie viele Jahre liegen ungefähr dazwischen? Rechne mit 1450."
+          en: "Gutenberg printed about 1450. The Berlin Wall fell in 1989. About how many years lie between? Work with 1450."
+        answer: 539
         tolerance: 0
         unit: { de: Jahre, en: years }
         mistakes:
-          - answer: 2250
+          - answer: 3439
             message:
               {
-                de: "Du hast 800 und 1450 zusammengezählt. Für den Abstand musst du aber abziehen: spätere Zahl minus frühere Zahl.",
-                en: "You added 800 and 1450. But for the gap you have to subtract: later year minus earlier year.",
+                de: "Du hast 1450 und 1989 zusammengezählt. Für den Abstand musst du aber abziehen: spätere Zahl minus frühere Zahl.",
+                en: "You added 1450 and 1989. But for the gap you have to subtract: later year minus earlier year.",
+              }
+          - answer: 650
+            message:
+              {
+                de: "Das ist der Abstand von 800 bis 1450. Gefragt ist hier der Abstand von 1450 bis 1989.",
+                en: "That is the gap from 800 to 1450. Here you need the gap from 1450 to 1989.",
               }
         explanation:
-          de: "Beide Jahre liegen nach Christi Geburt (n. Chr.). Deshalb rechnest du 1450 − 800 = 650."
-          en: "Both years are after the birth of Christ (AD). So you work out 1450 − 800 = 650."
+          de: "Beide Jahre liegen nach Christi Geburt (n. Chr.). Deshalb rechnest du 1989 − 1450 = 539."
+          en: "Both years are after the birth of Christ (AD). So you work out 1989 − 1450 = 539."
       - type: single-choice
         id: zeitleiste-lesen
         text:
           de: "Auf einem genauen Zeitstrahl liegen die Ereignisse A und B 2 cm auseinander, B und C 4 cm. Was stimmt?"
           en: "On an exact timeline the events A and B lie 2 cm apart, B and C 4 cm. What is right?"
         options:
-          - text:
-              {
-                de: "Zwischen B und C vergeht doppelt so viel Zeit wie zwischen A und B.",
-                en: "Twice as much time passes between B and C as between A and B.",
-              }
-            correct: true
-            info:
-              {
-                de: "Auf einem genauen Zeitstrahl zeigt die Länge der Strecke, wie viel Zeit vergangen ist.",
-                en: "On an exact timeline the length of the gap shows how much time has passed.",
-              }
           - text:
               {
                 de: "Zwischen B und C vergeht halb so viel Zeit wie zwischen A und B.",
@@ -149,6 +183,17 @@ blocks:
               {
                 de: "Ein größerer Abstand bedeutet mehr Zeit, nicht weniger.",
                 en: "The bigger gap means more time, not less.",
+              }
+          - text:
+              {
+                de: "Zwischen B und C vergeht doppelt so viel Zeit wie zwischen A und B.",
+                en: "Twice as much time passes between B and C as between A and B.",
+              }
+            correct: true
+            info:
+              {
+                de: "Auf einem genauen Zeitstrahl zeigt die Länge der Strecke, wie viel Zeit vergangen ist.",
+                en: "On an exact timeline the length of the gap shows how much time has passed.",
               }
           - text:
               {

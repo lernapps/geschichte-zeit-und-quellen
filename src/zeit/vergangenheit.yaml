@@ -92,17 +92,6 @@ blocks:
           en: "Today Mia reads her great-grandmother's diary. The great-grandmother wrote the entry in 1950. For Mia, where does the day lie on which her great-grandmother wrote?"
         options:
           - text:
-              {
-                de: "In der Vergangenheit, denn es ist schon geschehen.",
-                en: "In the past, because it has already happened.",
-              }
-            correct: true
-            info:
-              {
-                de: "Es kommt darauf an, wann etwas geschah, nicht wann wir es lesen.",
-                en: "What counts is when something happened, not when we read it.",
-              }
-          - text:
               { de: "In der Gegenwart, denn Mia liest es jetzt.", en: "In the present, because Mia is reading it now." }
             correct: false
             info:
@@ -120,6 +109,17 @@ blocks:
               {
                 de: "Das Tagebuch gibt es noch, der Tag des Schreibens liegt aber hinter uns. Das Tagebuch ist eine Spur davon.",
                 en: "The diary still exists, but the day of writing is behind us. The diary is a trace of it.",
+              }
+          - text:
+              {
+                de: "In der Vergangenheit, denn es ist schon geschehen.",
+                en: "In the past, because it has already happened.",
+              }
+            correct: true
+            info:
+              {
+                de: "Es kommt darauf an, wann etwas geschah, nicht wann wir es lesen.",
+                en: "What counts is when something happened, not when we read it.",
               }
           - text:
               {
@@ -187,19 +187,8 @@ blocks:
         options:
           - text:
               {
-                de: "Was Menschen früher getan und hinterlassen haben und wie es bis heute wirkt.",
-                en: "What people did and left behind in the past and how it still has an effect today.",
-              }
-            correct: true
-            info:
-              {
-                de: "Das Fach Geschichte fragt, was damals war und was das mit heute zu tun hat.",
-                en: "History asks what happened back then and what it has to do with today.",
-              }
-          - text:
-              {
-                de: "Nur die Taten von Königen und Kaisern und die großen Kriege.",
-                en: "Only the deeds of kings and emperors and the big wars.",
+                de: "Was berühmte Menschen früher taten und welche Kriege sie geführt haben.",
+                en: "What famous people did in the past and which wars they fought in.",
               }
             correct: false
             info:
@@ -209,8 +198,19 @@ blocks:
               }
           - text:
               {
-                de: "Nur Ereignisse, die in Büchern mit Jahreszahlen stehen.",
-                en: "Only events that are in books with years.",
+                de: "Was Menschen früher taten und erlebten und wie es noch heute nachwirkt.",
+                en: "What people did and experienced in the past and how it still matters today.",
+              }
+            correct: true
+            info:
+              {
+                de: "Das Fach Geschichte fragt, was damals war und was das mit heute zu tun hat.",
+                en: "History asks what happened back then and what it has to do with today.",
+              }
+          - text:
+              {
+                de: "Was Menschen früher taten, soweit es in alten Büchern aufgeschrieben ist.",
+                en: "What people did in the past, as far as it is written down in old books.",
               }
             correct: false
             info:
@@ -220,8 +220,8 @@ blocks:
               }
           - text:
               {
-                de: "Nur Dinge, die mehr als hundert Jahre zurückliegen.",
-                en: "Only things that are more than a hundred years back.",
+                de: "Was Menschen vor mehr als hundert Jahren taten, aber nicht die Zeit danach.",
+                en: "What people did more than a hundred years ago, but not the time after that.",
               }
             correct: false
             info:
