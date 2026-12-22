@@ -47,7 +47,7 @@ We call the traces from the last page **sources** when we question them to find 
 
 Mia's family has kept a box of old things. Mia and her family are invented. From these things you can find out how the family lived in the past.
 
-What is in the box? The picture shows five things.
+What is in the box? The picture shows five things. Each has a number. The list below the picture says what belongs to which number.
 
 Picture: Five things lie on a table: 1 a photo, 2 a letter, 3 a pocket watch, 4 a cassette with a recording and 5 a newspaper cutting. Caption: Things from Mia's treasure chest (invented family) Labels: 1 Photo: Mia's great-grandparents in front of their house, 2 Letter: Mia's gran writes to a friend, 3 Pocket watch: belonged to Mia's great-grandfather, 4 Cassette: Mia's gran tells about the village fair, 5 Newspaper cutting: report on the village fair
 
@@ -59,6 +59,8 @@ How can sources tell us something? They do it in different ways, for example wit
 - **Pictorial sources**: photos, paintings, drawings, films from the time.
 - **Object sources** (material sources): tools, clothes, buildings, coins.
 - **Spoken sources**: accounts by people who experienced something, or songs and stories that were passed on.
+
+The type depends on what you question: the words, the picture, the object itself or what somebody tells or sings. So one thing can tell you something in more than one way.
 
 - **Source**: Something from the time we want to learn about.
 
@@ -82,9 +84,9 @@ How can sources tell us something? They do it in different ways, for example wit
 
 ### Exercise quellenarten-sortieren
 
-- Task: Which type of source does each thing from Mia's treasure chest belong to?
+- Task: Which type of source does each of these things from Mia's treasure chest belong to?
 - Answer format: match each item on the left with one on the right
-- Solution: A photo of the great-grandparents – pictorial source; A letter from Mia's gran – written source for one person; The great-grandfather's pocket watch – object source; Gran's story of the village fair – spoken source; The cutting about the village fair – written source for many readers
+- Solution: A photo of the great-grandparents – pictorial source; A letter from Mia's gran – written source; The great-grandfather's pocket watch – object source; Gran's story of the village fair – spoken source
 - Explanation: Ask yourself: How does the source tell us something? As a picture, as a text, as an object or as a story?
 - Link: [../?via=tutor#quellenarten-sortieren](../?via=tutor#quellenarten-sortieren)
 

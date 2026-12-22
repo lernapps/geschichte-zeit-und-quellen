@@ -43,7 +43,7 @@ Erklären, wie Archäologinnen und Archäologen Funde ausgraben, datieren und de
 
 ### Die Übungsgrabung im Schulgarten
 
-Vieles aus früherer Zeit liegt in der Erde. Wie findet man heraus, was davon älter ist? Stell dir dazu eine Übungsgrabung im Schulgarten vor. Sie ist erfunden. Die Klasse gräbt ein Loch, weil sie nach alten Dingen sucht. Sie findet vier Tonscherben in vier Erdschichten und nennt sie A, B, C und D.
+Vieles aus früherer Zeit liegt in der Erde. Wie findet man heraus, was davon älter ist? Die Erde liegt in Schichten, und neue Erde legt sich über die alte. Stell dir dazu eine Übungsgrabung im Schulgarten vor. Sie ist erfunden. Die Klasse gräbt ein Loch, weil sie nach alten Dingen sucht. Sie findet vier Tonscherben in vier Erdschichten und nennt sie A, B, C und D.
 
 Wo lag welche Scherbe? Das Bild zeigt die Seitenwand der Grabung.
 
@@ -73,7 +73,7 @@ Bild: Seitenwand einer Grabung mit vier Erdschichten. In jeder liegt eine Tonsch
 
 ### Zurück zur Leitfrage
 
-**Leitfrage: Woher wissen wir etwas über die Vergangenheit?** Du kennst jetzt verschiedene Quellen und die Quellenlupe, also die Fragen, die du an jede Quelle stellst. Wie lautet deine Antwort, und womit begründest du sie?
+**Leitfrage: Woher wissen wir etwas über die Vergangenheit?** Du kennst jetzt verschiedene Quellen und die Quellenlupe, also die Fragen, die du an jede Quelle stellst. Eine **Darstellung** ist erst später über eine Zeit entstanden, zum Beispiel ein Schulbuch. Ein **Überrest** ist eine Quelle, die zufällig erhalten ist. Wie lautet deine Antwort, und womit begründest du sie?
 
 - Aufgabe `urteil-quellen-belege` (unten)
 

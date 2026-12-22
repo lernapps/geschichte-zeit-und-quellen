@@ -45,7 +45,7 @@ Jahre vor und nach Christi Geburt lesen und ausrechnen, wie lange etwas her ist.
 
 Mias Oma, Mias Mutter und Mia sind drei Generationen einer Familie. Alle drei sind erfunden.
 
-Wann wurden die drei geboren? Das zeigt der Zeitstrahl, also die Linie, auf der links das Frühere und rechts das Spätere steht. Weil er viele Jahrzehnte zeigt, ist ein Kästchen hier ein **Jahrzehnt**, also zehn Jahre.
+Wann wurden die drei geboren? Das zeigt der Zeitstrahl. Weil er viele Jahrzehnte zeigt, ist ein Kästchen hier ein **Jahrzehnt**, also zehn Jahre.
 
 Interaktiv: Zeitstrahl von Mias Familie mit acht Kästchen, eines für jedes Jahrzehnt von 1950 bis 2020. Eingetragen sind: 1953 Oma wird geboren, 1981 Mutter wird geboren, 2015 Mia wird geboren.
 

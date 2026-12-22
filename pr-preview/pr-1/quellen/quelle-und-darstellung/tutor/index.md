@@ -59,7 +59,7 @@ Eine **Quelle** stammt aus der Zeit, über die wir etwas erfahren wollen. Eine *
 
 Auch eine Quelle kann einseitig sein, weil ein Mensch mit eigenen Zielen sie gemacht hat. Deshalb stellst du an jede Quelle die Fragen der **Quellenlupe** und schreibst die Antworten auf ein Kärtchen.
 
-Was wissen wir über Caesars Satz? Das Kärtchen beantwortet die Fragen.
+Was wissen wir über Caesars Satz? Im Kärtchen stehen links die Fragen und rechts die Antworten.
 
 Quellenkärtchen zu Caesars Satz:
 - Frage | Antwort
@@ -68,7 +68,6 @@ Quellenkärtchen zu Caesars Satz:
 - Wann? | um 50 v. Chr.
 - Für wen? | Für Leserinnen und Leser in Rom
 - Warum? | Caesar wollte wahrscheinlich, dass man in Rom von seinen Taten erfährt und gut über ihn denkt.
-- Überrest oder Tradition? | Tradition, also mit Absicht für andere und für später geschrieben (mehr dazu auf der nächsten Seite)
 
 - **Darstellung**: Etwas, das später über eine Zeit geschrieben oder gemacht wurde, zum Beispiel ein Schulbuch oder ein Film.
 

@@ -45,9 +45,9 @@ Spuren der Vergangenheit in der eigenen Umgebung finden und deuten.
 
 **Leitfrage: Woher wissen wir etwas über die Vergangenheit?**
 
-Die Vergangenheit ist vorbei, niemand kann dorthin zurück. Trotzdem kannst du etwas über sie erfahren, weil sie **Spuren** hinterlassen hat, die heute noch da sind.
+Die Vergangenheit ist vorbei, niemand kann dorthin zurück. Trotzdem kannst du etwas über sie erfahren, weil sie **Spuren** hinterlassen hat: Dinge, die aus früherer Zeit übrig sind und heute noch da sind.
 
-Aus welchen Zeiten stammen Spuren, die du heute besuchen kannst? Der Zeitstrahl zeigt drei Beispiele aus Deutschland.
+Aus welchen Zeiten stammen Spuren, die du heute besuchen kannst? Der Zeitstrahl zeigt drei Beispiele aus Deutschland. **v. Chr.** auf dem Zeitstrahl heißt vor Christus, also vor Christi Geburt.
 
 Interaktiv: Zeitstrahl mit drei Spuren der Vergangenheit: um 170 die Porta Nigra in Trier, ab 1248 der Kölner Dom, 1791 das Brandenburger Tor.
 
@@ -58,6 +58,8 @@ Interaktiv: Zeitstrahl mit drei Spuren der Vergangenheit: um 170 die Porta Nigra
 Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zum Beispiel ein altes Gebäude, ein Straßenname oder ein Denkmal. 
 
 Eine Spur gibt dir Hinweise, aber sie erzählt nicht alles. Deshalb musst du fragen: Wer hat das gebaut oder benannt? Wann? Und warum?
+
+Eine Spur muss nicht Jahrhunderte alt sein, und es muss nichts Besonderes mit ihr passiert sein. Auch ein gewöhnliches Haus aus der Zeit deiner Großeltern erzählt von früher.
 
 - **Spur der Vergangenheit**: Etwas aus früherer Zeit, das es heute noch gibt und das von früher erzählt.
 

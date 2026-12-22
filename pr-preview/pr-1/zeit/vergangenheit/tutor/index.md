@@ -47,7 +47,7 @@ Vergangenheit, Gegenwart und Zukunft unterscheiden und einen Zeitstrahl über ei
 
 Mia ist eine erfundene Schülerin. Sie wurde 2015 geboren und kam 2021 in die Schule.
 
-Wann ist was in Mias Leben passiert? Das zeigt ein **Zeitstrahl**. Auf ihm stehen die Zeiten der Reihe nach: links das Frühere, rechts das Spätere. Mias Zeitstrahl reicht von 2015 bis heute, und jedes Kästchen ist ein Jahr.
+Wann ist was in Mias Leben passiert? Das zeigt ein **Zeitstrahl**. Auf ihm stehen die Zeiten der Reihe nach: links das Frühere, rechts das Spätere. Mias Zeitstrahl reicht von 2015 bis heute, und jedes Kästchen ist ein Jahr. Ein farbiges Kästchen mit ◆ zeigt, dass in diesem Jahr etwas passiert ist. Was, steht in der Liste darunter. Anklicken musst du nichts: Du liest den Zeitstrahl nur.
 
 Interaktiv: Zeitstrahl von Mias Leben mit zwölf Kästchen, ein Kästchen für jedes Jahr von 2015 bis 2026. Eingetragen sind: 2015 Mia wird geboren, 2021 Mia kommt in die Schule.
 
@@ -68,6 +68,8 @@ Ein Beispiel: Mias Schulanfang ist heute Vergangenheit, weil er schon geschehen 
 Mit der Vergangenheit beschäftigt sich das Fach **Geschichte**. Es fragt: Was ist damals geschehen? Warum ist es geschehen? Und was hat es mit uns heute zu tun?
 
 Damit du dabei den Überblick behältst, hilft dir der Zeitstrahl. Ganz rechts auf ihm ist heute, alles links davon ist Vergangenheit.
+
+Auf ihm kannst du auch zählen, wie viele Jahre zwischen zwei Jahren liegen: Zähle die Schritte von einem Kästchen zum nächsten. Von 2015 bis 2016 ist es ein Schritt, also ein Jahr.
 
 - **Geschichte**: Das Fach, das herausfindet und erzählt, was in der Vergangenheit geschehen ist. Mit Geschichte meint man auch die Vergangenheit selbst.
 

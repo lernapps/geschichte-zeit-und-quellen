@@ -47,7 +47,7 @@ Tell past, present and future apart and read a timeline of a life.
 
 Mia is an invented pupil. She was born in 2015 and started school in 2021.
 
-When did things happen in Mia's life? A **timeline** shows that. It puts times in order: earlier on the left, later on the right. Mia's timeline goes from 2015 until today, and each box is one year.
+When did things happen in Mia's life? A **timeline** shows that. It puts times in order: earlier on the left, later on the right. Mia's timeline goes from 2015 until today, and each box is one year. A coloured box with ◆ shows that something happened in that year. The list underneath says what. There is nothing to click: you just read the timeline.
 
 Interactive: Timeline of Mia's life with twelve boxes, one box for each year from 2015 to 2026. Marked: 2015 Mia is born, 2021 Mia starts school.
 
@@ -68,6 +68,8 @@ An example: Mia's first school day is in the past today, because it has already 
 The subject **history** deals with the past. It asks: What happened back then? Why did it happen? And what has it got to do with us today?
 
 The timeline helps you to keep track. Today is at its far right, and everything to the left of today is the past.
+
+You can also use it to count how many years lie between two years: count the steps from one box to the next. From 2015 to 2016 it is one step, that is one year.
 
 - **History**: The subject that finds out and tells what happened in the past. People also use the word for the past itself.
 

@@ -45,7 +45,7 @@ Read years before and after the birth of Christ and work out how long ago someth
 
 Mia's gran, Mia's mum and Mia are three generations of a family. All three are invented.
 
-When were the three born? The timeline shows that: the line with earlier times on the left and later times on the right. It covers many decades, so here one box is one **decade**, that is ten years.
+When were the three born? The timeline shows that. It covers many decades, so here one box is one **decade**, that is ten years.
 
 Interactive: Timeline of Mia's family with eight boxes, one for each decade from 1950 to 2020. Marked: 1953 Gran is born, 1981 Mum is born, 2015 Mia is born.
 

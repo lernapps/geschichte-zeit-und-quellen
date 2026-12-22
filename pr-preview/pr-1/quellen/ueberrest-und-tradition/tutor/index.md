@@ -61,13 +61,13 @@ Eine Tradition zeigt dir, was jemand die Nachwelt, also die Menschen später, wi
 
 - **Tradition (Überlieferung)**: Eine Quelle, die jemand mit Absicht für spätere Zeiten gemacht hat.
 
-Ist eine Scherbe ein Überrest oder eine Tradition? Das klärt ein Kärtchen mit den Fragen der **Quellenlupe**. So heißen die Fragen, die du an jede Quelle stellst: Was? Wer? Wann? Für wen? Warum?
+Ist eine Scherbe ein Überrest oder eine Tradition? Das klärt ein Kärtchen mit den Fragen der **Quellenlupe**. So heißen die Fragen, die du an jede Quelle stellst: Was? Wer? Wann? Für wen? Warum? Dieses Kärtchen hat unten eine Zeile mehr: Überrest oder Tradition?
 
 Quellenkärtchen zu einer Scherbe (erfundenes Beispiel):
 - Frage | Antwort
 - Was? | Scherbe eines Tontopfs, in einem Garten gefunden
-- Wer? | ein Töpfer, Name unbekannt
-- Wann? | noch unbekannt, muss man herausfinden
+- Wer? | Ein Töpfer, Name unbekannt
+- Wann? | Noch unbekannt, muss man herausfinden
 - Für wen? | Für die Leute, die damals damit kochten
 - Warum? | Zum Kochen und Aufbewahren
 - Überrest oder Tradition? | Überrest: nie für die Nachwelt gemacht

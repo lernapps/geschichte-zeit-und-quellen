@@ -43,9 +43,9 @@ Put events in order on a timeline and see the gaps between them.
 
 ### Four events on one timeline
 
-When did four events from very different times happen? The big timeline shows that: a line with earlier things on the left and later things on the right. Its top bar shows the periods, the big sections of history.
+When did four events from very different times happen? The big timeline shows that. Its top bar shows the periods, the big sections of history. The black line below it marks the time in which the examples lie.
 
-Below it there is an exact timeline. There each event has a number. The list underneath tells you which event belongs to which number. **BC** means before Christ, that is before the birth of Christ.
+Below it there is an exact timeline. There each event has a number. The list underneath tells you which event belongs to which number. On the exact timeline the length of a gap shows how much time has passed. There is nothing to click: you just read it. **BC** means before Christ, that is before the birth of Christ.
 
 Interactive: Timeline with the periods Prehistory, Ancient times, Middle Ages and Modern times. Marked: about 2600 BC building of the Great Pyramid, 800 Charlemagne becomes emperor, about 1450 Gutenberg's printing press, 1989 fall of the Berlin Wall.
 

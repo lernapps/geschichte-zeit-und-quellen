@@ -45,9 +45,9 @@ Find and read traces of the past in your own surroundings.
 
 **Key question: How do we know about the past?**
 
-The past is over, and nobody can go back there. But you can still learn about it, because it has left **traces** that are still there today.
+The past is over, and nobody can go back there. But you can still learn about it, because it has left **traces**: things that are left over from an earlier time and are still there today.
 
-Which times do the traces come from that you can visit today? The timeline shows three examples from Germany.
+Which times do the traces come from that you can visit today? The timeline shows three examples from Germany. **BC** on the timeline means before Christ, that is before the birth of Christ.
 
 Interactive: Timeline with three traces of the past: about AD 170 the Porta Nigra in Trier, from 1248 Cologne Cathedral, 1791 the Brandenburg Gate.
 
@@ -58,6 +58,8 @@ Interactive: Timeline with three traces of the past: about AD 170 the Porta Nigr
 A **trace of the past** is something left over from an earlier time, for example an old building, a street name or a monument. 
 
 A trace gives you hints, but it does not tell you everything. So you have to ask: Who built or named it? When? And why?
+
+A trace does not have to be centuries old, and nothing special has to have happened to it. An ordinary house from your grandparents' time tells about the past too.
 
 - **Trace of the past**: Something from an earlier time that still exists today and tells about the past.
 

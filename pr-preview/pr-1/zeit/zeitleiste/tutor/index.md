@@ -43,9 +43,9 @@ Ereignisse auf einem Zeitstrahl ordnen und Abstände erkennen.
 
 ### Vier Ereignisse auf einem Zeitstrahl
 
-Wann waren vier Ereignisse aus ganz verschiedenen Zeiten? Das zeigt der große Zeitstrahl, eine Linie, auf der links das Frühere und rechts das Spätere steht. Sein oberer Balken zeigt die Epochen, also die großen Abschnitte der Geschichte.
+Wann waren vier Ereignisse aus ganz verschiedenen Zeiten? Das zeigt der große Zeitstrahl. Sein oberer Balken zeigt die Epochen, also die großen Abschnitte der Geschichte. Der schwarze Strich darunter markiert die Zeit, in der die Beispiele liegen.
 
-Darunter liegt ein genauer Zeitstrahl. Dort steht für jedes Ereignis eine Nummer. Die Liste darunter sagt, welches Ereignis zu welcher Nummer gehört. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
+Darunter liegt ein genauer Zeitstrahl. Dort steht für jedes Ereignis eine Nummer. Die Liste darunter sagt, welches Ereignis zu welcher Nummer gehört. Auf dem genauen Zeitstrahl zeigt die Länge einer Lücke, wie viel Zeit vergangen ist. Anklicken musst du nichts: Du liest nur ab. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
 
 Interaktiv: Zeitstrahl mit den Epochen Urgeschichte, Antike, Mittelalter und Neuzeit. Eingetragen sind: um 2600 v. Chr. Bau der Cheops-Pyramide, 800 Karl der Große wird Kaiser, um 1450 Gutenbergs Buchdruck, 1989 Fall der Berliner Mauer.
 

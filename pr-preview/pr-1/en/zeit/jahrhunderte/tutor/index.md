@@ -57,6 +57,8 @@ Centuries are numbered. The **1st century** is the years 1 to 100, the **2nd cen
 
 **Before Christ (BC)**, that is before the birth of Christ, centuries are also counted backwards. The 1st century BC is the years 100 to 1 BC. The year 753 BC is in the **8th century BC**, which lasted from 800 to 701 BC.
 
+**Millennia** are counted in the same way: the 1st millennium is the years 1 to 1000, the 2nd millennium the years 1001 to 2000, the 3rd millennium the years 2001 to 3000.
+
 Which years belong to which century? The table shows examples.
 
 Centuries and their years:
@@ -82,8 +84,8 @@ Centuries and their years:
 ### Exercise jahrhunderte-1517
 
 - Task: The year 1648 lies in which century?
-- Answer format: type a number (th century)
-- Solution: 17 th century
+- Answer format: type a number (century)
+- Solution: 17 century
 - Explanation: 16 + 1 = 17. The years 1601 to 1700 belong to the 17th century.
 - Typical mistakes and what the app says:
   - 16: You only took the first two digits. But the 16th century already ended in 1600. So add 1.
@@ -92,8 +94,8 @@ Centuries and their years:
 ### Exercise jahrhunderte-476
 
 - Task: In which century does the year 632 lie?
-- Answer format: type a number (th century)
-- Solution: 7 th century
+- Answer format: type a number (century)
+- Solution: 7 century
 - Explanation: 6 + 1 = 7. The years 601 to 700 belong to the 7th century.
 - Typical mistakes and what the app says:
   - 6: You only took the first digit. Now add 1.

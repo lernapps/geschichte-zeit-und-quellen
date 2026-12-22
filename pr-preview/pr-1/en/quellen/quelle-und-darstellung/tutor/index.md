@@ -59,7 +59,7 @@ A **source** comes from the time we want to learn about. An **account** was made
 
 A source can be one-sided too, because a person with their own aims made it. So you ask the questions of the **source lens** about every source and write the answers on a card.
 
-What do we know about Caesar's sentence? The card answers the questions.
+What do we know about Caesar's sentence? The card has the questions on the left and the answers on the right.
 
 Source card for Caesar's sentence:
 - Question | Answer
@@ -68,7 +68,6 @@ Source card for Caesar's sentence:
 - When? | about 50 BC
 - For whom? | For readers in Rome
 - Why? | Caesar probably wanted people in Rome to hear about his deeds and to think well of him.
-- Unintentional or intentional source? | Intentional source: written on purpose for others and for later (more on the next page)
 
 - **Account (secondary source)**: Something written or made later about a time, for example a textbook or a film.
 

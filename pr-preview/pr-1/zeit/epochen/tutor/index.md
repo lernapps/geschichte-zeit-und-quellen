@@ -45,7 +45,7 @@ Urgeschichte, Antike, Mittelalter und Neuzeit ordnen und ungefähr datieren.
 
 Die Geschichte der Menschen ist sehr lang. Damit sie den Überblick behalten, teilen Historikerinnen und Historiker, also Menschen, die Geschichte erforschen, sie in Abschnitte ein. Ein solcher Abschnitt heißt **Epoche**.
 
-Wie heißen die vier großen Epochen? Der Zeitstrahl zeigt sie, eine Linie, auf der links das Frühere und rechts das Spätere steht. Als Beispiel ist die Antike markiert, die Zeit der alten Griechen und Römer. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
+Wie heißen die vier großen Epochen? Der Zeitstrahl zeigt sie. Als Beispiel ist die Antike markiert, die Zeit der alten Griechen und Römer. Die Grenzen zwischen den Epochen sind nur ungefähr, Menschen haben sie erst später gesetzt. **v. Chr.** heißt vor Christus, also vor Christi Geburt.
 
 Interaktiv: Zeitstrahl mit vier Epochen: Urgeschichte bis etwa 3000 v. Chr., Antike von etwa 3000 v. Chr. bis etwa 500, Mittelalter von etwa 500 bis etwa 1500, Neuzeit ab etwa 1500. Die Antike ist hervorgehoben.
 

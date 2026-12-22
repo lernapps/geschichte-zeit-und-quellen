@@ -45,7 +45,7 @@ Put Prehistory, Ancient times, the Middle Ages and Modern times in order and dat
 
 The history of people is very long. To keep track of it, historians, the people who study history, divide it into sections. Such a section is called a **period** (or *epoch*).
 
-What are the names of the four big periods? The timeline shows them: a line with earlier things on the left and later things on the right. As an example, Ancient times is marked, the time of the ancient Greeks and Romans. **BC** means before Christ, that is before the birth of Christ.
+What are the names of the four big periods? The timeline shows them. As an example, Ancient times is marked, the time of the ancient Greeks and Romans. The limits between the periods are only rough; people set them later. **BC** means before Christ, that is before the birth of Christ.
 
 Interactive: Timeline with four periods: Prehistory until about 3000 BC, Ancient times from about 3000 BC to about AD 500, the Middle Ages from about AD 500 to about 1500, Modern times from about 1500.
 

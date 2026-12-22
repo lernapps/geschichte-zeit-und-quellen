@@ -57,6 +57,8 @@ Die Jahrhunderte werden gezählt. Das **1. Jahrhundert** sind die Jahre 1 bis 10
 
 **Vor Christus (v. Chr.)**, also vor Christi Geburt, zählt man auch die Jahrhunderte rückwärts. Das 1. Jahrhundert v. Chr. sind die Jahre 100 bis 1 v. Chr. Das Jahr 753 v. Chr. liegt im **8. Jahrhundert v. Chr.**, das von 800 bis 701 v. Chr. dauerte.
 
+**Jahrtausende** werden genauso gezählt: Das 1. Jahrtausend sind die Jahre 1 bis 1000, das 2. Jahrtausend die Jahre 1001 bis 2000, das 3. Jahrtausend die Jahre 2001 bis 3000.
+
 Welche Jahre gehören zu welchem Jahrhundert? Die Tabelle zeigt Beispiele.
 
 Jahrhunderte und ihre Jahre:
@@ -82,8 +84,8 @@ Jahrhunderte und ihre Jahre:
 ### Aufgabe jahrhunderte-1517
 
 - Aufgabe: Das Jahr 1648 liegt im wie vielten Jahrhundert?
-- Antwortformat: eine Zahl eintippen (. Jahrhundert)
-- Lösung: 17 . Jahrhundert
+- Antwortformat: eine Zahl eintippen (Jahrhundert)
+- Lösung: 17 Jahrhundert
 - Erklärung: 16 + 1 = 17. Die Jahre 1601 bis 1700 gehören zum 17. Jahrhundert.
 - Typische Fehler und was die App sagt:
   - 16: Du hast nur die ersten zwei Ziffern genommen. Das 16. Jahrhundert endet aber schon im Jahr 1600. Zähle deshalb 1 dazu.
@@ -92,8 +94,8 @@ Jahrhunderte und ihre Jahre:
 ### Aufgabe jahrhunderte-476
 
 - Aufgabe: In welchem Jahrhundert liegt das Jahr 632?
-- Antwortformat: eine Zahl eintippen (. Jahrhundert)
-- Lösung: 7 . Jahrhundert
+- Antwortformat: eine Zahl eintippen (Jahrhundert)
+- Lösung: 7 Jahrhundert
 - Erklärung: 6 + 1 = 7. Die Jahre 601 bis 700 gehören zum 7. Jahrhundert.
 - Typische Fehler und was die App sagt:
   - 6: Du hast nur die erste Ziffer genommen. Zähle noch 1 dazu.

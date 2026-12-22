@@ -61,13 +61,13 @@ An intentional source shows you what somebody wanted future people to know. Perh
 
 - **Intentional source**: A source that somebody made on purpose for later times.
 
-Is a pot shard an unintentional or an intentional source? A card with the questions of the **source lens** shows it. These are the questions you ask of every source: What? Who? When? For whom? Why?
+Is a pot shard an unintentional or an intentional source? A card with the questions of the **source lens** shows it. These are the questions you ask of every source: What? Who? When? For whom? Why? This card has one more row at the bottom: unintentional or intentional source?
 
 Source card for a pot shard (invented example):
 - Question | Answer
 - What? | Shard of a clay pot, found in a garden
-- Who? | a potter, name unknown
-- When? | not known yet, has to be worked out
+- Who? | A potter, name unknown
+- When? | Not known yet, has to be worked out
 - For whom? | For the people who cooked with it back then
 - Why? | For cooking and storing
 - Unintentional or intentional source? | Unintentional source: never made for later times
@@ -82,7 +82,7 @@ Source card for a pot shard (invented example):
 
 ### Exercise ueberrest-auswahl
 
-- Task: Which of these are unintentional sources? Choose all.
+- Task: Which of these are unintentional sources, that is, survived only by chance? Choose all.
 - Answer format: choose all right answers
 - Choices (✓ right, ✗ wrong, with the app's message):
   - ✗ A letter in a time capsule, written to great-grandchildren – A time capsule is meant to be opened much later. So the letter was made on purpose for later.

@@ -43,7 +43,7 @@ Explain how archaeologists dig up, date and interpret finds.
 
 ### The practice dig in the school garden
 
-Many things from the past lie in the ground. How can you find out which of them are older? Imagine a practice dig in a school garden. It is invented. The class digs a hole because they are looking for old things. They find four pottery shards in four layers of soil and call them A, B, C and D.
+Many things from the past lie in the ground. How can you find out which of them are older? The soil lies in layers, and new soil settles on top of old soil. Imagine a practice dig in a school garden. It is invented. The class digs a hole because they are looking for old things. They find four pottery shards in four layers of soil and call them A, B, C and D.
 
 Where did each shard lie? The picture shows the side wall of the dig.
 
@@ -73,7 +73,7 @@ Picture: Side wall of a dig with four layers of soil. There is a pottery shard i
 
 ### Back to the key question
 
-**Key question: How do we know about the past?** Now you know different sources and the source lens, the questions you ask of every source. What is your answer, and how do you support it?
+**Key question: How do we know about the past?** Now you know different sources and the source lens, the questions you ask of every source. An **account** was made later about a time, for example a textbook. An **unintentional source** is a source that survived by chance. What is your answer, and how do you support it?
 
 - Exercise `urteil-quellen-belege` (below)
 
