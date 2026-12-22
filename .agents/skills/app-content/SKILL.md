@@ -73,6 +73,17 @@ Exercise ids are `<page>-<what>`, e.g. `zeitrechnung-abstand`.
   translation: use `image: { de, en }` or `labelled-figure`.
 - Every picture has its content also as text (`alt`, caption).
 
+## Components
+
+The first page that uses a component says in a short scene what is seen and what can be operated; later pages only name
+the task. Names, labels, colours and operation are the same everywhere. One line per component:
+
+| Component (name) | Introduced on | Operation | Terms | Labels |
+|---|---|---|---|---|
+| `ZeitstrahlAnzeige`, Zeitstrahl / timeline | `zeit/vergangenheit` (scale `leben`; `familie` on `zeit/zeitrechnung`: one box a decade; `gross` on `zeit/zeitleiste`) | read only | Kästchen with ◆ / box; on `gross`: oberer Balken (Epochen) / top bar, schwarzer Strich / black line, genauer Zeitstrahl / exact timeline, numbered list | "Maßstab: mein Leben / meine Familie / großer Zeitstrahl", "Eingetragen:", "Genauer Zeitstrahl", "Beispiele" (bar on `zeitleiste`, `spuren`; "Antike" on `epochen`); approximate years "(Jahr ungefähr)" |
+| `labelled-figure`, Bild / picture | `quellen/quellenarten` | read only | markers (numbers or letters) and the list below | legend below the picture, "erfunden" |
+| `table` as Quellenkärtchen / source card | `quellen/quelle-und-darstellung` | read only | Quellenlupe / source lens; questions left, answers right | Was? Wer? Wann? Für wen? Warum?; from `quellen/ueberrest-und-tradition` a sixth row "Überrest oder Tradition?" |
+
 ## Sources
 
 - Lernlandkarte and research file above. Facts only with a basis; when in doubt, leave out.
@@ -88,6 +99,8 @@ Exercise ids are `<page>-<what>`, e.g. `zeitrechnung-abstand`.
 
 ## Rules learned from mistakes
 
+- An exercise aims only at a mistake that the page has explained before it (also the first task in `einstieg`).
+- Show no term, legend entry or card row that the page does not explain.
 - Build `ordering` options without a year; a year in an option gives the order away (rule of the epic).
 - `explainer-text-load`: after at most four text or definition blocks put an exercise or a figure.
 - `ZeitstrahlAnzeige`: `abschnitt` on the scales `leben` and `familie` is the span of the boxes; the epoch bar is

@@ -16,11 +16,11 @@ blocks:
       - type: text
         text:
           de: |
-            Vieles aus früherer Zeit liegt in der Erde. Wie findet man heraus, was davon älter ist? Stell dir dazu eine Übungsgrabung im Schulgarten vor. Sie ist erfunden. Die Klasse gräbt ein Loch, weil sie nach alten Dingen sucht. Sie findet vier Tonscherben in vier Erdschichten und nennt sie A, B, C und D.
+            Vieles aus früherer Zeit liegt in der Erde. Wie findet man heraus, was davon älter ist? Die Erde liegt in Schichten, und neue Erde legt sich über die alte. Stell dir dazu eine Übungsgrabung im Schulgarten vor. Sie ist erfunden. Die Klasse gräbt ein Loch, weil sie nach alten Dingen sucht. Sie findet vier Tonscherben in vier Erdschichten und nennt sie A, B, C und D.
 
             Wo lag welche Scherbe? Das Bild zeigt die Seitenwand der Grabung.
           en: |
-            Many things from the past lie in the ground. How can you find out which of them are older? Imagine a practice dig in a school garden. It is invented. The class digs a hole because they are looking for old things. They find four pottery shards in four layers of soil and call them A, B, C and D.
+            Many things from the past lie in the ground. How can you find out which of them are older? The soil lies in layers, and new soil settles on top of old soil. Imagine a practice dig in a school garden. It is invented. The class digs a hole because they are looking for old things. They find four pottery shards in four layers of soil and call them A, B, C and D.
 
             Where did each shard lie? The picture shows the side wall of the dig.
       - type: labelled-figure
@@ -196,9 +196,9 @@ blocks:
       - type: text
         text:
           de: |
-            **Leitfrage: Woher wissen wir etwas über die Vergangenheit?** Du kennst jetzt verschiedene Quellen und die Quellenlupe, also die Fragen, die du an jede Quelle stellst. Wie lautet deine Antwort, und womit begründest du sie?
+            **Leitfrage: Woher wissen wir etwas über die Vergangenheit?** Du kennst jetzt verschiedene Quellen und die Quellenlupe, also die Fragen, die du an jede Quelle stellst. Eine **Darstellung** ist erst später über eine Zeit entstanden, zum Beispiel ein Schulbuch. Ein **Überrest** ist eine Quelle, die zufällig erhalten ist. Wie lautet deine Antwort, und womit begründest du sie?
           en: |
-            **Key question: How do we know about the past?** Now you know different sources and the source lens, the questions you ask of every source. What is your answer, and how do you support it?
+            **Key question: How do we know about the past?** Now you know different sources and the source lens, the questions you ask of every source. An **account** was made later about a time, for example a textbook. An **unintentional source** is a source that survived by chance. What is your answer, and how do you support it?
       - type: multiple-choice
         id: urteil-quellen-belege
         text:

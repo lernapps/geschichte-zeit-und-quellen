@@ -20,13 +20,13 @@ blocks:
 
             Mias Familie hat eine Kiste mit alten Dingen aufgehoben. Mia und ihre Familie sind erfunden. Aus diesen Dingen kannst du erfahren, wie die Familie früher lebte.
 
-            Was liegt in der Kiste? Das Bild zeigt fünf Dinge.
+            Was liegt in der Kiste? Das Bild zeigt fünf Dinge. Jedes hat eine Zahl. In der Liste unter dem Bild steht, was zu welcher Zahl gehört.
           en: |
             We call the traces from the last page **sources** when we question them to find out something about the past.
 
             Mia's family has kept a box of old things. Mia and her family are invented. From these things you can find out how the family lived in the past.
 
-            What is in the box? The picture shows five things.
+            What is in the box? The picture shows five things. Each has a number. The list below the picture says what belongs to which number.
       - type: labelled-figure
         image: images/schatzkiste.svg
         alt:
@@ -95,9 +95,11 @@ blocks:
             Wie können Quellen uns etwas sagen? Sie tun es auf verschiedene Weise, zum Beispiel mit Wörtern oder mit Bildern. Deshalb sortieren Historiker, also Menschen, die Geschichte erforschen, die Quellen in vier Arten:
 
             - **Schriftliche Quellen** (Textquellen): Briefe, Tagebücher, Urkunden, Zeitungen.
-            - **Bildliche Quellen**: Fotos, Gemälde, Zeichnungen, Filme aus der Zeit.
+            - **Bildliche Quellen** (Bildquellen): Fotos, Gemälde, Zeichnungen, Filme aus der Zeit.
             - **Gegenständliche Quellen** (Sachquellen): Werkzeuge, Kleidung, Gebäude, Münzen.
             - **Mündliche Quellen**: Erzählungen von Menschen, die etwas erlebt haben, oder Lieder und Geschichten, die weitergegeben wurden.
+
+            Die Art hängt davon ab, was du befragst: die Wörter, das Bild, den Gegenstand selbst oder das, was jemand erzählt oder singt. Deshalb kann ein Ding auf mehrere Arten etwas sagen.
           en: |
             How can sources tell us something? They do it in different ways, for example with words or with pictures. That is why historians, people who study history, sort sources into four types:
 
@@ -105,6 +107,8 @@ blocks:
             - **Pictorial sources**: photos, paintings, drawings, films from the time.
             - **Object sources** (material sources): tools, clothes, buildings, coins.
             - **Spoken sources**: accounts by people who experienced something, or songs and stories that were passed on.
+
+            The type depends on what you question: the words, the picture, the object itself or what somebody tells or sings. So one thing can tell you something in more than one way.
       - type: definition
         term: { de: Quelle, en: Source }
         explanation:
@@ -139,8 +143,8 @@ blocks:
       - type: matching
         id: quellenarten-sortieren
         text:
-          de: "Zu welcher Art von Quelle gehört jedes Ding aus Mias Schatzkiste?"
-          en: "Which type of source does each thing from Mia's treasure chest belong to?"
+          de: "Zu welcher Art von Quelle gehört jedes dieser Dinge aus Mias Schatzkiste?"
+          en: "Which type of source does each of these things from Mia's treasure chest belong to?"
         pairs:
           - {
               left: { de: "Ein Foto der Urgroßeltern", en: "A photo of the great-grandparents" },
@@ -148,7 +152,7 @@ blocks:
             }
           - {
               left: { de: "Ein Brief von Mias Oma", en: "A letter from Mia's gran" },
-              right: { de: schriftliche Quelle für eine Person, en: written source for one person },
+              right: { de: schriftliche Quelle, en: written source },
             }
           - {
               left: { de: "Die Taschenuhr des Urgroßvaters", en: "The great-grandfather's pocket watch" },
@@ -157,10 +161,6 @@ blocks:
           - {
               left: { de: "Omas Erzählung vom Dorffest", en: "Gran's story of the village fair" },
               right: { de: mündliche Quelle, en: spoken source },
-            }
-          - {
-              left: { de: "Der Ausschnitt über das Dorffest", en: "The cutting about the village fair" },
-              right: { de: schriftliche Quelle für viele Leser, en: written source for many readers },
             }
         explanation:
           de: "Frage dich: Wie sagt uns die Quelle etwas? Als Bild, als Text, als Gegenstand oder als Erzählung?"

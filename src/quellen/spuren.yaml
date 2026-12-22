@@ -18,24 +18,27 @@ blocks:
           de: |
             **Leitfrage: Woher wissen wir etwas über die Vergangenheit?**
 
-            Die Vergangenheit ist vorbei, niemand kann dorthin zurück. Trotzdem kannst du etwas über sie erfahren, weil sie **Spuren** hinterlassen hat, die heute noch da sind.
+            Die Vergangenheit ist vorbei, niemand kann dorthin zurück. Trotzdem kannst du etwas über sie erfahren, weil sie **Spuren** hinterlassen hat: Dinge, die aus früherer Zeit übrig sind und heute noch da sind.
 
-            Aus welchen Zeiten stammen Spuren, die du heute besuchen kannst? Der Zeitstrahl zeigt drei Beispiele aus Deutschland.
+            Aus welchen Zeiten stammen Spuren, die du heute besuchen kannst? Der Zeitstrahl zeigt drei Beispiele aus Deutschland. **v. Chr.** auf dem Zeitstrahl heißt vor Christus, also vor Christi Geburt.
           en: |
             **Key question: How do we know about the past?**
 
-            The past is over, and nobody can go back there. But you can still learn about it, because it has left **traces** that are still there today.
+            The past is over, and nobody can go back there. But you can still learn about it, because it has left **traces**: things that are left over from an earlier time and are still there today.
 
-            Which times do the traces come from that you can visit today? The timeline shows three examples from Germany.
+            Which times do the traces come from that you can visit today? The timeline shows three examples from Germany. **BC** on the timeline means before Christ, that is before the birth of Christ.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:
           massstab: gross
-          abschnitt: { von: -3000, bis: 2026, name: { de: Spuren aus allen Zeiten, en: Traces from all times } }
+          abschnitt: { von: 1, bis: 2026, name: { de: Beispiele, en: Examples } }
           ereignisse:
             - {
                 name:
-                  { de: Bau der Porta Nigra in Trier (um 170), en: Building of the Porta Nigra in Trier (about 170) },
+                  {
+                    de: Bau der Porta Nigra in Trier (Jahr ungefähr),
+                    en: Building of the Porta Nigra in Trier (year approximate),
+                  },
                 jahr: 170,
               }
             - { name: { de: "Baubeginn des Kölner Doms", en: "Building of Cologne Cathedral begins" }, jahr: 1248 }
@@ -116,10 +119,14 @@ blocks:
             Eine **Spur der Vergangenheit** ist etwas, das aus früherer Zeit übrig ist, zum Beispiel ein altes Gebäude, ein Straßenname oder ein Denkmal. 
 
             Eine Spur gibt dir Hinweise, aber sie erzählt nicht alles. Deshalb musst du fragen: Wer hat das gebaut oder benannt? Wann? Und warum?
+
+            Eine Spur muss nicht Jahrhunderte alt sein, und es muss nichts Besonderes mit ihr passiert sein. Auch ein gewöhnliches Haus aus der Zeit deiner Großeltern erzählt von früher.
           en: |
             A **trace of the past** is something left over from an earlier time, for example an old building, a street name or a monument. 
 
             A trace gives you hints, but it does not tell you everything. So you have to ask: Who built or named it? When? And why?
+
+            A trace does not have to be centuries old, and nothing special has to have happened to it. An ordinary house from your grandparents' time tells about the past too.
       - type: definition
         term: { de: Spur der Vergangenheit, en: Trace of the past }
         explanation:

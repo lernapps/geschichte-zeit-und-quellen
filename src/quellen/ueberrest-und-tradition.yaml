@@ -60,9 +60,9 @@ blocks:
       - type: text
         text:
           de: |
-            Ist eine Scherbe ein Überrest oder eine Tradition? Das klärt ein Kärtchen mit den Fragen der **Quellenlupe**. So heißen die Fragen, die du an jede Quelle stellst: Was? Wer? Wann? Für wen? Warum?
+            Ist eine Scherbe ein Überrest oder eine Tradition? Das klärt ein Kärtchen mit den Fragen der **Quellenlupe**. So heißen die Fragen, die du an jede Quelle stellst: Was? Wer? Wann? Für wen? Warum? Dieses Kärtchen hat unten eine Zeile mehr: Überrest oder Tradition?
           en: |
-            Is a pot shard an unintentional or an intentional source? A card with the questions of the **source lens** shows it. These are the questions you ask of every source: What? Who? When? For whom? Why?
+            Is a pot shard an unintentional or an intentional source? A card with the questions of the **source lens** shows it. These are the questions you ask of every source: What? Who? When? For whom? Why? This card has one more row at the bottom: unintentional or intentional source?
       - type: table
         caption:
           de: Quellenkärtchen zu einer Scherbe (erfundenes Beispiel)
@@ -75,9 +75,9 @@ blocks:
           - - { de: "Was?", en: "What?" }
             - { de: "Scherbe eines Tontopfs, in einem Garten gefunden", en: "Shard of a clay pot, found in a garden" }
           - - { de: "Wer?", en: "Who?" }
-            - { de: "ein Töpfer, Name unbekannt", en: "a potter, name unknown" }
+            - { de: "Ein Töpfer, Name unbekannt", en: "A potter, name unknown" }
           - - { de: "Wann?", en: "When?" }
-            - { de: "noch unbekannt, muss man herausfinden", en: "not known yet, has to be worked out" }
+            - { de: "Noch unbekannt, muss man herausfinden", en: "Not known yet, has to be worked out" }
           - - { de: "Für wen?", en: "For whom?" }
             - { de: "Für die Leute, die damals damit kochten", en: "For the people who cooked with it back then" }
           - - { de: "Warum?", en: "Why?" }
@@ -94,7 +94,7 @@ blocks:
         id: ueberrest-auswahl
         text:
           de: "Welche dieser Quellen sind Überreste, also nur zufällig erhalten? Wähle alle."
-          en: "Which of these are unintentional sources? Choose all."
+          en: "Which of these are unintentional sources, that is, survived only by chance? Choose all."
         options:
           - text:
               {

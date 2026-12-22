@@ -18,11 +18,11 @@ blocks:
           de: |
             Mias Oma, Mias Mutter und Mia sind drei Generationen einer Familie. Alle drei sind erfunden.
 
-            Wann wurden die drei geboren? Das zeigt der Zeitstrahl, also die Linie, auf der links das Frühere und rechts das Spätere steht. Weil er viele Jahrzehnte zeigt, ist ein Kästchen hier ein **Jahrzehnt**, also zehn Jahre.
+            Wann wurden die drei geboren? Das zeigt der Zeitstrahl. Weil er viele Jahrzehnte zeigt, ist ein Kästchen hier ein **Jahrzehnt**, also zehn Jahre.
           en: |
             Mia's gran, Mia's mum and Mia are three generations of a family. All three are invented.
 
-            When were the three born? The timeline shows that: the line with earlier times on the left and later times on the right. It covers many decades, so here one box is one **decade**, that is ten years.
+            When were the three born? The timeline shows that. It covers many decades, so here one box is one **decade**, that is ten years.
       - type: vue-component
         component: ZeitstrahlAnzeige
         props:

@@ -101,13 +101,13 @@ blocks:
 
             Auch eine Quelle kann einseitig sein, weil ein Mensch mit eigenen Zielen sie gemacht hat. Deshalb stellst du an jede Quelle die Fragen der **Quellenlupe** und schreibst die Antworten auf ein Kärtchen.
 
-            Was wissen wir über Caesars Satz? Das Kärtchen beantwortet die Fragen.
+            Was wissen wir über Caesars Satz? Im Kärtchen stehen links die Fragen und rechts die Antworten.
           en: |
             A **source** comes from the time we want to learn about. An **account** was made later and tells about that time, for example a textbook, a film or a text in a museum. The people who make an account were usually not there. That is why an account is based on sources.
 
             A source can be one-sided too, because a person with their own aims made it. So you ask the questions of the **source lens** about every source and write the answers on a card.
 
-            What do we know about Caesar's sentence? The card answers the questions.
+            What do we know about Caesar's sentence? The card has the questions on the left and the answers on the right.
       - type: table
         caption:
           de: Quellenkärtchen zu Caesars Satz
@@ -135,11 +135,6 @@ blocks:
             - {
                 de: "Caesar wollte wahrscheinlich, dass man in Rom von seinen Taten erfährt und gut über ihn denkt.",
                 en: "Caesar probably wanted people in Rome to hear about his deeds and to think well of him.",
-              }
-          - - { de: "Überrest oder Tradition?", en: "Unintentional or intentional source?" }
-            - {
-                de: "Tradition, also mit Absicht für andere und für später geschrieben (mehr dazu auf der nächsten Seite)",
-                en: "Intentional source: written on purpose for others and for later (more on the next page)",
               }
       - type: definition
         term: { de: Darstellung, en: Account (secondary source) }

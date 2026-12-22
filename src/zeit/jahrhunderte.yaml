@@ -30,7 +30,7 @@ blocks:
           en: "The year 1648 lies in which century?"
         answer: 17
         tolerance: 0
-        unit: { de: ". Jahrhundert", en: "th century" }
+        unit: { de: "Jahrhundert", en: "century" }
         mistakes:
           - answer: 16
             message:
@@ -56,6 +56,8 @@ blocks:
 
             **Vor Christus (v. Chr.)**, also vor Christi Geburt, zählt man auch die Jahrhunderte rückwärts. Das 1. Jahrhundert v. Chr. sind die Jahre 100 bis 1 v. Chr. Das Jahr 753 v. Chr. liegt im **8. Jahrhundert v. Chr.**, das von 800 bis 701 v. Chr. dauerte.
 
+            **Jahrtausende** werden genauso gezählt: Das 1. Jahrtausend sind die Jahre 1 bis 1000, das 2. Jahrtausend die Jahre 1001 bis 2000, das 3. Jahrtausend die Jahre 2001 bis 3000.
+
             Welche Jahre gehören zu welchem Jahrhundert? Die Tabelle zeigt Beispiele.
           en: |
             **How to find the century:** take the year without its last two digits and add 1. For the year 1517 you work out 15 + 1 = 16. So it is in the **16th century**.
@@ -63,6 +65,8 @@ blocks:
             **Years ending in 00** are an exception, because they close a century. Here you add nothing: 1600 is the last year of the 16th century.
 
             **Before Christ (BC)**, that is before the birth of Christ, centuries are also counted backwards. The 1st century BC is the years 100 to 1 BC. The year 753 BC is in the **8th century BC**, which lasted from 800 to 701 BC.
+
+            **Millennia** are counted in the same way: the 1st millennium is the years 1 to 1000, the 2nd millennium the years 1001 to 2000, the 3rd millennium the years 2001 to 3000.
 
             Which years belong to which century? The table shows examples.
       - type: table
@@ -101,7 +105,7 @@ blocks:
           en: "In which century does the year 632 lie?"
         answer: 7
         tolerance: 0
-        unit: { de: ". Jahrhundert", en: "th century" }
+        unit: { de: "Jahrhundert", en: "century" }
         mistakes:
           - answer: 6
             message:
