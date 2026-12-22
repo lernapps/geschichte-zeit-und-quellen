@@ -35,6 +35,7 @@ blocks:
             - { name: { de: Fall der Berliner Mauer, en: Fall of the Berlin Wall }, jahr: 1989 }
           texte:
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
+            ausschnitt: { de: Ausschnitt, en: Close-up }
             kaestchen: { de: "", en: "" }
             satz:
               de: "Zeitstrahl mit vier Ereignissen: Pyramidenbau um 2600 v. Chr., Kaiserkrönung Karls des Großen 800, Gutenbergs Buchdruck um 1450, Fall der Berliner Mauer 1989."

@@ -68,7 +68,7 @@ Exercise ids are `<page>-<what>`, e.g. `zeitrechnung-abstand`.
 
 - Component `ZeitstrahlAnzeige` (`src/components/ZeitstrahlAnzeige.vue`, G-01, display only). Scales `leben`, `familie`,
   `gross`. Epoch colours with patterns (Urgeschichte braun/Punkte, Antike blau/senkrecht, Mittelalter grün/schräg,
-  Neuzeit orange/flach). All labels via the prop `texte` in both languages.
+  Neuzeit orange/flach). All labels via the prop `texte` in both languages. On `gross` with `ereignisse` a zoomed axis (linear, round years, numbered pins, list below) shows the events; `texte.ausschnitt` is its title (optional).
 - Own drawings in `src/images/` as SVG, licence CC0-1.0, source "eigene Zeichnung". No text inside SVG that needs
   translation: use `image: { de, en }` or `labelled-figure`.
 - Every picture has its content also as text (`alt`, caption).

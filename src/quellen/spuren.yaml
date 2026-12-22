@@ -41,6 +41,7 @@ blocks:
               }
           texte:
             massstab: { de: "Maßstab: große Zeitleiste", en: "Scale: the big timeline" }
+            ausschnitt: { de: Ausschnitt, en: Close-up }
             kaestchen: { de: "", en: "" }
             satz:
               de: "Zeitstrahl mit drei Spuren der Vergangenheit: die Porta Nigra um 170, der Kölner Dom ab 1248, das Brandenburger Tor 1791."
